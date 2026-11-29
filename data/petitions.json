@@ -1,6 +1,6 @@
 {
   "source": "https://www.ourcommons.ca/petitions/",
-  "scrapedAt": "2026-11-28T16:53:19.369Z",
+  "scrapedAt": "2026-11-29T16:42:57.557Z",
   "count": 20,
   "petitions": [
     {
@@ -18,7 +18,7 @@
         "fr": "Ouverte pour signature jusqu'au 24 mars 2027 à 14 h 40 (HAE)"
       },
       "sponsor": "Leah Gazan",
-      "signatures": 4118,
+      "signatures": 4520,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7960",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7960"
@@ -39,7 +39,7 @@
         "fr": "Ouverte pour signature jusqu'au 25 décembre 2026 à 11 h 48 (HAE)"
       },
       "sponsor": "Salma Zahid",
-      "signatures": 2820,
+      "signatures": 3042,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7991",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7991"
@@ -60,7 +60,7 @@
         "fr": "Ouverte pour signature jusqu'au 22 février 2027 à 14 h 14 (HAE)"
       },
       "sponsor": "Will Greaves",
-      "signatures": 1077,
+      "signatures": 1202,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7947",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7947"
@@ -81,31 +81,10 @@
         "fr": "Ouverte pour signature jusqu'au 24 décembre 2026 à 14 h 06 (HAE)"
       },
       "sponsor": "Patrick Bonin",
-      "signatures": 618,
+      "signatures": 665,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7951",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7951"
-      }
-    },
-    {
-      "code": "e-7826",
-      "topic": {
-        "en": "Business and trade",
-        "fr": "Affaires et commerce"
-      },
-      "keywords": {
-        "en": "Country of origin Packaging and labelling Product of Canada Signs",
-        "fr": "Affiches Emballage et étiquetage Pays d'origine Produit du Canada"
-      },
-      "status": {
-        "en": "Open for signature until March 24, 2027, at 2:46 p.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 24 mars 2027 à 14 h 46 (HAE)"
-      },
-      "sponsor": "Kody Blois",
-      "signatures": 285,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7826",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7826"
       }
     },
     {
@@ -123,7 +102,7 @@
         "fr": "Ouverte pour signature jusqu'au 25 janvier 2027 à 15 h 00 (HAE)"
       },
       "sponsor": "Danielle Martin",
-      "signatures": 281,
+      "signatures": 383,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7899",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7899"
@@ -144,10 +123,31 @@
         "fr": "Ouverte pour signature jusqu'au 27 mars 2027 à 11 h 54 (HAE)"
       },
       "sponsor": "Mona Fortier",
-      "signatures": 183,
+      "signatures": 376,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7824",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7824"
+      }
+    },
+    {
+      "code": "e-7826",
+      "topic": {
+        "en": "Business and trade",
+        "fr": "Affaires et commerce"
+      },
+      "keywords": {
+        "en": "Country of origin Packaging and labelling Product of Canada Signs",
+        "fr": "Affiches Emballage et étiquetage Pays d'origine Produit du Canada"
+      },
+      "status": {
+        "en": "Open for signature until March 24, 2027, at 2:46 p.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 24 mars 2027 à 14 h 46 (HAE)"
+      },
+      "sponsor": "Kody Blois",
+      "signatures": 355,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7826",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7826"
       }
     },
     {
@@ -165,10 +165,31 @@
         "fr": "Ouverte pour signature jusqu'au 24 mars 2027 à 14 h 36 (HAE)"
       },
       "sponsor": "John Brassard",
-      "signatures": 150,
+      "signatures": 163,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7876",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7876"
+      }
+    },
+    {
+      "code": "e-8013",
+      "topic": {
+        "en": "Health",
+        "fr": "Santé"
+      },
+      "keywords": {
+        "en": "Daraxonrasib Drug review process Pancreatic cancer",
+        "fr": "Cancer du pancréas Daraxonrasib Processus d'examen des médicaments"
+      },
+      "status": {
+        "en": "Open for signature until February 25, 2027, at 11:56 a.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 25 février 2027 à 11 h 56 (HAE)"
+      },
+      "sponsor": "Adam Chambers",
+      "signatures": 105,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8013",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8013"
       }
     },
     {
@@ -186,7 +207,7 @@
         "fr": "Ouverte pour signature jusqu'au 24 mars 2027 à 11 h 57 (HAE)"
       },
       "sponsor": "Will Greaves",
-      "signatures": 64,
+      "signatures": 67,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7857",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7857"
@@ -207,52 +228,10 @@
         "fr": "Ouverte pour signature jusqu'au 22 février 2027 à 12 h 05 (HAE)"
       },
       "sponsor": "Elizabeth May",
-      "signatures": 51,
+      "signatures": 58,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7949",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7949"
-      }
-    },
-    {
-      "code": "e-8013",
-      "topic": {
-        "en": "Health",
-        "fr": "Santé"
-      },
-      "keywords": {
-        "en": "Daraxonrasib Drug review process Pancreatic cancer",
-        "fr": "Cancer du pancréas Daraxonrasib Processus d'examen des médicaments"
-      },
-      "status": {
-        "en": "Open for signature until February 25, 2027, at 11:56 a.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 25 février 2027 à 11 h 56 (HAE)"
-      },
-      "sponsor": "Adam Chambers",
-      "signatures": 50,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8013",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8013"
-      }
-    },
-    {
-      "code": "e-7995",
-      "topic": {
-        "en": "Health",
-        "fr": "Santé"
-      },
-      "keywords": {
-        "en": "Drug review process Parkinson's disease",
-        "fr": "Maladie de Parkinson Processus d'examen des médicaments"
-      },
-      "status": {
-        "en": "Open for signature until March 25, 2027, at 11:40 a.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 25 mars 2027 à 11 h 40 (HAE)"
-      },
-      "sponsor": "Greg McLean",
-      "signatures": 47,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7995",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7995"
       }
     },
     {
@@ -270,10 +249,31 @@
         "fr": "Ouverte pour signature jusqu'au 24 mars 2027 à 11 h 45 (HAE)"
       },
       "sponsor": "Don Davies",
-      "signatures": 45,
+      "signatures": 53,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7942",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7942"
+      }
+    },
+    {
+      "code": "e-7995",
+      "topic": {
+        "en": "Health",
+        "fr": "Santé"
+      },
+      "keywords": {
+        "en": "Drug review process Parkinson's disease",
+        "fr": "Maladie de Parkinson Processus d'examen des médicaments"
+      },
+      "status": {
+        "en": "Open for signature until March 25, 2027, at 11:40 a.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 25 mars 2027 à 11 h 40 (HAE)"
+      },
+      "sponsor": "Greg McLean",
+      "signatures": 49,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7995",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7995"
       }
     },
     {
@@ -291,7 +291,7 @@
         "fr": "Ouverte pour signature jusqu'au 26 mars 2027 à 15 h 03 (HAE)"
       },
       "sponsor": "Patrick Weiler",
-      "signatures": 37,
+      "signatures": 39,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8008",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8008"
@@ -312,10 +312,31 @@
         "fr": "Ouverte pour signature jusqu'au 25 mars 2027 à 11 h 32 (HAE)"
       },
       "sponsor": "Rob Morrison",
-      "signatures": 26,
+      "signatures": 28,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7972",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7972"
+      }
+    },
+    {
+      "code": "e-8003",
+      "topic": {
+        "en": "Health",
+        "fr": "Santé"
+      },
+      "keywords": {
+        "en": "Food labelling Nutritional information Packaging and labelling Sugar",
+        "fr": "Emballage et étiquetage Étiquetage des aliments Information nutritionnelle Sucre"
+      },
+      "status": {
+        "en": "Open for signature until March 27, 2027, at 3:20 p.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 27 mars 2027 à 15 h 20 (HAE)"
+      },
+      "sponsor": "Leah Gazan",
+      "signatures": 23,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8003",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8003"
       }
     },
     {
@@ -333,7 +354,7 @@
         "fr": "Ouverte pour signature jusqu'au 22 février 2027 à 12 h 13 (HAE)"
       },
       "sponsor": "Leah Gazan",
-      "signatures": 22,
+      "signatures": 23,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7944",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7944"
@@ -354,7 +375,7 @@
         "fr": "Ouverte pour signature jusqu'au 25 janvier 2027 à 14 h 58 (HAE)"
       },
       "sponsor": "Scott Reid",
-      "signatures": 15,
+      "signatures": 16,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7950",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7950"
@@ -382,27 +403,6 @@
       }
     },
     {
-      "code": "e-8003",
-      "topic": {
-        "en": "Health",
-        "fr": "Santé"
-      },
-      "keywords": {
-        "en": "Food labelling Nutritional information Packaging and labelling Sugar",
-        "fr": "Emballage et étiquetage Étiquetage des aliments Information nutritionnelle Sucre"
-      },
-      "status": {
-        "en": "Open for signature until March 27, 2027, at 3:20 p.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 27 mars 2027 à 15 h 20 (HAE)"
-      },
-      "sponsor": "Leah Gazan",
-      "signatures": 14,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8003",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8003"
-      }
-    },
-    {
       "code": "e-8017",
       "topic": {
         "en": "Taxation",
@@ -417,7 +417,7 @@
         "fr": "Ouverte pour signature jusqu'au 27 mars 2027 à 15 h 12 (HAE)"
       },
       "sponsor": "Kevin Waugh",
-      "signatures": 8,
+      "signatures": 9,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8017",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8017"
