@@ -1,21 +1,21 @@
 {
- "generatedAt": "2026-11-26T17:02:58.827Z",
+ "generatedAt": "2026-11-29T17:00:49.960Z",
  "source": "https://www.ourcommons.ca/Committees/fr/Meetings",
  "modele": "claude-haiku-4-5",
  "dernierPassage": {
-  "appels": 10,
-  "entree": 346333,
-  "sortie": 11207,
-  "coutUSD": 0.4024
+  "appels": 2,
+  "entree": 82373,
+  "sortie": 1921,
+  "coutUSD": 0.092
  },
  "joursLus": {
-  "2026-11-25": "2026-11-26",
-  "2026-11-24": "2026-11-26",
-  "2026-11-23": "2026-11-26",
-  "2026-11-20": "2026-11-26",
-  "2026-11-19": "2026-11-26",
-  "2026-11-18": "2026-11-26",
-  "2026-11-17": "2026-11-26",
+  "2026-11-25": "2026-11-29",
+  "2026-11-24": "2026-11-29",
+  "2026-11-23": "2026-11-29",
+  "2026-11-20": "2026-11-29",
+  "2026-11-19": "2026-11-29",
+  "2026-11-18": "2026-11-29",
+  "2026-11-17": "2026-11-29",
   "2026-11-16": "2026-11-26",
   "2026-11-13": "2026-11-26",
   "2026-11-12": "2026-11-26",
@@ -31,11 +31,117 @@
   "2026-10-29": "2026-11-26",
   "2026-10-28": "2026-11-26",
   "2026-10-27": "2026-11-26",
-  "2026-10-26": "2026-11-26",
+  "2026-10-26": "2026-11-29",
   "2026-10-23": "2026-11-26",
-  "2026-10-22": "2026-11-26"
+  "2026-10-22": "2026-11-26",
+  "2026-11-27": "2026-11-29",
+  "2026-11-26": "2026-11-29"
  },
  "seances": [
+  {
+   "id": "CHPC-45-1-56",
+   "date": "2026-11-26",
+   "comite": "CHPC",
+   "comiteNom": "Patrimoine canadien",
+   "sujets": [
+    "Projet de loi C-34, Loi sur les médias sociaux sécuritaires"
+   ],
+   "pls": [
+    "C-34"
+   ],
+   "session": "45-1",
+   "reunion": 56,
+   "heures": "11 h - 13 h 08 (HNE)",
+   "url": null
+  },
+  {
+   "id": "HUMA-45-1-58",
+   "date": "2026-11-26",
+   "comite": "HUMA",
+   "comiteNom": "Ressources humaines, développement des compétences, développement social et condition des personnes handicapées",
+   "sujets": [
+    "Projet de loi S-209",
+    "Travaux du Comité",
+    "L'itinérance au Canada",
+    "L’itinérance au Canada"
+   ],
+   "pls": [
+    "S-209"
+   ],
+   "session": "45-1",
+   "reunion": 58,
+   "heures": "11 h 04 - 12 h 59 (HNE)",
+   "url": null
+  },
+  {
+   "id": "JUST-45-1-48",
+   "date": "2026-11-26",
+   "comite": "JUST",
+   "comiteNom": "Justice et droits de la personne",
+   "sujets": [
+    "Projet de loi C-41"
+   ],
+   "pls": [
+    "C-41"
+   ],
+   "session": "45-1",
+   "reunion": 48,
+   "heures": "8 h 18 - 10 h 30 (HNE)",
+   "url": null
+  },
+  {
+   "id": "NDDN-45-1-54",
+   "date": "2026-11-26",
+   "comite": "NDDN",
+   "comiteNom": "Défense nationale",
+   "sujets": [
+    "Budget supplémentaire des dépenses (B) 2026-2027",
+    "Projet de loi S-246, Loi concernant la reconnaissance du service en temps de guerre"
+   ],
+   "pls": [
+    "S-246"
+   ],
+   "session": "45-1",
+   "reunion": 54,
+   "heures": "11 h 01 - 13 h 24 (HNE)",
+   "url": null
+  },
+  {
+   "id": "TRAN-45-1-33",
+   "date": "2026-11-26",
+   "comite": "TRAN",
+   "comiteNom": "Transports, infrastructure et collectivités",
+   "sujets": [
+    "Objet du projet de loi C-28"
+   ],
+   "pls": [
+    "C-28"
+   ],
+   "session": "45-1",
+   "reunion": 33,
+   "heures": "11 h 02 - 13 h 04 (HNE)",
+   "url": null
+  },
+  {
+   "id": "HESA-45-1-46",
+   "date": "2026-11-25",
+   "comite": "HESA",
+   "comiteNom": "Santé",
+   "sujets": [
+    "Infections par le VIH au Canada",
+    "Projet de loi C-265",
+    "Projet de loi S-201, Loi concernant un cadre national sur la maladie falciforme",
+    "Capacité en imagerie diagnostique"
+   ],
+   "pls": [
+    "C-265",
+    "S-201"
+   ],
+   "session": "45-1",
+   "reunion": 46,
+   "heures": "16 h 27 - 18 h 30 (HNE)",
+   "url": null
+  },
   {
    "id": "SECU-45-1-58",
    "date": "2026-11-25",
@@ -91,6 +197,7 @@
    "comiteNom": "Affaires autochtones et du Nord",
    "sujets": [
     "Projet de loi C-37, Loi sur l'eau propre des Premières Nations",
+    "Travaux du Comité",
     "Projet de loi C-37, Loi sur l’eau propre des Premières Nations"
    ],
    "pls": [
@@ -1643,7 +1750,28 @@
    "heures": "15 h 40 - 20 h 32 (HAE)",
    "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/CC39/reunion-4/temoignages",
    "mots": 46655,
-   "rejets": 1
+   "rejets": 0,
+   "resume": {
+    "puces": [
+     "Maxime St-Hilaire (Université de Sherbrooke, à titre personnel) a critiqué le projet de loi C-39 pour déréger à la Loi visant à bâtir le Canada sans transparence : suppression de la limite de cinq ans, extension régionale des pouvoirs, nouveaux pouvoirs applicables hors session parlementaire, violation des meilleures pratiques d'État de droit.",
+     "La Fédération canadienne de l'agriculture (Scott Ross et Brodie Berrigan) a salué les mesures du projet de loi pour renforcer la négociation collective, notamment les dispositions relatives au médiateur spécial. Elle demande de rendre automatique la nomination du médiateur au 75e jour et de rendre permanente, sans condition, l'interconnexion ferroviaire étendue aux Prairies.",
+     "La Fédération des chambres de commerce du Québec (Véronique Proulx et Miriane Bouthillier) appuie le projet de loi C-39 et recommande de poursuivre les investissements en infrastructures de transport, de rendre prévisibles les échéanciers d'autorisation et de réduire les conflits de travail. Elle propose des mécanismes contraignants pour l'obligation de reddition de comptes.",
+     "L'International Union of Operating Engineers (Steven Schumann) soutient l'approche de réaliser une évaluation par projet et demande que les conventions collectives conclues entre promoteurs et syndicats de la construction soient obligatoires pour les grands projets bénéficiant du soutien fédéral.",
+     "Unifor (Lana Payne et Jean-Stéphane Mayer) et le Syndicat des métallos (Marty Warren et François Soucy) s'opposent aux modifications de l'article 107 du Code canadien du travail, jugeant qu'elles affaiblissent le droit de grève, privent le Parlement de son rôle démocratique et risquent de décourager les employeurs de négocier de bonne foi."
+    ],
+    "pucesEn": [
+     "Maxime St-Hilaire (Université de Sherbrooke, in a personal capacity) criticized Bill C-39 for derogating the Act to Build a Stronger Canada without transparency: removal of the five-year limit, regional extension of powers, new powers applicable outside parliamentary session, violation of rule of law best practices.",
+     "Canadian Federation of Agriculture (Scott Ross and Brodie Berrigan) welcomed the bill's measures to strengthen collective bargaining, particularly the special mediator provisions. It requests automatic appointment of the mediator on day 75 and permanent railway interconnection extension in the Prairies without conditions.",
+     "Federation of Quebec Chambers of Commerce (Véronique Proulx and Miriane Bouthillier) supports Bill C-39 and recommends continuing transport infrastructure investment, making approval timelines predictable, and reducing labour conflicts. It proposes binding accountability mechanisms for the federal agency.",
+     "International Union of Operating Engineers (Steven Schumann) supports the one-project-one-assessment approach and requests that collective agreements between project proponents and construction unions be mandatory for major federal-supported projects.",
+     "Unifor (Lana Payne and Jean-Stéphane Mayer) and Steelworkers (Marty Warren and François Soucy) oppose amendments to section 107 of the Canada Labour Code, finding they weaken the right to strike, strip Parliament of its democratic role, and risk discouraging employers from good-faith bargaining."
+    ],
+    "votes": [],
+    "aSuivre": "La quatrième réunion du Comité legislatif chargé du projet de loi C-39 a poursuivi les témoignages; suite de l'examen en comité non précisée dans la transcription.",
+    "aSuivreEn": "The fourth meeting of the Legislative Committee on Bill C-39 continued witness testimony; further committee examination not specified in the transcript."
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-11-29T17:00:48.960Z"
   },
   {
    "id": "FINA-45-1-56",
@@ -1699,7 +1827,30 @@
    "heures": "15 h 40 - 17 h 35 (HAE)",
    "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/JUST/reunion-41/temoignages",
    "mots": 17287,
-   "rejets": 1
+   "rejets": 0,
+   "resume": {
+    "puces": [
+     "Rachel Birnbaum (King's University College) a soulevé que les juges ne sont pas toujours formés pour entretenir des enfants; elle recommande de ne pas exiger le consentement parental comme condition à l'audition, mais plutôt celui de l'enfant.",
+     "Nicholas Bala (Queen's University) a affirmé que le projet de loi C-223 est profondément imparfait et ne devrait pas être adopté; il estime que l'aliénation parentale est réelle et que moins de 20 % des cas aboutissent à un transfert de garde.",
+     "Alexandra Lysova (Simon Fraser University) a témoigné que les hommes et les femmes peuvent être victimes de violence conjugale et que l'aliénation parentale peut coexister avec d'autres formes de violence; elle recommande une évaluation du comportement dans son contexte.",
+     "Monique Dietvorst (Parental Alienation Canada) s'oppose au projet de loi C-223 car il empêche les tribunaux d'examiner la preuve de manipulation parentale; elle propose plutôt de reconnaître l'aliénation parentale comme forme de contrôle coercitif.",
+     "Linda Goold (avocate) plaide pour une législation qui protège les enfants contre toutes les formes de violence familiale, y compris l'aliénation parentale; elle affirme que priver les juges d'outils augmente les risques d'injustice.",
+     "L'Association du Barreau canadien (Tracy Brown et Caterina Tempesta) soutient que les tribunaux doivent évaluer toutes les particularités de chaque famille; elle propose un amendement limitant les allégations d'aliénation seulement lorsque la violence familiale a été constatée."
+    ],
+    "pucesEn": [
+     "Rachel Birnbaum (King's University College) raised that judges are not always trained to interview children; she recommends not requiring parental consent as a condition for child testimony, but rather the child's consent.",
+     "Nicholas Bala (Queen's University) stated that Bill C-223 is deeply flawed and should not be adopted; he estimates that parental alienation is real and that fewer than 20% of cases result in a custody transfer.",
+     "Alexandra Lysova (Simon Fraser University) testified that both men and women can be victims of intimate partner violence and that parental alienation can coexist with other forms of violence; she recommends evaluating conduct in context.",
+     "Monique Dietvorst (Parental Alienation Canada) opposes Bill C-223 because it prevents courts from examining evidence of parental manipulation; she proposes instead recognizing parental alienation as a form of coercive control.",
+     "Linda Goold (lawyer) advocates for legislation protecting children from all forms of family violence, including parental alienation; she states that depriving judges of tools increases risks of injustice.",
+     "Canadian Bar Association (Tracy Brown and Caterina Tempesta) supports courts evaluating all circumstances of each family; it proposes amending the bill to limit alienation allegations only when family violence has been found."
+    ],
+    "votes": [],
+    "aSuivre": "L'étude article par article du projet de loi C-223 reprend à la prochaine réunion du Comité.",
+    "aSuivreEn": "The article-by-article study of Bill C-223 resumes at the next meeting of the Committee."
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-11-29T17:00:35.338Z"
   },
   {
    "id": "SECU-45-1-52",
