@@ -1,21 +1,21 @@
 {
- "generatedAt": "2026-11-30T17:00:15.332Z",
+ "generatedAt": "2026-12-01T17:01:12.994Z",
  "source": "https://www.ourcommons.ca/Committees/fr/Meetings",
  "modele": "claude-haiku-4-5",
  "dernierPassage": {
-  "appels": 0,
-  "entree": 0,
-  "sortie": 0,
-  "coutUSD": 0
+  "appels": 3,
+  "entree": 120224,
+  "sortie": 4034,
+  "coutUSD": 0.1404
  },
  "joursLus": {
-  "2026-11-25": "2026-11-30",
-  "2026-11-24": "2026-11-30",
-  "2026-11-23": "2026-11-30",
-  "2026-11-20": "2026-11-30",
-  "2026-11-19": "2026-11-30",
-  "2026-11-18": "2026-11-30",
-  "2026-11-17": "2026-11-30",
+  "2026-11-25": "2026-12-01",
+  "2026-11-24": "2026-12-01",
+  "2026-11-23": "2026-12-01",
+  "2026-11-20": "2026-12-01",
+  "2026-11-19": "2026-12-01",
+  "2026-11-18": "2026-12-01",
+  "2026-11-17": "2026-12-01",
   "2026-11-16": "2026-11-26",
   "2026-11-13": "2026-11-26",
   "2026-11-12": "2026-11-26",
@@ -35,9 +35,26 @@
   "2026-10-23": "2026-11-26",
   "2026-10-22": "2026-11-26",
   "2026-11-27": "2026-11-29",
-  "2026-11-26": "2026-11-30"
+  "2026-11-26": "2026-12-01",
+  "2026-11-30": "2026-12-01"
  },
  "seances": [
+  {
+   "id": "JUST-45-1-49",
+   "date": "2026-11-30",
+   "comite": "JUST",
+   "comiteNom": "Justice et droits de la personne",
+   "sujets": [
+    "Projet de loi C-41"
+   ],
+   "pls": [
+    "C-41"
+   ],
+   "session": "45-1",
+   "reunion": 49,
+   "heures": "16 h 14 - 18 h 29 (HNE)",
+   "url": null
+  },
   {
    "id": "CHPC-45-1-56",
    "date": "2026-11-26",
@@ -334,7 +351,39 @@
    "session": null,
    "reunion": null,
    "heures": "16 h 35 - 23 h 59 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/CC39/reunion-9/temoignages",
+   "mots": 44906,
+   "resume": {
+    "puces": [
+     "Amendement NDP-32 (Leah Gazan, Winnipeg-Centre, NPD) : régions d'intérêt national doivent appliquer hiérarchie mesures d'atténuation. Rejeté 10-1.",
+     "Amendement CPC-17.1 (Branden Leslie, Portage—Lisgar, PCC) : Cabinet doit justifier désignation régions avec critères clairs (intérêt national, approche régionale, limites justifiées). Rejeté 7-4 par appel nominal.",
+     "Sous-amendement à CPC-17.2 (Dan Albas, Okanagan Lake-Ouest—Kelowna-Sud, PCC) : publier carte limites avant recommandation. Rejeté 6-5 par appel nominal.",
+     "Amendement CPC-17.2 : publier avant recommandation motifs, carte, types projets, explications avantages, justification limites. Rejeté 7-4 par appel nominal.",
+     "Sous-amendement à CPC-17.2 (Philip Lawrence, Northumberland—Clarke, PCC) : réduit à publication seule carte proposée. Rejeté 6-5 par appel nominal.",
+     "Amendement NDP-33 (Leah Gazan) : disposition temporarisation régions jusqu'au 26 juin 2028. Rejeté 10-1 par appel nominal.",
+     "Amendement PV-9 (Elizabeth May, Saanich—Gulf Islands, PV) : empêcher décrets incluant aires protégées dans régions intérêt national. Rejeté 10-1.",
+     "Amendement PV-10 (Elizabeth May) : exiger évaluation régionale, études 5 dernières années, protection espèces péril habitats essentiels. Rejeté 10-1 par appel nominal.",
+     "Amendement G-4 (Mike Kelloway, Sydney—Glace Bay, Lib.) : préciser application évaluations d'impact lois territoriales fédérales. Adopté.",
+     "Amendement NDP-34 (Leah Gazan) : obliger ministère appliquer hiérarchie mesures d'atténuation régions. Rejeté 10-1 par appel nominal.",
+     "Amendement NDP-35 (Leah Gazan) : garde-fous désignation régions (évaluation scénarios développement, cogouvernance peuples autochtones). Rejeté 10-1.",
+     "Amendement NDP-36 (Leah Gazan) : paramètres évaluations régionales (conditions environnementales, risques écologiques, prévention dommages). Rejeté 10-1 par appel nominal.",
+     "Amendement NDP-37 (Leah Gazan) : désignation régions compatible protection environnement et droits titres peuples autochtones article 35. Rejeté 6-5 par appel nominal.",
+     "Amendement PV-14 (Elizabeth May) : espèces péril nouvelles listages, réclamifications, habitats essentiels déclenchent modifications régions. Rejeté 10-1 par appel nominal.",
+     "Amendement CPC-18 (Jacques Gourde, Lévis—Lotbinière, PCC) : limiter modifications conditions projets intérêt national à trois motifs, publier justifications ministre. Rejeté 7-4 par appel nominal.",
+     "Amendement CPC-19 (Dan Albas) : registre public projets régions intérêt national retiré.",
+     "Amendement NDP-48 (Leah Gazan) : comptes rendus atténuation mesures promoteurs, transparence reddition comptes. Rejeté 10-1 par appel nominal.",
+     "Article 103 modifié : adopté 10-1 par appel nominal. Article 104 : adopté 10-1. Article 105 : adopté 10-1. Article 106 : adopté 10-1.",
+     "Amendement NDP-49 (Leah Gazan) : supprimer exemption projets régions intérêt national évaluation d'impact si évaluation régionale allégée. Rejeté 10-1.",
+     "Amendement PV-15 (Elizabeth May, réputé présenté) : limiter réévaluation projets si effets déjà couverts régionalement, sauf espèces péril. Rejeté 10-1 par appel nominal.",
+     "Amendement NDP-50 (Leah Gazan) : évaluation additionnelle si renseignements nouveaux, évaluation incomplète, changement effets cumulatifs, peuples autochtones signalent effets. Rejeté 10-1.",
+     "Articles 107, 108 : adoptés 10-1. Séance levée 23 h 55."
+    ],
+    "votes": [],
+    "pucesEn": []
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-01T17:00:43.197Z",
+   "rejets": 0
   },
   {
    "id": "SECU-45-1-57",
@@ -367,7 +416,9 @@
    "session": "45-1",
    "reunion": 53,
    "heures": "15 h 56 - 17 h 57 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/CHPC/reunion-53/temoignages",
+   "mots": 22004,
+   "rejets": 1
   },
   {
    "id": "HUMA-45-1-55",
@@ -421,7 +472,30 @@
    "session": "45-1",
    "reunion": 47,
    "heures": "15 h 54 - 17 h 33 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/INAN/reunion-47/temoignages",
+   "mots": 14282,
+   "resume": {
+    "puces": [
+     "La grande cheffe Kyra Wilson (Assemblée des chefs du Manitoba) demande au Comité de renforcer le projet de loi C-37 pour que l'eau potable soit un droit exécutoire soutenu par un financement suffisant, une protection des sources d'eau au-delà des frontières des réserves, et le respect de la compétence des Premières Nations.",
+     "Vaughn Paul (First Nations Technical Services Advisory Group) préconise de rétablir le droit humain à l'eau potable saine du projet de loi C-61, de remplacer l'obligation de « faire de son mieux » par des obligations contraignantes de financement, de supprimer le terme « adjacente » pour la protection des sources d'eau, et de reconnaître explicitement les traités.",
+     "Chef George Arcand (Première Nation Alexandre) affirme que le projet de loi C-37 limite la compétence aux zones adjacentes conditionnelles à un accord provincial, menaçant ainsi la protection de l'eau dont dépendent sa nation et ses droits issus du Traité n° 6, et demande de rétablir les dispositions du projet de loi C-61.",
+     "Vice-chef Terry Teegee (Assemblée des Premières Nations de la Colombie-Britannique) constate que le projet de loi C-37 affaiblit le projet de loi C-61, ne prévoit pas un financement fondé sur les coûts réels, et que ses liens avec le projet de loi C-39 risquent de fragiliser la protection de l'eau et les lois des Premières Nations.",
+     "Le Comité reprendra son étude jeudi et procèdera à l'examen article par article la semaine suivante; les amendements doivent être soumis au greffier avant vendredi midi."
+    ],
+    "pucesEn": [
+     "Chief Kyra Wilson (Assembly of Manitoba Chiefs) asks the Committee to strengthen Bill C-37 so that drinking water is an enforceable right supported by adequate funding, protection of water sources beyond reserve boundaries, and respect for First Nations jurisdiction.",
+     "Vaughn Paul (First Nations Technical Services Advisory Group) advocates for reinstating the human right to safe drinking water from Bill C-61, replacing the \"best efforts\" obligation with binding funding requirements, removing the term \"adjacent\" for water source protection, and explicitly recognizing treaties.",
+     "Chief George Arcand (Alexander First Nation) states that Bill C-37 limits jurisdiction to adjacent zones conditional on provincial agreement, threatening water protection his nation depends on and its Treaty No. 6 rights, and calls for restoring Bill C-61 provisions.",
+     "Vice-Chief Terry Teegee (British Columbia First Nations Summit) finds that Bill C-37 weakens Bill C-61, does not provide funding based on actual costs, and its links with Bill C-39 risk undermining water protection and First Nations laws.",
+     "The Committee will resume its study Thursday and proceed to clause-by-clause examination the following week; amendments must be submitted to the Clerk before Friday noon."
+    ],
+    "votes": [],
+    "aSuivre": "La réunion reprendra jeudi pour poursuivre les témoignages. La semaine suivante, le Comité procèdera à l'examen article par article du projet de loi C-37; les députés doivent soumettre leurs amendements au greffier avant vendredi midi.",
+    "aSuivreEn": "The meeting will resume Thursday to continue witness testimony. The following week, the Committee will proceed to clause-by-clause examination of Bill C-37; members must submit their amendments to the Clerk before Friday noon."
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-01T17:00:55.821Z",
+   "rejets": 0
   },
   {
    "id": "CC-2026-11-16",
