@@ -3,8 +3,8 @@
     "en": "https://www.ourcommons.ca/members/en/search/xml",
     "fr": "https://www.ourcommons.ca/members/fr/search/xml"
   },
-  "scrapedAt": "2026-11-30T20:42:47.618Z",
-  "count": 337,
+  "scrapedAt": "2026-12-02T05:14:44.298Z",
+  "count": 336,
   "deputes": [
     {
       "id": 89156,
@@ -54,31 +54,6 @@
       "url": {
         "en": "https://www.ourcommons.ca/members/en/123092",
         "fr": "https://www.ourcommons.ca/members/fr/123092"
-      }
-    },
-    {
-      "id": 105340,
-      "honorific": null,
-      "firstName": "Scott",
-      "lastName": "Aitchison",
-      "name": "Scott Aitchison",
-      "party": {
-        "code": "CPC",
-        "en": "Conservative",
-        "fr": "Conservateur"
-      },
-      "constituency": {
-        "en": "Parry Sound—Muskoka",
-        "fr": "Parry Sound—Muskoka"
-      },
-      "province": {
-        "en": "Ontario",
-        "fr": "Ontario"
-      },
-      "memberSince": "2025-04-28",
-      "url": {
-        "en": "https://www.ourcommons.ca/members/en/105340",
-        "fr": "https://www.ourcommons.ca/members/fr/105340"
       }
     },
     {
