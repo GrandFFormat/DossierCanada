@@ -1,21 +1,21 @@
 {
- "generatedAt": "2026-12-01T17:01:12.994Z",
+ "generatedAt": "2026-12-02T17:00:51.637Z",
  "source": "https://www.ourcommons.ca/Committees/fr/Meetings",
  "modele": "claude-haiku-4-5",
  "dernierPassage": {
-  "appels": 3,
-  "entree": 120224,
-  "sortie": 4034,
-  "coutUSD": 0.1404
+  "appels": 2,
+  "entree": 71785,
+  "sortie": 2004,
+  "coutUSD": 0.0818
  },
  "joursLus": {
-  "2026-11-25": "2026-12-01",
-  "2026-11-24": "2026-12-01",
-  "2026-11-23": "2026-12-01",
-  "2026-11-20": "2026-12-01",
-  "2026-11-19": "2026-12-01",
-  "2026-11-18": "2026-12-01",
-  "2026-11-17": "2026-12-01",
+  "2026-11-25": "2026-12-02",
+  "2026-11-24": "2026-12-02",
+  "2026-11-23": "2026-12-02",
+  "2026-11-20": "2026-12-02",
+  "2026-11-19": "2026-12-02",
+  "2026-11-18": "2026-12-02",
+  "2026-11-17": "2026-12-02",
   "2026-11-16": "2026-11-26",
   "2026-11-13": "2026-11-26",
   "2026-11-12": "2026-11-26",
@@ -35,10 +35,43 @@
   "2026-10-23": "2026-11-26",
   "2026-10-22": "2026-11-26",
   "2026-11-27": "2026-11-29",
-  "2026-11-26": "2026-12-01",
-  "2026-11-30": "2026-12-01"
+  "2026-11-26": "2026-12-02",
+  "2026-11-30": "2026-12-02",
+  "2026-12-01": "2026-12-02"
  },
  "seances": [
+  {
+   "id": "CHPC-45-1-57",
+   "date": "2026-12-01",
+   "comite": "CHPC",
+   "comiteNom": "Patrimoine canadien",
+   "sujets": [
+    "Projet de loi C-34, Loi sur les médias sociaux sécuritaires"
+   ],
+   "pls": [
+    "C-34"
+   ],
+   "session": "45-1",
+   "reunion": 57,
+   "heures": "16 h 04 - 19 h 19 (HNE)",
+   "url": null
+  },
+  {
+   "id": "HUMA-45-1-59",
+   "date": "2026-12-01",
+   "comite": "HUMA",
+   "comiteNom": "Ressources humaines, développement des compétences, développement social et condition des personnes handicapées",
+   "sujets": [
+    "Projet de loi S-209"
+   ],
+   "pls": [
+    "S-209"
+   ],
+   "session": "45-1",
+   "reunion": 59,
+   "heures": "11 h 36 - 13 h 26 (HNE)",
+   "url": null
+  },
   {
    "id": "JUST-45-1-49",
    "date": "2026-11-30",
@@ -96,7 +129,8 @@
    "comite": "JUST",
    "comiteNom": "Justice et droits de la personne",
    "sujets": [
-    "Projet de loi C-41"
+    "Projet de loi C-41",
+    "Travaux du Comité"
    ],
    "pls": [
     "C-41"
@@ -400,7 +434,28 @@
    "session": "45-1",
    "reunion": 57,
    "heures": "16 h 31 - 18 h 35 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/SECU/reunion-57/temoignages",
+   "mots": 14903,
+   "resume": {
+    "puces": [
+     "Raquel Dancho (Kildonan—St. Paul, PCC) a présenté le projet de loi C-263 inspiré par la disparition d'Earl Moberg, 81 ans, atteint de démence, en décembre 2023 à Winnipeg. Elle propose un cadre national de consultation fédéral-provincial sur les alertes SILVER pour localiser rapidement les personnes âgées portées disparues.",
+     "Adebusola Adekoya, chercheuse postdoctorale à l'Université de Waterloo, a recommandé d'adapter le cadre au contexte local, de privilégier la mobilisation communautaire et l'accessibilité, d'investir dans l'éducation publique et la formation, et de garantir un financement durable avec évaluation continue.",
+     "Britt Moberg, fille d'Earl Moberg, a témoigné que son père aurait pu être retrouvé vivant si une alerte cellulaire intrusive avait été envoyée rapidement dans la région. Elle a souligné l'impuissance de la famille face aux délais des alertes aux médias sociaux et l'importance du temps critique dans ces situations.",
+     "Christina Scicluna, directrice générale de la Société Alzheimer du Canada, a soutenu les alertes SILVER comme outil utile mais a insisté pour que le cadre intègre la prévention, les collectivités accueillantes, la formation des premiers intervenants, et un suivi adapté aux réalités culturelles et aux personnes traumatisées."
+    ],
+    "pucesEn": [
+     "Raquel Dancho (Kildonan—St. Paul, CPC) presented Bill C-263 inspired by the disappearance of Earl Moberg, 81, with dementia, in December 2023 in Winnipeg. She proposes a national consultation framework between federal and provincial governments on SILVER alerts to quickly locate missing elderly persons.",
+     "Adebusola Adekoya, postdoctoral researcher at University of Waterloo, recommended tailoring the framework to local context, prioritizing community mobilization and accessibility, investing in public education and training, and ensuring sustainable funding with ongoing evaluation.",
+     "Britt Moberg, daughter of Earl Moberg, testified that her father could have been found alive if an intrusive cell alert had been sent quickly in the region. She emphasized the family's helplessness facing delays in social media alerts and the importance of critical timing in such situations.",
+     "Christina Scicluna, CEO of Alzheimer Society of Canada, supported SILVER alerts as a useful tool but insisted the framework integrate prevention, dementia-friendly communities, first responder training, and follow-up adapted to cultural realities and trauma survivors."
+    ],
+    "votes": [],
+    "aSuivre": "La séance du 25 novembre 2026 sera consacrée à la continuation de l'étude du projet de loi C-263.",
+    "aSuivreEn": "The November 25, 2026 meeting will be devoted to continuing the study of Bill C-263."
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-02T17:00:35.392Z",
+   "rejets": 0
   },
   {
    "id": "CHPC-45-1-53",
@@ -418,7 +473,40 @@
    "heures": "15 h 56 - 17 h 57 (HNE)",
    "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/CHPC/reunion-53/temoignages",
    "mots": 22004,
-   "rejets": 1
+   "rejets": 0,
+   "resume": {
+    "puces": [
+     " Laurence Grondin-Robillard (UQAM) a recommandé d'appliquer des normes de sécurité uniformes à toutes les plateformes, peu importe leur taille, en s'inspirant de l'industrie automobile. Elle a proposé de créer une équipe permanente de chercheurs pour tester les algorithmes et les mesures de sécurité, et d'inclure les provinces et peuples autochtones à la Commission.",
+     "Josh Dehaas (Canadian Constitution Foundation) a exprimé des préoccupations quant à la définition floue de « contenu préjudiciable » et au risque que les plateformes censurent massivement du contenu licite pour éviter les amendes. Il a recommandé d'appliquer les obligations par le droit de la responsabilité civile plutôt que de créer un nouvel organisme de réglementation.",
+     "Robin Sherk et Gabrielle Bouchard (Raise the Age Canada) ont appuyé fermement le seuil de 16 ans et demandé que l'article 29 définisse des critères minimaux clairs pour les exemptions, notamment l'élimination des éléments de conception créant une dépendance et permettant aux inconnus de contacter les jeunes.",
+     "Carol Todd (Amanda Todd Legacy Society) a témoigné que les préjudices en ligne sont réels et prévisibles, cités dans les documents internes des entreprises technologiques. Elle a plaidé pour l'adoption rapide du projet de loi et pour des investissements dans l'éducation numérique obligatoire dans les provinces.",
+     "Jenny Yuen (Jeunesse, J'écoute) a rapporté une hausse de 30 % des appels à la crise par texto et demandé l'engagement des jeunes dans la conception des mesures de sécurité, parallèlement aux investissements en santé mentale, littératie numérique et ressources communautaires.",
+     "Matthew Hatfield (OpenMedia) a recommandé d'améliorer l'indépendance institutionnelle de la Commission, d'intégrer l'évaluation des droits (vie privée et liberté d'expression) dans les plans de sécurité, et de clarifier les critères d'exemption avant d'exclure les jeunes des plateformes."
+    ],
+    "pucesEn": [
+     "Laurence Grondin-Robillard (UQAM) recommended applying uniform safety standards to all platforms regardless of size, inspired by the automobile industry. She proposed creating a permanent team of researchers to test algorithms and security measures, and including provinces and Indigenous peoples on the Commission.",
+     "Josh Dehaas (Canadian Constitution Foundation) expressed concerns about the vague definition of \"harmful content\" and the risk that platforms would broadly censor lawful speech to avoid penalties. He recommended enforcing obligations through tort law rather than creating a new regulator.",
+     "Robin Sherk and Gabrielle Bouchard (Raise the Age Canada) strongly supported the 16-year minimum age threshold and requested that section 29 define clear minimum criteria for exemptions, including eliminating addictive design elements and features allowing strangers to contact youth.",
+     "Carol Todd (Amanda Todd Legacy Society) testified that online harms are real and foreseeable, cited in tech companies' internal documents. She urged swift bill adoption and investments in mandatory digital literacy education in provinces.",
+     "Jenny Yuen (Kids Help Phone) reported a 30% increase in crisis text contacts and called for youth engagement in designing safety measures, alongside investments in mental health, digital literacy, and community resources.",
+     "Matthew Hatfield (OpenMedia) recommended enhancing the Commission's institutional independence, integrating rights assessment (privacy and free expression) into security plans, and clarifying exemption criteria before excluding youth from platforms."
+    ],
+    "votes": [
+     {
+      "objet": "Motion d'approbation du budget de 23 250 $ pour l'étude du projet de loi C-34",
+      "objetEn": "Motion to approve the budget of $23,250 for the study of Bill C-34",
+      "pour": 0,
+      "contre": 0,
+      "abstentions": 0,
+      "resultat": "adopte",
+      "appelNominal": false
+     }
+    ],
+    "aSuivre": "Le comité tiendra trois réunions de trois heures : le 24 novembre, le 1er décembre et le 8 décembre, avec deux groupes de témoins par séance. Le greffier demandera aux ministres de comparaître séparément une heure chacun.",
+    "aSuivreEn": "The committee will hold three three-hour meetings: November 24, December 1, and December 8, with two witness panels per session. The clerk will ask ministers to appear separately for one hour each."
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-02T17:00:50.635Z"
   },
   {
    "id": "HUMA-45-1-55",
