@@ -268,7 +268,7 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
     <div class="page-band">
       <div>
         <nav class="crumbs" aria-label="Breadcrumb"><a data-view="apercu" href="/en">DossierCanada</a> <span aria-hidden="true">›</span> <span aria-current="page" data-i18n="nav.votes">Votes</span></nav>
-        <h1 class="band-title" id="votesCountTitle">215 votes in the Commons</h1>
+        <h1 class="band-title" id="votesCountTitle">235 votes in the Commons</h1>
         <div class="sub" data-i18n="votes.bandsub">Every recorded vote — who voted what, and by what margin.</div>
       </div>
     </div>
@@ -295,48 +295,117 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
 
 
     <div id="votesList"><!--ssr--><div class="vote-card">
-    <div class="vc-head" onclick="toggleVoteCard('vc-c215', event)">
-      <span class="result-badge rejete">Negatived</span>
+    <div class="vc-head" onclick="toggleVoteCard('vc-c235', event)">
+      <span class="result-badge adopte">Agreed To</span>
       <div class="vc-head-main">
-        <h3>Motion to adjourn the House</h3>
-        <div class="vc-meta">2026-11-30 · Recorded vote · Motion</div>
+        <h3>Motion to proceed to Orders of the Day</h3>
+        <div class="vc-meta">2026-12-02 · Recorded vote · Motion</div>
       </div>
       <div class="vc-counts">
-        <span class="vcc pour"><b>110</b> Yea</span>
-        <span class="vcc contre"><b>166</b> Nay</span>
-        <span class="vcc abst"><b>8</b> paired</span>
+        <span class="vcc pour"><b>169</b> Yea</span>
+        <span class="vcc contre"><b>153</b> Nay</span>
+        <span class="vcc abst"><b>6</b> paired</span>
       </div>
-      <span class="vc-toggle" id="vctog-vc-c215">+</span>
+      <span class="vc-toggle" id="vctog-vc-c235">+</span>
     </div>
-    <div class="bar vc-bar" onclick="toggleVoteCard('vc-c215', event)">
-      <div class="seg pour" style="width:38.73%"></div>
-      <div class="seg contre" style="width:58.45%"></div>
-      <div class="seg abst" style="width:2.82%"></div>
+    <div class="bar vc-bar" onclick="toggleVoteCard('vc-c235', event)">
+      <div class="seg pour" style="width:51.52%"></div>
+      <div class="seg contre" style="width:46.65%"></div>
+      <div class="seg abst" style="width:1.83%"></div>
     </div>
-    <div class="vc-detail" id="vc-c215">
+    <div class="vc-detail" id="vc-c235">
       <div class="vc-pgrid"><div class="vc-pbox">
         <div class="vc-phead" style="background:#D71920; color:#fff">LPC</div>
         <div class="vc-pbody">
-          <div class="vc-prow"><span>Yea</span><b>0</b></div>
-          <div class="vc-prow"><span>Nay</span><b>166</b></div>
-          <div class="vc-prow"><span>Paired</span><b>4</b></div>
+          <div class="vc-prow"><span>Yea</span><b>169</b></div>
+          <div class="vc-prow"><span>Nay</span><b>0</b></div>
+          <div class="vc-prow"><span>Paired</span><b>3</b></div>
         </div>
       </div><div class="vc-pbox">
         <div class="vc-phead" style="background:#1A4782; color:#fff">CPC</div>
         <div class="vc-pbody">
-          <div class="vc-prow"><span>Yea</span><b>91</b></div>
+          <div class="vc-prow"><span>Yea</span><b>0</b></div>
+          <div class="vc-prow"><span>Nay</span><b>127</b></div>
+          <div class="vc-prow"><span>Paired</span><b>3</b></div>
+        </div>
+      </div><div class="vc-pbox">
+        <div class="vc-phead" style="background:#33B2CC; color:#fff">BQ</div>
+        <div class="vc-pbody">
+          <div class="vc-prow"><span>Yea</span><b>0</b></div>
+          <div class="vc-prow"><span>Nay</span><b>21</b></div>
+          <div class="vc-prow"><span>Paired</span><b>0</b></div>
+        </div>
+      </div><div class="vc-pbox">
+        <div class="vc-phead" style="background:#F58220; color:var(--on-candy)">NDP</div>
+        <div class="vc-pbody">
+          <div class="vc-prow"><span>Yea</span><b>0</b></div>
+          <div class="vc-prow"><span>Nay</span><b>4</b></div>
+          <div class="vc-prow"><span>Paired</span><b>0</b></div>
+        </div>
+      </div><div class="vc-pbox">
+        <div class="vc-phead" style="background:#3D9B35; color:#fff">GPC</div>
+        <div class="vc-pbody">
+          <div class="vc-prow"><span>Yea</span><b>0</b></div>
+          <div class="vc-prow"><span>Nay</span><b>1</b></div>
+          <div class="vc-prow"><span>Paired</span><b>0</b></div>
+        </div>
+      </div></div>
+      
+      <div class="vc-foot">
+      <span class="vc-foot-note">Paired is not absent: two members from opposing sides agree not to vote.</span>
+      <a class="bill-more" href="https://www.ourcommons.ca/members/en/votes/45/1/235" target="_blank" rel="noopener" onclick="event.stopPropagation()">Official record → ourcommons.ca</a>
+    </div>
+    </div>
+  </div><div class="vote-card">
+    <div class="vc-head" onclick="toggleVoteCard('vc-c234', event)">
+      <span class="result-badge adopte">Agreed To</span>
+      <div class="vc-head-main">
+        <h3>3rd reading and adoption of Bill C-268, An Act respecting the Spectrum Policy Framework for Canada</h3>
+        <div class="vc-meta">2026-12-02 · Recorded vote · C-268</div>
+      </div>
+      <div class="vc-counts">
+        <span class="vcc pour"><b>322</b> Yea</span>
+        <span class="vcc contre"><b>0</b> Nay</span>
+        <span class="vcc abst"><b>6</b> paired</span>
+      </div>
+      <span class="vc-toggle" id="vctog-vc-c234">+</span>
+    </div>
+    <div class="bar vc-bar" onclick="toggleVoteCard('vc-c234', event)">
+      <div class="seg pour" style="width:98.17%"></div>
+      <div class="seg contre" style="width:0.00%"></div>
+      <div class="seg abst" style="width:1.83%"></div>
+    </div>
+    <div class="vc-detail" id="vc-c234">
+      <div class="vc-pgrid"><div class="vc-pbox">
+        <div class="vc-phead" style="background:#D71920; color:#fff">LPC</div>
+        <div class="vc-pbody">
+          <div class="vc-prow"><span>Yea</span><b>169</b></div>
+          <div class="vc-prow"><span>Nay</span><b>0</b></div>
+          <div class="vc-prow"><span>Paired</span><b>3</b></div>
+        </div>
+      </div><div class="vc-pbox">
+        <div class="vc-phead" style="background:#1A4782; color:#fff">CPC</div>
+        <div class="vc-pbody">
+          <div class="vc-prow"><span>Yea</span><b>127</b></div>
           <div class="vc-prow"><span>Nay</span><b>0</b></div>
           <div class="vc-prow"><span>Paired</span><b>3</b></div>
         </div>
       </div><div class="vc-pbox">
         <div class="vc-phead" style="background:#33B2CC; color:#fff">BQ</div>
         <div class="vc-pbody">
-          <div class="vc-prow"><span>Yea</span><b>18</b></div>
+          <div class="vc-prow"><span>Yea</span><b>21</b></div>
           <div class="vc-prow"><span>Nay</span><b>0</b></div>
-          <div class="vc-prow"><span>Paired</span><b>1</b></div>
+          <div class="vc-prow"><span>Paired</span><b>0</b></div>
         </div>
       </div><div class="vc-pbox">
         <div class="vc-phead" style="background:#F58220; color:var(--on-candy)">NDP</div>
+        <div class="vc-pbody">
+          <div class="vc-prow"><span>Yea</span><b>4</b></div>
+          <div class="vc-prow"><span>Nay</span><b>0</b></div>
+          <div class="vc-prow"><span>Paired</span><b>0</b></div>
+        </div>
+      </div><div class="vc-pbox">
+        <div class="vc-phead" style="background:#3D9B35; color:#fff">GPC</div>
         <div class="vc-pbody">
           <div class="vc-prow"><span>Yea</span><b>1</b></div>
           <div class="vc-prow"><span>Nay</span><b>0</b></div>
@@ -346,207 +415,228 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
       
       <div class="vc-foot">
       <span class="vc-foot-note">Paired is not absent: two members from opposing sides agree not to vote.</span>
-      <a class="bill-more" href="https://www.ourcommons.ca/members/en/votes/45/1/215" target="_blank" rel="noopener" onclick="event.stopPropagation()">Official record → ourcommons.ca</a>
+      <a class="bill-more" href="https://www.ourcommons.ca/members/en/votes/45/1/234" target="_blank" rel="noopener" onclick="event.stopPropagation()">Official record → ourcommons.ca</a>
     </div>
     </div>
   </div><div class="vote-card">
-    <div class="vc-head" onclick="toggleVoteCard('vc-c214', event)">
-      <span class="result-badge adopte">Agreed To</span>
-      <div class="vc-head-main">
-        <h3>Motion to proceed to Orders of the Day</h3>
-        <div class="vc-meta">2026-11-30 · Recorded vote · Motion</div>
-      </div>
-      <div class="vc-counts">
-        <span class="vcc pour"><b>165</b> Yea</span>
-        <span class="vcc contre"><b>153</b> Nay</span>
-        <span class="vcc abst"><b>8</b> paired</span>
-      </div>
-      <span class="vc-toggle" id="vctog-vc-c214">+</span>
-    </div>
-    <div class="bar vc-bar" onclick="toggleVoteCard('vc-c214', event)">
-      <div class="seg pour" style="width:50.61%"></div>
-      <div class="seg contre" style="width:46.93%"></div>
-      <div class="seg abst" style="width:2.45%"></div>
-    </div>
-    <div class="vc-detail" id="vc-c214">
-      <div class="vc-pgrid"><div class="vc-pbox">
-        <div class="vc-phead" style="background:#D71920; color:#fff">LPC</div>
-        <div class="vc-pbody">
-          <div class="vc-prow"><span>Yea</span><b>165</b></div>
-          <div class="vc-prow"><span>Nay</span><b>0</b></div>
-          <div class="vc-prow"><span>Paired</span><b>4</b></div>
-        </div>
-      </div><div class="vc-pbox">
-        <div class="vc-phead" style="background:#1A4782; color:#fff">CPC</div>
-        <div class="vc-pbody">
-          <div class="vc-prow"><span>Yea</span><b>0</b></div>
-          <div class="vc-prow"><span>Nay</span><b>129</b></div>
-          <div class="vc-prow"><span>Paired</span><b>3</b></div>
-        </div>
-      </div><div class="vc-pbox">
-        <div class="vc-phead" style="background:#33B2CC; color:#fff">BQ</div>
-        <div class="vc-pbody">
-          <div class="vc-prow"><span>Yea</span><b>0</b></div>
-          <div class="vc-prow"><span>Nay</span><b>20</b></div>
-          <div class="vc-prow"><span>Paired</span><b>1</b></div>
-        </div>
-      </div><div class="vc-pbox">
-        <div class="vc-phead" style="background:#F58220; color:var(--on-candy)">NDP</div>
-        <div class="vc-pbody">
-          <div class="vc-prow"><span>Yea</span><b>0</b></div>
-          <div class="vc-prow"><span>Nay</span><b>4</b></div>
-          <div class="vc-prow"><span>Paired</span><b>0</b></div>
-        </div>
-      </div></div>
-      
-      <div class="vc-foot">
-      <span class="vc-foot-note">Paired is not absent: two members from opposing sides agree not to vote.</span>
-      <a class="bill-more" href="https://www.ourcommons.ca/members/en/votes/45/1/214" target="_blank" rel="noopener" onclick="event.stopPropagation()">Official record → ourcommons.ca</a>
-    </div>
-    </div>
-  </div><div class="vote-card">
-    <div class="vc-head" onclick="toggleVoteCard('vc-c213', event)">
-      <span class="result-badge adopte">Agreed To</span>
-      <div class="vc-head-main">
-        <h3>3rd reading and adoption of Bill C-31, A second Act to implement certain provisions of the budget tabled in Parliament on November 4, 2025 - all remaining provisions of the bill</h3>
-        <div class="vc-meta">2026-11-30 · Recorded vote · C-31</div>
-      </div>
-      <div class="vc-counts">
-        <span class="vcc pour"><b>168</b> Yea</span>
-        <span class="vcc contre"><b>153</b> Nay</span>
-        <span class="vcc abst"><b>8</b> paired</span>
-      </div>
-      <span class="vc-toggle" id="vctog-vc-c213">+</span>
-    </div>
-    <div class="bar vc-bar" onclick="toggleVoteCard('vc-c213', event)">
-      <div class="seg pour" style="width:51.06%"></div>
-      <div class="seg contre" style="width:46.50%"></div>
-      <div class="seg abst" style="width:2.43%"></div>
-    </div>
-    <div class="vc-detail" id="vc-c213">
-      <div class="vc-pgrid"><div class="vc-pbox">
-        <div class="vc-phead" style="background:#D71920; color:#fff">LPC</div>
-        <div class="vc-pbody">
-          <div class="vc-prow"><span>Yea</span><b>168</b></div>
-          <div class="vc-prow"><span>Nay</span><b>0</b></div>
-          <div class="vc-prow"><span>Paired</span><b>4</b></div>
-        </div>
-      </div><div class="vc-pbox">
-        <div class="vc-phead" style="background:#1A4782; color:#fff">CPC</div>
-        <div class="vc-pbody">
-          <div class="vc-prow"><span>Yea</span><b>0</b></div>
-          <div class="vc-prow"><span>Nay</span><b>130</b></div>
-          <div class="vc-prow"><span>Paired</span><b>3</b></div>
-        </div>
-      </div><div class="vc-pbox">
-        <div class="vc-phead" style="background:#33B2CC; color:#fff">BQ</div>
-        <div class="vc-pbody">
-          <div class="vc-prow"><span>Yea</span><b>0</b></div>
-          <div class="vc-prow"><span>Nay</span><b>20</b></div>
-          <div class="vc-prow"><span>Paired</span><b>1</b></div>
-        </div>
-      </div><div class="vc-pbox">
-        <div class="vc-phead" style="background:#F58220; color:var(--on-candy)">NDP</div>
-        <div class="vc-pbody">
-          <div class="vc-prow"><span>Yea</span><b>0</b></div>
-          <div class="vc-prow"><span>Nay</span><b>3</b></div>
-          <div class="vc-prow"><span>Paired</span><b>0</b></div>
-        </div>
-      </div></div>
-      
-      <div class="vc-foot">
-      <span class="vc-foot-note">Paired is not absent: two members from opposing sides agree not to vote.</span>
-      <a class="bill-more" href="https://www.ourcommons.ca/members/en/votes/45/1/213" target="_blank" rel="noopener" onclick="event.stopPropagation()">Official record → ourcommons.ca</a>
-    </div>
-    </div>
-  </div><div class="vote-card">
-    <div class="vc-head" onclick="toggleVoteCard('vc-c212', event)">
-      <span class="result-badge adopte">Agreed To</span>
-      <div class="vc-head-main">
-        <h3>3rd reading and adoption of Bill C-31, A second Act to implement certain provisions of the budget tabled in Parliament on November 4, 2025 - Part 4, Division 17 (that is Clauses 339 to 364)</h3>
-        <div class="vc-meta">2026-11-30 · Recorded vote · C-31</div>
-      </div>
-      <div class="vc-counts">
-        <span class="vcc pour"><b>167</b> Yea</span>
-        <span class="vcc contre"><b>155</b> Nay</span>
-        <span class="vcc abst"><b>8</b> paired</span>
-      </div>
-      <span class="vc-toggle" id="vctog-vc-c212">+</span>
-    </div>
-    <div class="bar vc-bar" onclick="toggleVoteCard('vc-c212', event)">
-      <div class="seg pour" style="width:50.61%"></div>
-      <div class="seg contre" style="width:46.97%"></div>
-      <div class="seg abst" style="width:2.42%"></div>
-    </div>
-    <div class="vc-detail" id="vc-c212">
-      <div class="vc-pgrid"><div class="vc-pbox">
-        <div class="vc-phead" style="background:#D71920; color:#fff">LPC</div>
-        <div class="vc-pbody">
-          <div class="vc-prow"><span>Yea</span><b>167</b></div>
-          <div class="vc-prow"><span>Nay</span><b>0</b></div>
-          <div class="vc-prow"><span>Paired</span><b>4</b></div>
-        </div>
-      </div><div class="vc-pbox">
-        <div class="vc-phead" style="background:#1A4782; color:#fff">CPC</div>
-        <div class="vc-pbody">
-          <div class="vc-prow"><span>Yea</span><b>0</b></div>
-          <div class="vc-prow"><span>Nay</span><b>131</b></div>
-          <div class="vc-prow"><span>Paired</span><b>3</b></div>
-        </div>
-      </div><div class="vc-pbox">
-        <div class="vc-phead" style="background:#33B2CC; color:#fff">BQ</div>
-        <div class="vc-pbody">
-          <div class="vc-prow"><span>Yea</span><b>0</b></div>
-          <div class="vc-prow"><span>Nay</span><b>20</b></div>
-          <div class="vc-prow"><span>Paired</span><b>1</b></div>
-        </div>
-      </div><div class="vc-pbox">
-        <div class="vc-phead" style="background:#F58220; color:var(--on-candy)">NDP</div>
-        <div class="vc-pbody">
-          <div class="vc-prow"><span>Yea</span><b>0</b></div>
-          <div class="vc-prow"><span>Nay</span><b>4</b></div>
-          <div class="vc-prow"><span>Paired</span><b>0</b></div>
-        </div>
-      </div></div>
-      
-      <div class="vc-foot">
-      <span class="vc-foot-note">Paired is not absent: two members from opposing sides agree not to vote.</span>
-      <a class="bill-more" href="https://www.ourcommons.ca/members/en/votes/45/1/212" target="_blank" rel="noopener" onclick="event.stopPropagation()">Official record → ourcommons.ca</a>
-    </div>
-    </div>
-  </div><div class="vote-card">
-    <div class="vc-head" onclick="toggleVoteCard('vc-c211', event)">
+    <div class="vc-head" onclick="toggleVoteCard('vc-c233', event)">
       <span class="result-badge rejete">Negatived</span>
       <div class="vc-head-main">
-        <h3>Bill C-31, A second Act to implement certain provisions of the budget tabled in Parliament on November 4, 2025 (recommittal to a committee)</h3>
-        <div class="vc-meta">2026-11-30 · Recorded vote · C-31</div>
+        <h3>2nd reading of Bill C-255, An Act to amend the Criminal Code (mischief — religious property)</h3>
+        <div class="vc-meta">2026-12-02 · Recorded vote · C-255</div>
       </div>
       <div class="vc-counts">
-        <span class="vcc pour"><b>154</b> Yea</span>
-        <span class="vcc contre"><b>169</b> Nay</span>
-        <span class="vcc abst"><b>8</b> paired</span>
+        <span class="vcc pour"><b>129</b> Yea</span>
+        <span class="vcc contre"><b>194</b> Nay</span>
+        <span class="vcc abst"><b>6</b> paired</span>
       </div>
-      <span class="vc-toggle" id="vctog-vc-c211">+</span>
+      <span class="vc-toggle" id="vctog-vc-c233">+</span>
     </div>
-    <div class="bar vc-bar" onclick="toggleVoteCard('vc-c211', event)">
-      <div class="seg pour" style="width:46.53%"></div>
-      <div class="seg contre" style="width:51.06%"></div>
-      <div class="seg abst" style="width:2.42%"></div>
+    <div class="bar vc-bar" onclick="toggleVoteCard('vc-c233', event)">
+      <div class="seg pour" style="width:39.21%"></div>
+      <div class="seg contre" style="width:58.97%"></div>
+      <div class="seg abst" style="width:1.82%"></div>
     </div>
-    <div class="vc-detail" id="vc-c211">
+    <div class="vc-detail" id="vc-c233">
       <div class="vc-pgrid"><div class="vc-pbox">
         <div class="vc-phead" style="background:#D71920; color:#fff">LPC</div>
         <div class="vc-pbody">
           <div class="vc-prow"><span>Yea</span><b>0</b></div>
           <div class="vc-prow"><span>Nay</span><b>168</b></div>
-          <div class="vc-prow"><span>Paired</span><b>4</b></div>
+          <div class="vc-prow"><span>Paired</span><b>3</b></div>
         </div>
       </div><div class="vc-pbox">
         <div class="vc-phead" style="background:#1A4782; color:#fff">CPC</div>
         <div class="vc-pbody">
-          <div class="vc-prow"><span>Yea</span><b>131</b></div>
+          <div class="vc-prow"><span>Yea</span><b>129</b></div>
           <div class="vc-prow"><span>Nay</span><b>0</b></div>
           <div class="vc-prow"><span>Paired</span><b>3</b></div>
+        </div>
+      </div><div class="vc-pbox">
+        <div class="vc-phead" style="background:#33B2CC; color:#fff">BQ</div>
+        <div class="vc-pbody">
+          <div class="vc-prow"><span>Yea</span><b>0</b></div>
+          <div class="vc-prow"><span>Nay</span><b>21</b></div>
+          <div class="vc-prow"><span>Paired</span><b>0</b></div>
+        </div>
+      </div><div class="vc-pbox">
+        <div class="vc-phead" style="background:#F58220; color:var(--on-candy)">NDP</div>
+        <div class="vc-pbody">
+          <div class="vc-prow"><span>Yea</span><b>0</b></div>
+          <div class="vc-prow"><span>Nay</span><b>4</b></div>
+          <div class="vc-prow"><span>Paired</span><b>0</b></div>
+        </div>
+      </div><div class="vc-pbox">
+        <div class="vc-phead" style="background:#3D9B35; color:#fff">GPC</div>
+        <div class="vc-pbody">
+          <div class="vc-prow"><span>Yea</span><b>0</b></div>
+          <div class="vc-prow"><span>Nay</span><b>1</b></div>
+          <div class="vc-prow"><span>Paired</span><b>0</b></div>
+        </div>
+      </div></div>
+      
+      <div class="vc-foot">
+      <span class="vc-foot-note">Paired is not absent: two members from opposing sides agree not to vote.</span>
+      <a class="bill-more" href="https://www.ourcommons.ca/members/en/votes/45/1/233" target="_blank" rel="noopener" onclick="event.stopPropagation()">Official record → ourcommons.ca</a>
+    </div>
+    </div>
+  </div><div class="vote-card">
+    <div class="vc-head" onclick="toggleVoteCard('vc-c232', event)">
+      <span class="result-badge rejete">Negatived</span>
+      <div class="vc-head-main">
+        <h3>2nd reading of Bill C-261, An Act to amend the Old Age Security Act (amount of full pension)</h3>
+        <div class="vc-meta">2026-12-02 · Recorded vote · C-261</div>
+      </div>
+      <div class="vc-counts">
+        <span class="vcc pour"><b>146</b> Yea</span>
+        <span class="vcc contre"><b>164</b> Nay</span>
+        <span class="vcc abst"><b>6</b> paired</span>
+      </div>
+      <span class="vc-toggle" id="vctog-vc-c232">+</span>
+    </div>
+    <div class="bar vc-bar" onclick="toggleVoteCard('vc-c232', event)">
+      <div class="seg pour" style="width:46.20%"></div>
+      <div class="seg contre" style="width:51.90%"></div>
+      <div class="seg abst" style="width:1.90%"></div>
+    </div>
+    <div class="vc-detail" id="vc-c232">
+      <div class="vc-pgrid"><div class="vc-pbox">
+        <div class="vc-phead" style="background:#D71920; color:#fff">LPC</div>
+        <div class="vc-pbody">
+          <div class="vc-prow"><span>Yea</span><b>0</b></div>
+          <div class="vc-prow"><span>Nay</span><b>164</b></div>
+          <div class="vc-prow"><span>Paired</span><b>3</b></div>
+        </div>
+      </div><div class="vc-pbox">
+        <div class="vc-phead" style="background:#1A4782; color:#fff">CPC</div>
+        <div class="vc-pbody">
+          <div class="vc-prow"><span>Yea</span><b>120</b></div>
+          <div class="vc-prow"><span>Nay</span><b>0</b></div>
+          <div class="vc-prow"><span>Paired</span><b>3</b></div>
+        </div>
+      </div><div class="vc-pbox">
+        <div class="vc-phead" style="background:#33B2CC; color:#fff">BQ</div>
+        <div class="vc-pbody">
+          <div class="vc-prow"><span>Yea</span><b>21</b></div>
+          <div class="vc-prow"><span>Nay</span><b>0</b></div>
+          <div class="vc-prow"><span>Paired</span><b>0</b></div>
+        </div>
+      </div><div class="vc-pbox">
+        <div class="vc-phead" style="background:#F58220; color:var(--on-candy)">NDP</div>
+        <div class="vc-pbody">
+          <div class="vc-prow"><span>Yea</span><b>4</b></div>
+          <div class="vc-prow"><span>Nay</span><b>0</b></div>
+          <div class="vc-prow"><span>Paired</span><b>0</b></div>
+        </div>
+      </div><div class="vc-pbox">
+        <div class="vc-phead" style="background:#3D9B35; color:#fff">GPC</div>
+        <div class="vc-pbody">
+          <div class="vc-prow"><span>Yea</span><b>1</b></div>
+          <div class="vc-prow"><span>Nay</span><b>0</b></div>
+          <div class="vc-prow"><span>Paired</span><b>0</b></div>
+        </div>
+      </div></div>
+      
+      <div class="vc-foot">
+      <span class="vc-foot-note">Paired is not absent: two members from opposing sides agree not to vote.</span>
+      <a class="bill-more" href="https://www.ourcommons.ca/members/en/votes/45/1/232" target="_blank" rel="noopener" onclick="event.stopPropagation()">Official record → ourcommons.ca</a>
+    </div>
+    </div>
+  </div><div class="vote-card">
+    <div class="vc-head" onclick="toggleVoteCard('vc-c231', event)">
+      <span class="result-badge adopte">Agreed To</span>
+      <div class="vc-head-main">
+        <h3>Concurrence at report stage of Bill C-39, An Act respecting certain measures to strengthen the economy</h3>
+        <div class="vc-meta">2026-12-01 · Recorded vote · C-39</div>
+      </div>
+      <div class="vc-counts">
+        <span class="vcc pour"><b>167</b> Yea</span>
+        <span class="vcc contre"><b>149</b> Nay</span>
+        <span class="vcc abst"><b>10</b> paired</span>
+      </div>
+      <span class="vc-toggle" id="vctog-vc-c231">+</span>
+    </div>
+    <div class="bar vc-bar" onclick="toggleVoteCard('vc-c231', event)">
+      <div class="seg pour" style="width:51.23%"></div>
+      <div class="seg contre" style="width:45.71%"></div>
+      <div class="seg abst" style="width:3.07%"></div>
+    </div>
+    <div class="vc-detail" id="vc-c231">
+      <div class="vc-pgrid"><div class="vc-pbox">
+        <div class="vc-phead" style="background:#D71920; color:#fff">LPC</div>
+        <div class="vc-pbody">
+          <div class="vc-prow"><span>Yea</span><b>167</b></div>
+          <div class="vc-prow"><span>Nay</span><b>0</b></div>
+          <div class="vc-prow"><span>Paired</span><b>5</b></div>
+        </div>
+      </div><div class="vc-pbox">
+        <div class="vc-phead" style="background:#1A4782; color:#fff">CPC</div>
+        <div class="vc-pbody">
+          <div class="vc-prow"><span>Yea</span><b>0</b></div>
+          <div class="vc-prow"><span>Nay</span><b>124</b></div>
+          <div class="vc-prow"><span>Paired</span><b>4</b></div>
+        </div>
+      </div><div class="vc-pbox">
+        <div class="vc-phead" style="background:#33B2CC; color:#fff">BQ</div>
+        <div class="vc-pbody">
+          <div class="vc-prow"><span>Yea</span><b>0</b></div>
+          <div class="vc-prow"><span>Nay</span><b>20</b></div>
+          <div class="vc-prow"><span>Paired</span><b>1</b></div>
+        </div>
+      </div><div class="vc-pbox">
+        <div class="vc-phead" style="background:#F58220; color:var(--on-candy)">NDP</div>
+        <div class="vc-pbody">
+          <div class="vc-prow"><span>Yea</span><b>0</b></div>
+          <div class="vc-prow"><span>Nay</span><b>4</b></div>
+          <div class="vc-prow"><span>Paired</span><b>0</b></div>
+        </div>
+      </div><div class="vc-pbox">
+        <div class="vc-phead" style="background:#3D9B35; color:#fff">GPC</div>
+        <div class="vc-pbody">
+          <div class="vc-prow"><span>Yea</span><b>0</b></div>
+          <div class="vc-prow"><span>Nay</span><b>1</b></div>
+          <div class="vc-prow"><span>Paired</span><b>0</b></div>
+        </div>
+      </div></div>
+      
+      <div class="vc-foot">
+      <span class="vc-foot-note">Paired is not absent: two members from opposing sides agree not to vote.</span>
+      <a class="bill-more" href="https://www.ourcommons.ca/members/en/votes/45/1/231" target="_blank" rel="noopener" onclick="event.stopPropagation()">Official record → ourcommons.ca</a>
+    </div>
+    </div>
+  </div><div class="vote-card">
+    <div class="vc-head" onclick="toggleVoteCard('vc-c230', event)">
+      <span class="result-badge rejete">Negatived</span>
+      <div class="vc-head-main">
+        <h3>Bill C-39, An Act respecting certain measures to strengthen the economy (report stage motion) (Motion No. 216)</h3>
+        <div class="vc-meta">2026-12-01 · Recorded vote · C-39</div>
+      </div>
+      <div class="vc-counts">
+        <span class="vcc pour"><b>149</b> Yea</span>
+        <span class="vcc contre"><b>167</b> Nay</span>
+        <span class="vcc abst"><b>10</b> paired</span>
+      </div>
+      <span class="vc-toggle" id="vctog-vc-c230">+</span>
+    </div>
+    <div class="bar vc-bar" onclick="toggleVoteCard('vc-c230', event)">
+      <div class="seg pour" style="width:45.71%"></div>
+      <div class="seg contre" style="width:51.23%"></div>
+      <div class="seg abst" style="width:3.07%"></div>
+    </div>
+    <div class="vc-detail" id="vc-c230">
+      <div class="vc-pgrid"><div class="vc-pbox">
+        <div class="vc-phead" style="background:#D71920; color:#fff">LPC</div>
+        <div class="vc-pbody">
+          <div class="vc-prow"><span>Yea</span><b>0</b></div>
+          <div class="vc-prow"><span>Nay</span><b>167</b></div>
+          <div class="vc-prow"><span>Paired</span><b>5</b></div>
+        </div>
+      </div><div class="vc-pbox">
+        <div class="vc-phead" style="background:#1A4782; color:#fff">CPC</div>
+        <div class="vc-pbody">
+          <div class="vc-prow"><span>Yea</span><b>124</b></div>
+          <div class="vc-prow"><span>Nay</span><b>0</b></div>
+          <div class="vc-prow"><span>Paired</span><b>4</b></div>
         </div>
       </div><div class="vc-pbox">
         <div class="vc-phead" style="background:#33B2CC; color:#fff">BQ</div>
@@ -558,73 +648,25 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
       </div><div class="vc-pbox">
         <div class="vc-phead" style="background:#F58220; color:var(--on-candy)">NDP</div>
         <div class="vc-pbody">
-          <div class="vc-prow"><span>Yea</span><b>3</b></div>
-          <div class="vc-prow"><span>Nay</span><b>1</b></div>
-          <div class="vc-prow"><span>Paired</span><b>0</b></div>
-        </div>
-      </div></div>
-      
-      <div class="vc-foot">
-      <span class="vc-foot-note">Paired is not absent: two members from opposing sides agree not to vote.</span>
-      <a class="bill-more" href="https://www.ourcommons.ca/members/en/votes/45/1/211" target="_blank" rel="noopener" onclick="event.stopPropagation()">Official record → ourcommons.ca</a>
-    </div>
-    </div>
-  </div><div class="vote-card">
-    <div class="vc-head" onclick="toggleVoteCard('vc-c210', event)">
-      <span class="result-badge adopte">Agreed To</span>
-      <div class="vc-head-main">
-        <h3>Time allocation for Bill C-39, An Act respecting certain measures to strengthen the economy</h3>
-        <div class="vc-meta">2026-11-30 · Recorded vote · C-39</div>
-      </div>
-      <div class="vc-counts">
-        <span class="vcc pour"><b>167</b> Yea</span>
-        <span class="vcc contre"><b>155</b> Nay</span>
-        <span class="vcc abst"><b>8</b> paired</span>
-      </div>
-      <span class="vc-toggle" id="vctog-vc-c210">+</span>
-    </div>
-    <div class="bar vc-bar" onclick="toggleVoteCard('vc-c210', event)">
-      <div class="seg pour" style="width:50.61%"></div>
-      <div class="seg contre" style="width:46.97%"></div>
-      <div class="seg abst" style="width:2.42%"></div>
-    </div>
-    <div class="vc-detail" id="vc-c210">
-      <div class="vc-pgrid"><div class="vc-pbox">
-        <div class="vc-phead" style="background:#D71920; color:#fff">LPC</div>
-        <div class="vc-pbody">
-          <div class="vc-prow"><span>Yea</span><b>167</b></div>
+          <div class="vc-prow"><span>Yea</span><b>4</b></div>
           <div class="vc-prow"><span>Nay</span><b>0</b></div>
-          <div class="vc-prow"><span>Paired</span><b>4</b></div>
+          <div class="vc-prow"><span>Paired</span><b>0</b></div>
         </div>
       </div><div class="vc-pbox">
-        <div class="vc-phead" style="background:#1A4782; color:#fff">CPC</div>
+        <div class="vc-phead" style="background:#3D9B35; color:#fff">GPC</div>
         <div class="vc-pbody">
-          <div class="vc-prow"><span>Yea</span><b>0</b></div>
-          <div class="vc-prow"><span>Nay</span><b>131</b></div>
-          <div class="vc-prow"><span>Paired</span><b>3</b></div>
-        </div>
-      </div><div class="vc-pbox">
-        <div class="vc-phead" style="background:#33B2CC; color:#fff">BQ</div>
-        <div class="vc-pbody">
-          <div class="vc-prow"><span>Yea</span><b>0</b></div>
-          <div class="vc-prow"><span>Nay</span><b>20</b></div>
-          <div class="vc-prow"><span>Paired</span><b>1</b></div>
-        </div>
-      </div><div class="vc-pbox">
-        <div class="vc-phead" style="background:#F58220; color:var(--on-candy)">NDP</div>
-        <div class="vc-pbody">
-          <div class="vc-prow"><span>Yea</span><b>0</b></div>
-          <div class="vc-prow"><span>Nay</span><b>4</b></div>
+          <div class="vc-prow"><span>Yea</span><b>1</b></div>
+          <div class="vc-prow"><span>Nay</span><b>0</b></div>
           <div class="vc-prow"><span>Paired</span><b>0</b></div>
         </div>
       </div></div>
       
       <div class="vc-foot">
       <span class="vc-foot-note">Paired is not absent: two members from opposing sides agree not to vote.</span>
-      <a class="bill-more" href="https://www.ourcommons.ca/members/en/votes/45/1/210" target="_blank" rel="noopener" onclick="event.stopPropagation()">Official record → ourcommons.ca</a>
+      <a class="bill-more" href="https://www.ourcommons.ca/members/en/votes/45/1/230" target="_blank" rel="noopener" onclick="event.stopPropagation()">Official record → ourcommons.ca</a>
     </div>
     </div>
-  </div><button class="votes-more" onclick="loadMoreVotes()">See 6 more — 6 of 215 shown</button><!--/ssr--></div>
+  </div><button class="votes-more" onclick="loadMoreVotes()">See 6 more — 6 of 235 shown</button><!--/ssr--></div>
     <div class="info-box" id="votesInfoBox">
       <b data-i18n="votes.info.b">On the “who voted what” detail</b> <span data-i18n="votes.info.text">— the House of Commons publishes each member's name for every recorded (nominal) vote (Yea / Nay / paired). The by-member breakdown above (the "+" button on each row) comes directly from that official source (ourcommons.ca), not an estimate. The party shown next to each name is taken from the current House roster; people who have since left the House appear separately under "Former members".</span>
     </div>

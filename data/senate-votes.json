@@ -4,9 +4,479 @@
     "fr": "https://sencanada.ca/fr/dans-la-chambre/votes/45-1"
   },
   "session": "45-1",
-  "scrapedAt": "2026-12-02T05:15:02.723Z",
-  "count": 37,
+  "scrapedAt": "2026-12-03T09:42:09.638Z",
+  "count": 38,
   "votes": [
+    {
+      "id": 713682,
+      "date": "2026-12-02",
+      "title": {
+        "en": "An Act respecting lawful access – C-22 – Third Reading – Amendment (Sen. Deacon (NS))",
+        "fr": "Loi concernant l'accès légal – C-22 – Troisième lecture – Amendement (sén. Deacon (N.-É.))"
+      },
+      "billNumber": "C-22",
+      "totals": {
+        "yea": 32,
+        "nay": 38,
+        "abstention": 4,
+        "total": 74
+      },
+      "result": {
+        "en": "Defeated",
+        "fr": "Rejeté"
+      },
+      "passed": false,
+      "url": {
+        "en": "https://sencanada.ca/en/in-the-chamber/votes/details/713682/45-1",
+        "fr": "https://sencanada.ca/fr/dans-la-chambre/votes/details/713682/45-1"
+      },
+      "ballots": [
+        {
+          "name": "Ringuette, Pierrette",
+          "affiliation": "ISG",
+          "province": "New Brunswick",
+          "vote": "nay"
+        },
+        {
+          "name": "Downe, Percy E.",
+          "affiliation": "CSG",
+          "province": "Prince Edward Island",
+          "vote": "nay"
+        },
+        {
+          "name": "Manning, Fabian",
+          "affiliation": "C",
+          "province": "Newfoundland and Labrador",
+          "vote": "nay"
+        },
+        {
+          "name": "MacDonald, Michael L.",
+          "affiliation": "C",
+          "province": "Nova Scotia",
+          "vote": "yea"
+        },
+        {
+          "name": "Martin, Yonah",
+          "affiliation": "C",
+          "province": "British Columbia",
+          "vote": "nay"
+        },
+        {
+          "name": "Brazeau, Patrick",
+          "affiliation": "Non-affiliated",
+          "province": "Quebec",
+          "vote": "abstention"
+        },
+        {
+          "name": "Housakos, Leo",
+          "affiliation": "C",
+          "province": "Quebec",
+          "vote": "nay"
+        },
+        {
+          "name": "Carignan, Claude",
+          "affiliation": "C",
+          "province": "Quebec",
+          "vote": "nay"
+        },
+        {
+          "name": "Ataullahjan, Salma",
+          "affiliation": "C",
+          "province": "Ontario",
+          "vote": "yea"
+        },
+        {
+          "name": "Verner, Josée",
+          "affiliation": "CSG",
+          "province": "Quebec",
+          "vote": "yea"
+        },
+        {
+          "name": "Batters, Denise",
+          "affiliation": "C",
+          "province": "Saskatchewan",
+          "vote": "yea"
+        },
+        {
+          "name": "Tannas, Scott",
+          "affiliation": "CSG",
+          "province": "Alberta",
+          "vote": "yea"
+        },
+        {
+          "name": "Harder, Peter",
+          "affiliation": "PSG",
+          "province": "Ontario",
+          "vote": "nay"
+        },
+        {
+          "name": "Petitclerc, Chantal",
+          "affiliation": "ISG",
+          "province": "Quebec",
+          "vote": "yea"
+        },
+        {
+          "name": "Woo, Yuen Pau",
+          "affiliation": "ISG",
+          "province": "British Columbia",
+          "vote": "yea"
+        },
+        {
+          "name": "Cormier, René",
+          "affiliation": "ISG",
+          "province": "New Brunswick",
+          "vote": "abstention"
+        },
+        {
+          "name": "Pate, Kim",
+          "affiliation": "ISG",
+          "province": "Ontario",
+          "vote": "yea"
+        },
+        {
+          "name": "Dean, Tony",
+          "affiliation": "ISG",
+          "province": "Ontario",
+          "vote": "nay"
+        },
+        {
+          "name": "Bernard, Wanda Thomas",
+          "affiliation": "PSG",
+          "province": "Nova Scotia",
+          "vote": "yea"
+        },
+        {
+          "name": "Moncion, Lucie",
+          "affiliation": "ISG",
+          "province": "Ontario",
+          "vote": "yea"
+        },
+        {
+          "name": "McCallum, Mary Jane",
+          "affiliation": "C",
+          "province": "Manitoba",
+          "vote": "yea"
+        },
+        {
+          "name": "Coyle, Mary",
+          "affiliation": "ISG",
+          "province": "Nova Scotia",
+          "vote": "yea"
+        },
+        {
+          "name": "Black, Robert",
+          "affiliation": "CSG",
+          "province": "Ontario",
+          "vote": "yea"
+        },
+        {
+          "name": "Ravalia, Mohamed-Iqbal",
+          "affiliation": "ISG",
+          "province": "Newfoundland and Labrador",
+          "vote": "yea"
+        },
+        {
+          "name": "Dalphond, Pierre J.",
+          "affiliation": "ISG",
+          "province": "Quebec",
+          "vote": "nay"
+        },
+        {
+          "name": "Deacon, Colin",
+          "affiliation": "CSG",
+          "province": "Nova Scotia",
+          "vote": "yea"
+        },
+        {
+          "name": "Miville-Dechêne, Julie",
+          "affiliation": "PSG",
+          "province": "Quebec",
+          "vote": "nay"
+        },
+        {
+          "name": "Klyne, Marty",
+          "affiliation": "PSG",
+          "province": "Saskatchewan",
+          "vote": "nay"
+        },
+        {
+          "name": "Boehm, Peter M.",
+          "affiliation": "ISG",
+          "province": "Ontario",
+          "vote": "nay"
+        },
+        {
+          "name": "LaBoucane-Benson, Patti",
+          "affiliation": "GRO",
+          "province": "Alberta",
+          "vote": "nay"
+        },
+        {
+          "name": "Francis, Brian",
+          "affiliation": "PSG",
+          "province": "Prince Edward Island",
+          "vote": "nay"
+        },
+        {
+          "name": "Moodie, Rosemary",
+          "affiliation": "ISG",
+          "province": "Ontario",
+          "vote": "yea"
+        },
+        {
+          "name": "Duncan, Pat",
+          "affiliation": "GRO",
+          "province": "Yukon",
+          "vote": "nay"
+        },
+        {
+          "name": "Loffreda, Tony",
+          "affiliation": "ISG",
+          "province": "Quebec",
+          "vote": "nay"
+        },
+        {
+          "name": "Quinn, Jim",
+          "affiliation": "C",
+          "province": "New Brunswick",
+          "vote": "yea"
+        },
+        {
+          "name": "Yussuff, Hassan",
+          "affiliation": "ISG",
+          "province": "Ontario",
+          "vote": "nay"
+        },
+        {
+          "name": "Clement, Bernadette",
+          "affiliation": "ISG",
+          "province": "Ontario",
+          "vote": "yea"
+        },
+        {
+          "name": "Gerba, Amina",
+          "affiliation": "PSG",
+          "province": "Quebec",
+          "vote": "yea"
+        },
+        {
+          "name": "Gignac, Clément",
+          "affiliation": "CSG",
+          "province": "Quebec",
+          "vote": "yea"
+        },
+        {
+          "name": "Osler, Flordeliz (Gigi)",
+          "affiliation": "CSG",
+          "province": "Manitoba",
+          "vote": "yea"
+        },
+        {
+          "name": "Burey, Sharon",
+          "affiliation": "CSG",
+          "province": "Ontario",
+          "vote": "abstention"
+        },
+        {
+          "name": "Cardozo, Andrew",
+          "affiliation": "PSG",
+          "province": "Ontario",
+          "vote": "nay"
+        },
+        {
+          "name": "Patterson, Rebecca",
+          "affiliation": "CSG",
+          "province": "Ontario",
+          "vote": "yea"
+        },
+        {
+          "name": "Petten, Iris G.",
+          "affiliation": "GRO",
+          "province": "Newfoundland and Labrador",
+          "vote": "nay"
+        },
+        {
+          "name": "White, Judy A.",
+          "affiliation": "PSG",
+          "province": "Newfoundland and Labrador",
+          "vote": "nay"
+        },
+        {
+          "name": "Prosper, Paul (PJ)",
+          "affiliation": "CSG",
+          "province": "Nova Scotia",
+          "vote": "yea"
+        },
+        {
+          "name": "McNair, John M.",
+          "affiliation": "ISG",
+          "province": "New Brunswick",
+          "vote": "yea"
+        },
+        {
+          "name": "Ross, Krista",
+          "affiliation": "CSG",
+          "province": "New Brunswick",
+          "vote": "yea"
+        },
+        {
+          "name": "Kingston, Joan",
+          "affiliation": "ISG",
+          "province": "New Brunswick",
+          "vote": "nay"
+        },
+        {
+          "name": "Cuzner, Rodger",
+          "affiliation": "PSG",
+          "province": "Nova Scotia",
+          "vote": "nay"
+        },
+        {
+          "name": "McBean, Marnie",
+          "affiliation": "ISG",
+          "province": "Ontario",
+          "vote": "yea"
+        },
+        {
+          "name": "Senior, Paulette",
+          "affiliation": "ISG",
+          "province": "Ontario",
+          "vote": "yea"
+        },
+        {
+          "name": "Varone, Toni",
+          "affiliation": "ISG",
+          "province": "Ontario",
+          "vote": "nay"
+        },
+        {
+          "name": "Robinson, Mary",
+          "affiliation": "CSG",
+          "province": "Prince Edward Island",
+          "vote": "yea"
+        },
+        {
+          "name": "Oudar, Manuelle",
+          "affiliation": "ISG",
+          "province": "Quebec",
+          "vote": "yea"
+        },
+        {
+          "name": "Boudreau, Victor",
+          "affiliation": "ISG",
+          "province": "New Brunswick",
+          "vote": "nay"
+        },
+        {
+          "name": "Muggli, Tracy",
+          "affiliation": "PSG",
+          "province": "Saskatchewan",
+          "vote": "nay"
+        },
+        {
+          "name": "Adler, Charles S.",
+          "affiliation": "CSG",
+          "province": "Manitoba",
+          "vote": "yea"
+        },
+        {
+          "name": "Fridhandler, Daryl S.",
+          "affiliation": "PSG",
+          "province": "Alberta",
+          "vote": "nay"
+        },
+        {
+          "name": "Moreau, Pierre",
+          "affiliation": "GRO",
+          "province": "Quebec",
+          "vote": "nay"
+        },
+        {
+          "name": "Youance, Suze",
+          "affiliation": "ISG",
+          "province": "Quebec",
+          "vote": "yea"
+        },
+        {
+          "name": "Karetak-Lindell, Nancy",
+          "affiliation": "ISG",
+          "province": "Nunavut",
+          "vote": "nay"
+        },
+        {
+          "name": "Dhillon, Baltej S.",
+          "affiliation": "ISG",
+          "province": "British Columbia",
+          "vote": "nay"
+        },
+        {
+          "name": "Hébert, Martine",
+          "affiliation": "ISG",
+          "province": "Quebec",
+          "vote": "abstention"
+        },
+        {
+          "name": "Wilson, Duncan",
+          "affiliation": "PSG",
+          "province": "British Columbia",
+          "vote": "nay"
+        },
+        {
+          "name": "Arnold, Dawn",
+          "affiliation": "ISG",
+          "province": "New Brunswick",
+          "vote": "nay"
+        },
+        {
+          "name": "Hay, Katherine",
+          "affiliation": "PSG",
+          "province": "Ontario",
+          "vote": "nay"
+        },
+        {
+          "name": "Ince, Tony",
+          "affiliation": "CSG",
+          "province": "Nova Scotia",
+          "vote": "yea"
+        },
+        {
+          "name": "Mohamed, Farah",
+          "affiliation": "ISG",
+          "province": "Ontario",
+          "vote": "nay"
+        },
+        {
+          "name": "Pupatello, Sandra",
+          "affiliation": "GRO",
+          "province": "Ontario",
+          "vote": "nay"
+        },
+        {
+          "name": "Ouellette, Rodney",
+          "affiliation": "Non-affiliated",
+          "province": "New Brunswick",
+          "vote": "nay"
+        },
+        {
+          "name": "Tucker, Geeta",
+          "affiliation": "Non-affiliated",
+          "province": "Manitoba",
+          "vote": "nay"
+        },
+        {
+          "name": "Martel, Richard",
+          "affiliation": "C",
+          "province": "Quebec",
+          "vote": "nay"
+        },
+        {
+          "name": "Pitfield, Thomas",
+          "affiliation": "Non-affiliated",
+          "province": "Quebec",
+          "vote": "nay"
+        }
+      ]
+    },
     {
       "id": 712243,
       "date": "2026-11-24",

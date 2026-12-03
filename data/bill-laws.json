@@ -2,7 +2,7 @@
  "source": "https://www.parl.ca/DocumentViewer (XML de première lecture)",
  "session": "45-1",
  "parser": 2,
- "scrapedAt": "2026-12-02T05:13:12.711Z",
+ "scrapedAt": "2026-12-03T09:39:53.838Z",
  "bills": {
   "13538627": {
    "num": "C-201",
@@ -2898,6 +2898,16 @@
     "Loi fédérale sur l’aide financière aux étudiants"
    ]
   },
+  "14381363": {
+   "num": "C-300",
+   "xml": "https://www.parl.ca/Content/Bills/451/Private/C-300/C-300_1/C-300_E.xml",
+   "en": [
+    "Department of Employment and Social Development Act"
+   ],
+   "fr": [
+    "Loi sur le ministère de l’Emploi et du Développement social"
+   ]
+  },
   "14398856": {
    "num": "S-254",
    "xml": "https://www.parl.ca/Content/Bills/451/Private/S-254/S-254_1/S-254_E.xml",
@@ -2908,6 +2918,16 @@
    "fr": [
     "Code criminel",
     "Loi sur la radiation de condamnations constituant des injustices historiques"
+   ]
+  },
+  "14404114": {
+   "num": "S-255",
+   "xml": "https://www.parl.ca/Content/Bills/451/Private/S-255/S-255_1/S-255_E.xml",
+   "en": [
+    "Veterans Well-being Act"
+   ],
+   "fr": [
+    "Loi sur le bien-être des vétérans"
    ]
   }
  }
