@@ -1312,7 +1312,7 @@ let newsShown = 2;
 // (on n'annonce jamais un site qui n'est pas en ligne). Seule QC est active.
 const provinceNetwork = [
   { code: 'BC', name: 'DossierBC', url: 'https://dossierbc.ca/', color: 'linear-gradient(#e3b528 0 50%,#fff 50% 56%,#1f4f8a 56% 66%,#fff 66% 72%,#1f4f8a 72% 82%,#fff 82% 88%,#1f4f8a 88% 100%)' },
-  { code: 'AB', name: 'DossierAlberta',              url: null, color: null },
+  { code: 'AB', name: 'DossierAlberta', url: 'https://dossieralberta.ca/', color: '#0B3D91' },
   { code: 'SK', name: 'DossierSaskatchewan', url: 'https://dossiersaskatchewan.ca/', color: '#00843D' },
   { code: 'MB', name: 'DossierManitoba',             url: null, color: null },
   { code: 'ON', name: 'DossierOntario', url: 'https://www.dossierontario.ca/', color: '#C8102E' },
