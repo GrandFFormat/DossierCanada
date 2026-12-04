@@ -190,12 +190,84 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
 
     <div class="apercu-3col apercu-2col">
       <main class="a3-main">
-        <p class="a3-intro" id="a3intro"><!--ssr-->Le Parlement du Canada sans jargon : <b>336</b> député·e·s, <b>207</b> projets de loi fédéraux et <b>235</b> votes nominaux aux Communes, tirés des sources officielles.<!--/ssr--></p>
+        <p class="a3-intro" id="a3intro"><!--ssr-->Le Parlement du Canada sans jargon : <b>336</b> député·e·s, <b>207</b> projets de loi fédéraux et <b>239</b> votes nominaux aux Communes, tirés des sources officielles.<!--/ssr--></p>
         <div class="a3-main-head">
           <h2 data-i18n="h.billsrecent">Projets de loi récemment actifs</h2>
           <a class="a3-seeall" data-view="projets" href="/projets-de-loi" data-i18n="a3.seeall">Tout voir →</a>
         </div>
-        <div id="apercuBills"><!--ssr--><div class="ab-row" id="abrow-ap-14019015">
+        <div id="apercuBills"><!--ssr--><div class="ab-row" id="abrow-ap-13611963">
+    <div class="ab-head" onclick="toggleApercuBill('abrow-ap-13611963')">
+      <span class="ab-num">S-235</span>
+      <span class="ab-title">Loi concernant la Stratégie nationale de lutte contre la traite des personnes</span>
+      
+      
+      
+      <span class="depute-party" style="background:#1A4782; color:#fff">C</span>
+      <span class="status-pill status-encours">En cours</span>
+      <span class="ab-caret">▾</span>
+    </div>
+    <div class="ab-detail"></div>
+  </div><div class="ab-row" id="abrow-ap-14268770">
+    <div class="ab-head" onclick="toggleApercuBill('abrow-ap-14268770')">
+      <span class="ab-num">S-252</span>
+      <span class="ab-title">Loi modifiant le Code criminel (consentement relatif au matériel pornographique)</span>
+      
+      
+      
+      <span class="depute-party" style="background:#1A4782; color:#fff">C</span>
+      <span class="status-pill status-encours">En cours</span>
+      <span class="ab-caret">▾</span>
+    </div>
+    <div class="ab-detail"></div>
+  </div><div class="ab-row" id="abrow-ap-13957880">
+    <div class="ab-head" onclick="toggleApercuBill('abrow-ap-13957880')">
+      <span class="ab-num">C-22</span>
+      <span class="ab-title">Loi concernant l'accès légal</span>
+      
+      <button type="button" class="ab-omni" onclick="event.stopPropagation(); setBillsOmnibusFilter(true)" title="Projet omnibus — 3 parties : il modifie plusieurs lois différentes. Cliquer pour ne voir que les omnibus">Omnibus · 3 parties</button>
+      <span class="ab-lob" title="79 communications de lobbying déclarées">79</span>
+      <span class="depute-party" style="background:#D71920; color:#fff">LPC</span>
+      <span class="status-pill status-encours">En cours</span>
+      <span class="ab-caret">▾</span>
+    </div>
+    <div class="ab-detail"></div>
+  </div><div class="ab-row" id="abrow-ap-14223396">
+    <div class="ab-head" onclick="toggleApercuBill('abrow-ap-14223396')">
+      <span class="ab-num">C-39</span>
+      <span class="ab-title">Loi concernant certaines mesures visant à renforcer l'économie</span>
+      
+      <button type="button" class="ab-omni" onclick="event.stopPropagation(); setBillsOmnibusFilter(true)" title="Projet omnibus — 3 parties, 8 sections : il modifie plusieurs lois différentes. Cliquer pour ne voir que les omnibus">Omnibus · 3 parties</button>
+      <span class="ab-lob" title="99 communications de lobbying déclarées">99</span>
+      <span class="depute-party" style="background:#D71920; color:#fff">LPC</span>
+      <span class="status-pill status-encours">En cours</span>
+      <span class="ab-caret">▾</span>
+    </div>
+    <div class="ab-detail"></div>
+  </div><div class="ab-row" id="abrow-ap-14335040">
+    <div class="ab-head" onclick="toggleApercuBill('abrow-ap-14335040')">
+      <span class="ab-num">C-42</span>
+      <span class="ab-title">Loi visant certaines mesures liées à l'abordabilité et au logement</span>
+      
+      
+      
+      <span class="depute-party" style="background:#D71920; color:#fff">LPC</span>
+      <span class="status-pill status-encours">En cours</span>
+      <span class="ab-caret">▾</span>
+    </div>
+    <div class="ab-detail"></div>
+  </div><div class="ab-row" id="abrow-ap-13590170">
+    <div class="ab-head" onclick="toggleApercuBill('abrow-ap-13590170')">
+      <span class="ab-num">C-230</span>
+      <span class="ab-title">Loi modifiant la Loi sur la gestion des finances publiques et d’autres lois en conséquence (registre de créances visées par une renonciation)</span>
+      
+      
+      
+      <span class="depute-party" style="background:#1A4782; color:#fff">CPC</span>
+      <span class="status-pill status-encours">En cours</span>
+      <span class="ab-caret">▾</span>
+    </div>
+    <div class="ab-detail"></div>
+  </div><div class="ab-row" id="abrow-ap-14019015">
     <div class="ab-head" onclick="toggleApercuBill('abrow-ap-14019015')">
       <span class="ab-num">S-246</span>
       <span class="ab-title">Loi concernant la reconnaissance du service en temps de guerre</span>
@@ -215,78 +287,6 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
       <button type="button" class="ab-omni" onclick="event.stopPropagation(); setBillsOmnibusFilter(true)" title="Projet omnibus — 4 parties, 17 sections : il modifie plusieurs lois différentes. Cliquer pour ne voir que les omnibus">Omnibus · 4 parties</button>
       <span class="ab-lob" title="4 communications de lobbying déclarées">4</span>
       <span class="depute-party" style="background:#D71920; color:#fff">LPC</span>
-      <span class="status-pill status-encours">En cours</span>
-      <span class="ab-caret">▾</span>
-    </div>
-    <div class="ab-detail"></div>
-  </div><div class="ab-row" id="abrow-ap-13592619">
-    <div class="ab-head" onclick="toggleApercuBill('abrow-ap-13592619')">
-      <span class="ab-num">C-241</span>
-      <span class="ab-title">Loi prévoyant l’élaboration d’une stratégie nationale sur la prévision des inondations et des sécheresses</span>
-      
-      
-      
-      <span class="depute-party" style="background:#D71920; color:#fff">LPC</span>
-      <span class="status-pill status-encours">En cours</span>
-      <span class="ab-caret">▾</span>
-    </div>
-    <div class="ab-detail"></div>
-  </div><div class="ab-row" id="abrow-ap-13951565">
-    <div class="ab-head" onclick="toggleApercuBill('abrow-ap-13951565')">
-      <span class="ab-num">C-268</span>
-      <span class="ab-title">Loi concernant le Cadre de la politique canadienne du spectre</span>
-      
-      
-      
-      <span class="depute-party" style="background:#D71920; color:#fff">LPC</span>
-      <span class="status-pill status-encours">En cours</span>
-      <span class="ab-caret">▾</span>
-    </div>
-    <div class="ab-detail"></div>
-  </div><div class="ab-row" id="abrow-ap-14381363">
-    <div class="ab-head" onclick="toggleApercuBill('abrow-ap-14381363')">
-      <span class="ab-num">C-300</span>
-      <span class="ab-title">Loi modifiant la Loi sur le ministère de l’Emploi et du Développement social</span>
-      
-      
-      
-      <span class="depute-party" style="background:#D71920; color:#fff">LPC</span>
-      <span class="status-pill status-encours">En cours</span>
-      <span class="ab-caret">▾</span>
-    </div>
-    <div class="ab-detail"></div>
-  </div><div class="ab-row" id="abrow-ap-14404114">
-    <div class="ab-head" onclick="toggleApercuBill('abrow-ap-14404114')">
-      <span class="ab-num">S-255</span>
-      <span class="ab-title">Loi modifiant la Loi sur le bien-être des vétérans</span>
-      
-      
-      
-      <span class="depute-party" style="background:#1A4782; color:#fff">C</span>
-      <span class="status-pill status-encours">En cours</span>
-      <span class="ab-caret">▾</span>
-    </div>
-    <div class="ab-detail"></div>
-  </div><div class="ab-row" id="abrow-ap-14398856">
-    <div class="ab-head" onclick="toggleApercuBill('abrow-ap-14398856')">
-      <span class="ab-num">S-254</span>
-      <span class="ab-title">Loi modifiant le Code criminel et la Loi sur la radiation de condamnations constituant des injustices historiques</span>
-      
-      
-      
-      <span class="depute-party" style="background:#6D5BA6; color:#fff">GSI</span>
-      <span class="status-pill status-encours">En cours</span>
-      <span class="ab-caret">▾</span>
-    </div>
-    <div class="ab-detail"></div>
-  </div><div class="ab-row" id="abrow-ap-14373970">
-    <div class="ab-head" onclick="toggleApercuBill('abrow-ap-14373970')">
-      <span class="ab-num">C-299</span>
-      <span class="ab-title">Loi modifiant la Loi fédérale sur l’aide financière aux étudiants</span>
-      
-      
-      
-      <span class="depute-party" style="background:#1A4782; color:#fff">CPC</span>
       <span class="status-pill status-encours">En cours</span>
       <span class="ab-caret">▾</span>
     </div>
@@ -658,7 +658,7 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
 <script defer src="/data/site-data.js"></script>
 <script type="module" src="/assets/debats.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script defer src="/assets/app.js?v=71a45f5fab"></script>
+<script defer src="/assets/app.js?v=b252f7c13b"></script>
 <!-- Vercel Web Analytics — sans cookie, sans donnée personnelle (donc pas de
      bannière de consentement requise). Le script est servi automatiquement par
      Vercel quand Web Analytics est activé dans le tableau de bord du projet. -->

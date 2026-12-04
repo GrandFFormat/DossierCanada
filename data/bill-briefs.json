@@ -1,7 +1,7 @@
 {
  "source": "https://www.ourcommons.ca/committees (GetBriefs)",
  "session": "45-1",
- "scrapedAt": "2026-12-03T09:35:28.123Z",
+ "scrapedAt": "2026-12-04T16:32:55.268Z",
  "bills": {
   "13538627": {
    "num": "C-201",
@@ -48,7 +48,7 @@
     }
    ],
    "checked": {
-    "13098152": "2026-11-07T17:46:46.351Z"
+    "13098152": "2026-12-04T16:35:20.439Z"
    },
    "briefs": [
     {
@@ -221,7 +221,7 @@
     }
    ],
    "checked": {
-    "13591753": "2026-11-07T17:44:49.531Z"
+    "13591753": "2026-12-04T16:34:44.192Z"
    },
    "briefs": [
     {
@@ -332,9 +332,70 @@
     }
    ],
    "checked": {
-    "13666586": "2026-11-07T17:43:14.746Z"
+    "13666586": "2026-12-04T16:34:04.757Z"
    },
-   "briefs": []
+   "briefs": [
+    {
+     "n": {
+      "en": "Bridge2Future",
+      "fr": "Bridge2Future"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14380456/br-external/Bridge2Future-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14380456/br-external/Bridge2Future-067-261124-008-f.pdf"
+     },
+     "d": "2026-12-01",
+     "s": 13666586
+    },
+    {
+     "n": {
+      "en": "Google Canada",
+      "fr": "Google Canada"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14361604/br-external/GoogleCanada-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14361604/br-external/GoogleCanada-067-261119-002-f.pdf"
+     },
+     "d": "2026-11-26",
+     "s": 13666586
+    },
+    {
+     "n": {
+      "en": "Ma Mawi Wi Chi Itata Centre Inc.",
+      "fr": "Ma Mawi Wi Chi Itata Centre inc."
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14342444/br-external/MaMawiWiChiItataCentreInc-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14342444/br-external/MaMawiWiChiItataCentreInc-067-261116-009-f.pdf"
+     },
+     "d": "2026-11-18",
+     "s": 13666586
+    },
+    {
+     "n": {
+      "en": "Peters, Cathy",
+      "fr": "Peters, Cathy"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14358373/br-external/PetersCathy-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14358373/br-external/PetersCathy-067-261118-003-f.pdf"
+     },
+     "d": "2026-11-23",
+     "s": 13666586
+    },
+    {
+     "n": {
+      "en": "ZARDOZ",
+      "fr": "ZARDOZ"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14338435/br-external/ZARDOZ-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14338435/br-external/ZARDOZ-067-261112-004-f.pdf"
+     },
+     "d": "2026-11-17",
+     "s": 13666586
+    }
+   ]
   },
   "13541955": {
    "num": "S-218",
@@ -353,7 +414,7 @@
     }
    ],
    "checked": {
-    "13363897": "2026-11-07T17:42:54.262Z"
+    "13363897": "2026-12-04T16:33:57.657Z"
    },
    "briefs": []
   },
@@ -374,7 +435,7 @@
     }
    ],
    "checked": {
-    "13461005": "2026-11-07T17:46:04.017Z"
+    "13461005": "2026-12-04T16:35:05.886Z"
    },
    "briefs": [
     {
@@ -571,7 +632,7 @@
     }
    ],
    "checked": {
-    "13386654": "2026-11-07T17:46:58.124Z"
+    "13386654": "2026-12-04T16:35:25.248Z"
    },
    "briefs": [
     {
@@ -925,7 +986,7 @@
     }
    ],
    "checked": {
-    "13138244": "2026-11-07T17:47:29.642Z"
+    "13138244": "2026-12-04T16:35:34.502Z"
    },
    "briefs": [
     {
@@ -1259,7 +1320,7 @@
     }
    ],
    "checked": {
-    "13100297": "2026-11-07T17:48:04.507Z"
+    "13100297": "2026-12-04T16:35:36.899Z"
    },
    "briefs": [
     {
@@ -1514,7 +1575,7 @@
     }
    ],
    "checked": {
-    "13604996": "2026-11-07T17:43:53.290Z"
+    "13604996": "2026-12-04T16:34:18.745Z"
    },
    "briefs": []
   },
@@ -1528,7 +1589,7 @@
     }
    ],
    "checked": {
-    "13355038": "2026-11-07T17:43:56.916Z"
+    "13355038": "2026-12-04T16:34:20.059Z"
    },
    "briefs": []
   },
@@ -1542,7 +1603,7 @@
     }
    ],
    "checked": {
-    "13386356": "2026-11-07T17:44:58.269Z"
+    "13386356": "2026-12-04T16:34:46.950Z"
    },
    "briefs": [
     {
@@ -1830,7 +1891,7 @@
     }
    ],
    "checked": {
-    "13156377": "2026-11-07T17:45:01.659Z"
+    "13156377": "2026-12-04T16:34:49.131Z"
    },
    "briefs": [
     {
@@ -2161,7 +2222,7 @@
     }
    ],
    "checked": {
-    "13461797": "2026-11-07T17:46:09.088Z"
+    "13461797": "2026-12-04T16:35:08.083Z"
    },
    "briefs": [
     {
@@ -2180,7 +2241,7 @@
   },
   "13583642": {
    "num": "C-219",
-   "activite": "\"2026-11-03\"",
+   "activite": "\"2026-11-25\"",
    "studies": [
     {
      "acr": "FAAE",
@@ -2188,7 +2249,7 @@
     }
    ],
    "checked": {
-    "13373851": "2026-11-07T17:42:44.547Z"
+    "13373851": "2026-12-04T16:33:30.845Z"
    },
    "briefs": [
     {
@@ -2327,7 +2388,7 @@
   },
   "13583696": {
    "num": "C-234",
-   "activite": "\"2026-11-03\"",
+   "activite": "\"2026-11-19\"",
    "studies": [
     {
      "acr": "HESA",
@@ -2335,7 +2396,7 @@
     }
    ],
    "checked": {
-    "13309270": "2026-11-07T17:42:48.293Z"
+    "13309270": "2026-12-04T16:33:38.010Z"
    },
    "briefs": []
   },
@@ -2363,7 +2424,7 @@
     }
    ],
    "checked": {
-    "13320738": "2026-11-07T17:44:33.169Z"
+    "13320738": "2026-12-04T16:34:39.401Z"
    },
    "briefs": []
   },
@@ -2377,7 +2438,7 @@
     }
    ],
    "checked": {
-    "13397598": "2026-11-07T17:46:53.575Z"
+    "13397598": "2026-12-04T16:35:22.510Z"
    },
    "briefs": [
     {
@@ -2948,7 +3009,7 @@
   },
   "13585237": {
    "num": "C-221",
-   "activite": "\"2026-02-27\"",
+   "activite": "\"2026-11-26\"",
    "studies": [
     {
      "acr": "SECU",
@@ -2956,7 +3017,7 @@
     }
    ],
    "checked": {
-    "13386717": "2026-11-07T17:47:01.909Z"
+    "13386717": "2026-12-04T16:33:27.053Z"
    },
    "briefs": [
     {
@@ -2990,7 +3051,7 @@
     }
    ],
    "checked": {
-    "13345121": "2026-11-07T17:47:18.622Z"
+    "13345121": "2026-12-04T16:35:32.396Z"
    },
    "briefs": [
     {
@@ -3015,6 +3076,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14220671/br-external/AlbertaFamilyLawyersAssociation-067-260904-004-f.pdf"
      },
      "d": "2026-09-11",
+     "s": 13345121
+    },
+    {
+     "n": {
+      "en": "Anonymous Author",
+      "fr": "Auteur-e anonyme"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14333853/br-external/AnonymousAuthor-19-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14333853/br-external/AnonymousAuthor-19-067-261113-028-f.pdf"
+     },
+     "d": "2026-11-19",
      "s": 13345121
     },
     {
@@ -3259,6 +3332,18 @@
     },
     {
      "n": {
+      "en": "Canadian Bar Association",
+      "fr": "Association du Barreau canadien"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14348794/br-external/CanadianBarAssociation-Combined-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14348794/br-external/CanadianBarAssociation-Combined-067-261022-044-f.pdf"
+     },
+     "d": "2026-11-19",
+     "s": 13345121
+    },
+    {
+     "n": {
       "en": "Canadian Center for Women's Empowerment",
       "fr": "Centre canadien pour l'autonomisation des femmes"
      },
@@ -3319,6 +3404,18 @@
     },
     {
      "n": {
+      "en": "Champney, Mitchell Stuart",
+      "fr": "Champney, Mitchell Stuart"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14333858/br-external/ChampneyMitchellStuart-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14333858/br-external/ChampneyMitchellStuart-067-261116-006-f.pdf"
+     },
+     "d": "2026-11-23",
+     "s": 13345121
+    },
+    {
+     "n": {
       "en": "Chapman, Frances E.",
       "fr": "Chapman, Frances E."
      },
@@ -3327,6 +3424,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14006565/br-external/ChapmanFrancesE-067-260409-025-f.pdf"
      },
      "d": "2026-04-16",
+     "s": 13345121
+    },
+    {
+     "n": {
+      "en": "Child and Youth Advocacy Centres of Canada",
+      "fr": "Centres d'appui aux enfants et aux adolescents du Canada"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14333852/br-external/ChildAndYouthAdvocacyCentresOfCanada-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14333852/br-external/ChildAndYouthAdvocacyCentresOfCanada-067-261113-016-f.pdf"
+     },
+     "d": "2026-11-19",
      "s": 13345121
     },
     {
@@ -3407,10 +3516,22 @@
       "fr": "Dietvorst, Monique"
      },
      "u": {
-      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR13969489/br-external/DietvorstMoniqueS-e.pdf",
-      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR13969489/br-external/DietvorstMoniqueS-067-260610-037-f.pdf"
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR13969489/br-external/DietvorstMoniqueS-Combined-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR13969489/br-external/DietvorstMoniqueS-Combined-067-260610-037-f.pdf"
      },
-     "d": "2026-07-08",
+     "d": "2026-11-12",
+     "s": 13345121
+    },
+    {
+     "n": {
+      "en": "Dort, Matt",
+      "fr": "Dort, Matt"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14333849/br-external/DortMatt-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14333849/br-external/DortMatt-067-261113-006-f.pdf"
+     },
+     "d": "2026-11-19",
      "s": 13345121
     },
     {
@@ -3551,10 +3672,10 @@
       "fr": "Groeneveld, Catherina"
      },
      "u": {
-      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR13975238/br-external/GroeneveldCatherina-e.pdf",
-      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR13975238/br-external/GroeneveldCatherina-067-260310-015-f.pdf"
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR13975238/br-external/GroeneveldCatherina-Combined-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR13975238/br-external/GroeneveldCatherina-223-067-260921-Combined-f.pdf"
      },
-     "d": "2026-03-23",
+     "d": "2026-11-12",
      "s": 13345121
     },
     {
@@ -3627,6 +3748,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14221546/br-external/JinJasmine-067-260731-001-f.pdf"
      },
      "d": "2026-08-07",
+     "s": 13345121
+    },
+    {
+     "n": {
+      "en": "Johnson, Courtney",
+      "fr": "Johnson, Courtney"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14330185/br-external/JohnsonCourtney-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14330185/br-external/JohnsonCourtney-067-261027-006-f.pdf"
+     },
+     "d": "2026-11-12",
      "s": 13345121
     },
     {
@@ -3711,6 +3844,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR13936786/br-external/KoopsNathan-067-260223-003-f.pdf"
      },
      "d": "2026-02-26",
+     "s": 13345121
+    },
+    {
+     "n": {
+      "en": "Kovacs, Mary",
+      "fr": "Kovacs, Mary"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14333850/br-external/KovacsMary-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14333850/br-external/KovacsMary-067-261113-007-f.pdf"
+     },
+     "d": "2026-11-19",
      "s": 13345121
     },
     {
@@ -4003,6 +4148,18 @@
     },
     {
      "n": {
+      "en": "Ritchie, Joshua",
+      "fr": "Ritchie, Joshua"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14333855/br-external/RitchieJoshua-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14333855/br-external/RitchieJoshua-067-261116-006-f.pdf"
+     },
+     "d": "2026-11-23",
+     "s": 13345121
+    },
+    {
+     "n": {
       "en": "Riverdale Mediation Ltd.",
       "fr": "Riverdale Mediation Ltd."
      },
@@ -4123,6 +4280,18 @@
     },
     {
      "n": {
+      "en": "Stavrou, Katerina",
+      "fr": "Stavrou, Katerina"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14295882/br-external/StavrouKaterina-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14295882/br-external/StavrouKaterina-067-261112-002-f.pdf"
+     },
+     "d": "2026-11-19",
+     "s": 13345121
+    },
+    {
+     "n": {
       "en": "Stockdale, Christine",
       "fr": "Stockdale, Christine"
      },
@@ -4135,18 +4304,6 @@
     },
     {
      "n": {
-      "en": "The Canadian Bar Association",
-      "fr": "L'Association du Barreau canadien"
-     },
-     "u": {
-      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR13998260/br-external/TheCanadianBarAssociation-Combined-e.pdf",
-      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR13998260/br-external/TheCanadianBarAssociation-Combined-067-261022-044-f.pdf"
-     },
-     "d": "2026-10-27",
-     "s": 13345121
-    },
-    {
-     "n": {
       "en": "Thompson, D.A. Rollie",
       "fr": "Thompson, D.A. Rollie"
      },
@@ -4155,6 +4312,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR13975233/br-external/ThompsonDARollie-067-260316-033-f.pdf"
      },
      "d": "2026-04-02",
+     "s": 13345121
+    },
+    {
+     "n": {
+      "en": "Turner, Gemma",
+      "fr": "Turner, Gemma"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14325934/br-external/TurnerGemma-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14325934/br-external/TurnerGemma-067-261030-016-f.pdf"
+     },
+     "d": "2026-11-09",
      "s": 13345121
     },
     {
@@ -4216,12 +4385,36 @@
      },
      "d": "2026-10-05",
      "s": 13345121
+    },
+    {
+     "n": {
+      "en": "Wilson, Bayly",
+      "fr": "Wilson, Bayly"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14325958/br-external/WilsonBayly-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14325958/br-external/WilsonBayly-067-261030-016-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13345121
+    },
+    {
+     "n": {
+      "en": "YEG Built For Life Foundation",
+      "fr": "YEG Built For Life Foundation"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14333848/br-external/YEGBuiltForLifeFoundation-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14333848/br-external/YEGBuiltForLifeFoundation-067-261113-004-f.pdf"
+     },
+     "d": "2026-11-19",
+     "s": 13345121
     }
    ]
   },
   "13586188": {
    "num": "C-222",
-   "activite": "\"2026-10-29\"",
+   "activite": "\"2026-11-17\"",
    "studies": [
     {
      "acr": "HUMA",
@@ -4229,7 +4422,7 @@
     }
    ],
    "checked": {
-    "13341353": "2026-11-07T17:43:07.432Z"
+    "13341353": "2026-12-04T16:33:45.095Z"
    },
    "briefs": [
     {
@@ -4292,7 +4485,7 @@
     }
    ],
    "checked": {
-    "13429135": "2026-11-07T17:46:36.451Z"
+    "13429135": "2026-12-04T16:35:17.798Z"
    },
    "briefs": []
   },
@@ -4313,7 +4506,7 @@
     }
    ],
    "checked": {
-    "13422682": "2026-11-07T17:42:38.768Z"
+    "13422682": "2026-12-04T16:33:54.698Z"
    },
    "briefs": [
     {
@@ -4358,7 +4551,7 @@
   },
   "13589531": {
    "num": "C-231",
-   "activite": "\"2026-04-15\"",
+   "activite": "\"2026-11-17\"",
    "studies": [
     {
      "acr": "JUST",
@@ -4366,7 +4559,7 @@
     }
    ],
    "checked": {
-    "13444153": "2026-11-07T17:46:20.992Z"
+    "13444153": "2026-12-04T16:33:48.895Z"
    },
    "briefs": []
   },
@@ -4393,7 +4586,7 @@
   },
   "13590170": {
    "num": "C-230",
-   "activite": "\"2026-06-16\"",
+   "activite": "\"2026-12-03\"",
    "studies": [
     {
      "acr": "PACP",
@@ -4401,7 +4594,7 @@
     }
    ],
    "checked": {
-    "13352293": "2026-11-07T17:44:53.226Z"
+    "13352293": "2026-12-04T16:33:08.868Z"
    },
    "briefs": []
   },
@@ -4415,7 +4608,7 @@
     }
    ],
    "checked": {
-    "13464628": "2026-11-07T17:46:12.448Z"
+    "13464628": "2026-12-04T16:35:10.692Z"
    },
    "briefs": []
   },
@@ -4429,7 +4622,7 @@
     }
    ],
    "checked": {
-    "13154115": "2026-11-07T17:44:01.532Z"
+    "13154115": "2026-12-04T16:34:23.061Z"
    },
    "briefs": [
     {
@@ -5194,7 +5387,7 @@
   },
   "13592619": {
    "num": "C-241",
-   "activite": "\"2026-10-29\"",
+   "activite": "\"2026-12-02\"",
    "studies": [
     {
      "acr": "ENVI",
@@ -5202,7 +5395,7 @@
     }
    ],
    "checked": {
-    "13319822": "2026-11-07T17:43:11.004Z"
+    "13319822": "2026-12-04T16:33:20.025Z"
    },
    "briefs": [
     {
@@ -5248,7 +5441,7 @@
     }
    ],
    "checked": {
-    "13378430": "2026-11-07T17:47:05.381Z"
+    "13378430": "2026-12-04T16:35:27.697Z"
    },
    "briefs": []
   },
@@ -5269,7 +5462,7 @@
     }
    ],
    "checked": {
-    "13531350": "2026-11-07T17:45:45.956Z"
+    "13531350": "2026-12-04T16:34:58.578Z"
    },
    "briefs": [
     {
@@ -5314,7 +5507,7 @@
   },
   "13605049": {
    "num": "C-10",
-   "activite": "\"2026-10-06\"",
+   "activite": "\"2026-11-19\"",
    "studies": [
     {
      "acr": "INAN",
@@ -5322,7 +5515,7 @@
     }
    ],
    "checked": {
-    "13349855": "2026-11-07T17:43:44.807Z"
+    "13349855": "2026-12-04T16:33:34.269Z"
    },
    "briefs": [
     {
@@ -5397,7 +5590,7 @@
     }
    ],
    "checked": {
-    "13186084": "2026-11-07T17:44:05.116Z"
+    "13186084": "2026-12-04T16:34:25.022Z"
    },
    "briefs": [
     {
@@ -5452,7 +5645,7 @@
   },
   "13611963": {
    "num": "S-235",
-   "activite": "\"2026-05-26\"",
+   "activite": "\"2026-12-03\"",
    "studies": [],
    "checked": {},
    "briefs": []
@@ -5502,7 +5695,7 @@
     }
    ],
    "checked": {
-    "13202556": "2026-11-07T17:46:27.082Z"
+    "13202556": "2026-12-04T16:35:13.378Z"
    },
    "briefs": [
     {
@@ -5740,7 +5933,7 @@
     }
    ],
    "checked": {
-    "13309233": "2026-11-07T17:45:52.042Z"
+    "13309233": "2026-12-04T16:35:01.045Z"
    },
    "briefs": [
     {
@@ -5767,7 +5960,7 @@
     }
    ],
    "checked": {
-    "13245426": "2026-11-07T17:45:05.289Z"
+    "13245426": "2026-12-04T16:34:51.461Z"
    },
    "briefs": [
     {
@@ -6042,7 +6235,7 @@
     }
    ],
    "checked": {
-    "13308479": "2026-11-07T17:46:30.694Z"
+    "13308479": "2026-12-04T16:35:15.289Z"
    },
    "briefs": [
     {
@@ -6488,7 +6681,7 @@
     }
    ],
    "checked": {
-    "13329019": "2026-11-07T17:44:08.893Z"
+    "13329019": "2026-12-04T16:34:27.263Z"
    },
    "briefs": [
     {
@@ -7266,7 +7459,7 @@
     }
    ],
    "checked": {
-    "13328690": "2026-11-07T17:45:55.761Z"
+    "13328690": "2026-12-04T16:35:03.392Z"
    },
    "briefs": []
   },
@@ -7279,9 +7472,16 @@
   },
   "13854949": {
    "num": "C-259",
-   "activite": "\"2026-01-27\"",
-   "studies": [],
-   "checked": {},
+   "activite": "\"2026-11-17\"",
+   "studies": [
+    {
+     "acr": "HUMA",
+     "id": 13702746
+    }
+   ],
+   "checked": {
+    "13702746": "2026-12-04T16:33:52.142Z"
+   },
    "briefs": []
   },
   "13859405": {
@@ -7294,7 +7494,7 @@
     }
    ],
    "checked": {
-    "13326280": "2026-11-07T17:47:09.071Z"
+    "13326280": "2026-12-04T16:35:29.959Z"
    },
    "briefs": [
     {
@@ -7342,7 +7542,7 @@
     }
    ],
    "checked": {
-    "13408793": "2026-11-07T17:44:12.517Z"
+    "13408793": "2026-12-04T16:34:29.640Z"
    },
    "briefs": [
     {
@@ -7906,7 +8106,7 @@
     }
    ],
    "checked": {
-    "13578983": "2026-11-07T17:43:35.249Z"
+    "13578983": "2026-12-04T16:34:12.844Z"
    },
    "briefs": []
   },
@@ -7934,13 +8134,62 @@
     }
    ],
    "checked": {
-    "13558962": "2026-11-07T17:45:27.942Z"
+    "13558962": "2026-12-04T16:34:56.151Z"
    },
-   "briefs": []
+   "briefs": [
+    {
+     "n": {
+      "en": "Autism Alliance of Canada",
+      "fr": "Alliance canadienne de l'autisme"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/SECU/Brief/BR14348193/br-external/AutismAllianceOfCanada-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/SECU/Brief/BR14348193/br-external/AutismAllianceOfCanada-067261119028-f.pdf"
+     },
+     "d": "2026-11-26",
+     "s": 13558962
+    },
+    {
+     "n": {
+      "en": "Canadian Association of Chiefs of Police",
+      "fr": "Association canadienne des chefs de police"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/SECU/Brief/BR14390730/br-external/CanadianAssociationOfChiefsOfPolice-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/SECU/Brief/BR14390730/br-external/CanadianAssociationOfChiefsOfPolice-067261127049-f.pdf"
+     },
+     "d": "2026-12-01",
+     "s": 13558962
+    },
+    {
+     "n": {
+      "en": "MedicAlert Foundation Canada",
+      "fr": "Fondation MedicAlert Canada"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/SECU/Brief/BR14344397/br-external/MedicAlertFoundationCanada-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/SECU/Brief/BR14344397/br-external/MedicAlertFoundationCanada-067261118041-f.pdf"
+     },
+     "d": "2026-11-30",
+     "s": 13558962
+    },
+    {
+     "n": {
+      "en": "Missing Children Society of Canada",
+      "fr": "Société des enfants disparus du Canada"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/SECU/Brief/BR14356469/br-external/MissingChildrenSocietyOfCanada-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/SECU/Brief/BR14356469/br-external/MissingChildrenSocietyOfCanada-067261120034-f.pdf"
+     },
+     "d": "2026-11-30",
+     "s": 13558962
+    }
+   ]
   },
   "13951565": {
    "num": "C-268",
-   "activite": "\"2026-06-17\"",
+   "activite": "\"2026-12-02\"",
    "studies": [
     {
      "acr": "INDU",
@@ -7948,7 +8197,7 @@
     }
    ],
    "checked": {
-    "13591646": "2026-11-07T17:44:40.106Z"
+    "13591646": "2026-12-04T16:33:23.820Z"
    },
    "briefs": []
   },
@@ -7962,7 +8211,7 @@
     }
    ],
    "checked": {
-    "13604513": "2026-11-07T17:43:49.511Z"
+    "13604513": "2026-12-04T16:34:15.247Z"
    },
    "briefs": [
     {
@@ -8073,9 +8322,34 @@
     }
    ],
    "checked": {
-    "13572205": "2026-11-07T17:45:17.139Z"
+    "13572205": "2026-12-04T16:34:53.907Z"
    },
-   "briefs": []
+   "briefs": [
+    {
+     "n": {
+      "en": "Houston, Adam R.",
+      "fr": "Houston, Adam R."
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/HESA/Brief/BR14383418/br-external/HoustonAdamR-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/HESA/Brief/BR14383418/br-external/HoustonAdamR-067-261125-034-f.pdf"
+     },
+     "d": "2026-11-27",
+     "s": 13572205
+    },
+    {
+     "n": {
+      "en": "Optimi Health Corp.",
+      "fr": "Optimi Health Corp."
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/HESA/Brief/BR14316756/br-external/OptimiHealthCorp-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/HESA/Brief/BR14316756/br-external/OptimiHealthCorp-067-261103-032-f.pdf"
+     },
+     "d": "2026-11-10",
+     "s": 13572205
+    }
+   ]
   },
   "13954018": {
    "num": "C-267",
@@ -8087,7 +8361,7 @@
     }
    ],
    "checked": {
-    "13591642": "2026-11-07T17:44:36.464Z"
+    "13591642": "2026-12-04T16:34:41.881Z"
    },
    "briefs": [
     {
@@ -8204,7 +8478,7 @@
   },
   "13957880": {
    "num": "C-22",
-   "activite": "\"2026-10-22\"",
+   "activite": "\"2026-12-03\"",
    "studies": [
     {
      "acr": "SECU",
@@ -8212,7 +8486,7 @@
     }
    ],
    "checked": {
-    "13454852": "2026-11-07T17:43:23.427Z"
+    "13454852": "2026-12-04T16:33:00.147Z"
    },
    "briefs": [
     {
@@ -9001,7 +9275,7 @@
     }
    ],
    "checked": {
-    "13475527": "2026-11-07T17:44:16.177Z"
+    "13475527": "2026-12-04T16:34:32.012Z"
    },
    "briefs": [
     {
@@ -9243,9 +9517,16 @@
   },
   "14019015": {
    "num": "S-246",
-   "activite": "\"2026-11-04\"",
-   "studies": [],
-   "checked": {},
+   "activite": "\"2026-12-02\"",
+   "studies": [
+    {
+     "acr": "NDDN",
+     "id": 13688141
+    }
+   ],
+   "checked": {
+    "13688141": "2026-12-04T16:33:13.347Z"
+   },
    "briefs": []
   },
   "14019746": {
@@ -9279,7 +9560,7 @@
     }
    ],
    "checked": {
-    "13598468": "2026-11-07T17:44:20.799Z"
+    "13598468": "2026-12-04T16:34:34.546Z"
    },
    "briefs": [
     {
@@ -9296,6 +9577,18 @@
     },
     {
      "n": {
+      "en": "BC Coalition of Experiential Communities",
+      "fr": "BC Coalition of Experiential Communities"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14324313/br-external/BCCoalitionOfExperientialCommunities-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14324313/br-external/BCCoalitionOfExperientialCommunities-067-261105-009-f.pdf"
+     },
+     "d": "2026-11-17",
+     "s": 13598468
+    },
+    {
+     "n": {
       "en": "Canadian Association of Chiefs of Police",
       "fr": "Association canadienne des chefs de police"
      },
@@ -9304,6 +9597,30 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14303274/br-external/CanadianAssociationOfChiefsOfPolice-067-261023-032-f.pdf"
      },
      "d": "2026-11-02",
+     "s": 13598468
+    },
+    {
+     "n": {
+      "en": "Canadian Association of Retired Persons",
+      "fr": "Association canadienne des individus retraités"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14347266/br-external/CanadianAssociationOfRetiredPersons-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14347266/br-external/CanadianAssociationOfRetiredPersons-067-261113-001-f.pdf"
+     },
+     "d": "2026-11-19",
+     "s": 13598468
+    },
+    {
+     "n": {
+      "en": "Canadian Bar Association",
+      "fr": "Association du Barreau canadien"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14346625/br-external/CanadianBarAssociation-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14346625/br-external/CanadianBarAssociation-067-261106-024-f.pdf"
+     },
+     "d": "2026-11-19",
      "s": 13598468
     },
     {
@@ -9368,6 +9685,30 @@
     },
     {
      "n": {
+      "en": "National Civil Forfeiture Committee",
+      "fr": "National Civil Forfeiture Committee"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14389563/br-external/NationalCivilForfeitureCommittee-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14389563/br-external/NationalCivilForfeitureCommittee-067-261123-018-f.pdf"
+     },
+     "d": "2026-11-30",
+     "s": 13598468
+    },
+    {
+     "n": {
+      "en": "Sterling, Stephen",
+      "fr": "Sterling, Stephen"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14392947/br-external/SterlingStephen-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14392947/br-external/SterlingStephen-067-261118-013-f.pdf"
+     },
+     "d": "2026-11-30",
+     "s": 13598468
+    },
+    {
+     "n": {
       "en": "Tassé, Marc Y.",
       "fr": "Tassé, Marc Y."
      },
@@ -9397,7 +9738,7 @@
     }
    ],
    "checked": {
-    "13525935": "2026-11-07T17:44:24.470Z"
+    "13525935": "2026-12-04T16:34:37.082Z"
    },
    "briefs": [
     {
@@ -9543,7 +9884,7 @@
   },
   "14071880": {
    "num": "C-31",
-   "activite": "\"2026-06-03\"",
+   "activite": "\"2026-12-02\"",
    "studies": [
     {
      "acr": "FINA",
@@ -9551,7 +9892,7 @@
     }
    ],
    "checked": {
-    "13594419": "2026-11-07T17:45:31.917Z"
+    "13594419": "2026-12-04T16:33:17.266Z"
    },
    "briefs": [
     {
@@ -9840,9 +10181,309 @@
     }
    ],
    "checked": {
-    "13668976": "2026-11-07T17:43:00.222Z"
+    "13668976": "2026-12-04T16:34:00.943Z"
    },
    "briefs": [
+    {
+     "n": {
+      "en": "Al-Zawahreh, Mohamad",
+      "fr": "Al-Zawahreh, Mohamad"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348444/br-external/Al-ZawahrehMohamad-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348444/br-external/Al-ZawahrehMohamad-067-261116-002-f.pdf"
+     },
+     "d": "2026-12-01",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Bowen, Matthew",
+      "fr": "Bowen, Matthew"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348481/br-external/BowenMatthew-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348481/br-external/BowenMatthew-067-261119-007-f.pdf"
+     },
+     "d": "2026-12-01",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Bridge2Future",
+      "fr": "Bridge2Future"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14359831/br-external/Bridge2Future-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14359831/br-external/Bridge2Future-067-261123-004-f.pdf"
+     },
+     "d": "2026-12-01",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Bruno, David",
+      "fr": "Bruno, David"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14314116/br-external/BrunoDavid-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14314116/br-external/BrunoDavid-067-261103-043-f.pdf"
+     },
+     "d": "2026-11-12",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Canadian Hellenic Congress",
+      "fr": "Congrès hellénique canadien"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14366332/br-external/CanadianHellenicCongress-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14366332/br-external/CanadianHellenicCongress-REV-067-261120-020-f.pdf"
+     },
+     "d": "2026-12-01",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Canadian Public Health Association",
+      "fr": "Association canadienne de santé publique"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14331149/br-external/CanadianPublicHealthAssociation-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14331149/br-external/CanadianPublicHealthAssociation-REV-067-261117-008-f.pdf"
+     },
+     "d": "2026-11-19",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Canadian Women's Foundation",
+      "fr": "Fondation canadienne des femmes"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14356074/br-external/CanadianWomensFoundation-Brief-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14356074/br-external/CanadianWomensFoundation-067-261120-024-f.pdf"
+     },
+     "d": "2026-12-01",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Center for Countering Digital Harm, Inc.",
+      "fr": "Center for Countering Digital Harm, Inc."
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348483/br-external/CenterForCounteringDigitalHarmInc-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348483/br-external/CenterForCounteringDigitalHarm-067-261116-002-f.pdf"
+     },
+     "d": "2026-12-01",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Centre for Canadian Innovation and Competitiveness",
+      "fr": "Centre for Canadian Innovation and Competitiveness"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14356537/br-external/CentreForCanadianInnovationAndCompetitiveness-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14356537/br-external/CentreForCanadianInnovationAndCompetitiveness-067-261120-031-f.pdf"
+     },
+     "d": "2026-12-01",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Centre for International Governance Innovation",
+      "fr": "Centre for International Governance Innovation"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14356088/br-external/CentreForInternationalGovernanceInnovation-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14356088/br-external/CentreForInternationalGovernanceInnovation-067-261118-017-f.pdf"
+     },
+     "d": "2026-12-01",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Chamber of Progress",
+      "fr": "Chamber of Progress"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14316757/br-external/Chamber of Progress-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14316757/br-external/ChamberOfProgress-067-261109-022-f.pdf"
+     },
+     "d": "2026-11-18",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Charter Advocates Canada",
+      "fr": "Charter Advocates Canada"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327369/br-external/CharterAdvocatesCanada-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327369/br-external/CharterAdvocates-067-261105-030-f.pdf"
+     },
+     "d": "2026-11-12",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Collectif Vital",
+      "fr": "Collectif Vital"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327442/br-external/CollectifVital-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327442/br-external/CollectifVital-067-261008-017-f.pdf"
+     },
+     "d": "2026-11-12",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "de Miranda, Armando L. I.",
+      "fr": "de Miranda, Armando L. I."
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14360924/br-external/DeMirandaArmandoLuisIbrahimo-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14360924/br-external/DeMirandaArmandoLuisIbrahimo-067-261123-003-f.pdf"
+     },
+     "d": "2026-12-01",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Defence for Children International-Canada",
+      "fr": "Défense des enfants-international-Canada"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348533/br-external/DefenceForChildrenInternationalCanada-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348533/br-external/DefenceForChildrenInternationalCanada-067-261116-002-f.pdf"
+     },
+     "d": "2026-12-01",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Digital Safety Accountability & Transparency Foundation",
+      "fr": "Digital Safety Accountability & Transparency Foundation"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14364322/br-external/DigitalSafetyAccountabilityAndTransparencyFoundation-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14364322/br-external/DigitalSafetyAccountabilityAndTransparencyFoundation-067-261016-002-f.pdf"
+     },
+     "d": "2026-11-30",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Doctor Ads Canada",
+      "fr": "Doctor Ads Canada"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327383/br-external/DoctorAdsCanada-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327383/br-external/DoctorAdsCanada-067-261109-023-f.pdf"
+     },
+     "d": "2026-11-18",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Ennis, Adrian",
+      "fr": "Ennis, Adrian"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14361012/br-external/EnnisAdrian-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14361012/br-external/EnnisAdrian-067-261123-004-f.pdf"
+     },
+     "d": "2026-12-01",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Équiterre",
+      "fr": "Équiterre"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14331148/br-external/Equiterre-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14331148/br-external/Equiterre-067-261112-026-f.pdf"
+     },
+     "d": "2026-11-19",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Falk, Geoffrey Trueman",
+      "fr": "Falk, Geoffrey Trueman"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14361029/br-external/FalkGeoffreyTrueman-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14361029/br-external/FalkGeoffreyTrueman-067-261123-004-f.pdf"
+     },
+     "d": "2026-12-01",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Flowers, Daryl Matthew",
+      "fr": "Flowers, Daryl Matthew"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14361726/br-external/FlowersDarylMatthew-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14361726/br-external/FlowersDarylMatthew-067-261123-004-f.pdf"
+     },
+     "d": "2026-12-01",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Global Privacy Rights",
+      "fr": "Global Privacy Rights"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14314120/br-external/GlobalPrivacyRights-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14314120/br-external/GlobalPrivacyRights-067-261104-006-f.pdf"
+     },
+     "d": "2026-11-12",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Issues of Ontario",
+      "fr": "Issues of Ontario"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14393680/br-external/IssuesOfOntario-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14393680/br-external/IssuesOfOntario-067-261015-004-f.pdf"
+     },
+     "d": "2026-11-30",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Johnson, Jeremy",
+      "fr": "Johnson, Jeremy"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327417/br-external/JohnsonJeremy-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327417/br-external/JohnsonJeremy-067-261120-028-f .pdf"
+     },
+     "d": "2026-12-01",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Jointly submitted study brief pdf document",
+      "fr": "Document pdf du mémoire soumis conjointement"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14356484/br-external/Jointly02-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14356484/br-external/Jointly02-067-261116-002-f.pdf"
+     },
+     "d": "2026-12-01",
+     "s": 13668976
+    },
     {
      "n": {
       "en": "Jointly submitted study brief pdf document",
@@ -9853,6 +10494,138 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14316780/br-external/TiraboschiGabriel-Updated-067-260922-015-f.pdf"
      },
      "d": "2026-11-05",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "K, Chris",
+      "fr": "K, Chris"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327430/br-external/KChris-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327430/br-external/KChris-067-261105-017-f.pdf"
+     },
+     "d": "2026-11-18",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Lints, Jill",
+      "fr": "Lints, Jill"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348701/br-external/LintsJill-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348701/br-external/LintsJill-067-261116-002-f.pdf"
+     },
+     "d": "2026-12-01",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Maslanky, Samuel",
+      "fr": "Maslanky, Samuel"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348764/br-external/MaslankySamuel-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348764/br-external/MaslankySamuel-067-261116-002-f.pdf"
+     },
+     "d": "2026-12-01",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Mason, Perry",
+      "fr": "Mason, Perry"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14314133/br-external/MasonPerry-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14314133/br-external/MasonPerry-067-261030-035-f.pdf"
+     },
+     "d": "2026-11-12",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Mitchell, Colin James",
+      "fr": "Mitchell, Colin James"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14314147/br-external/MitchellColinJames-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14314147/br-external/MitchellColinJames-067-261103-046-f.pdf"
+     },
+     "d": "2026-11-12",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Pecchia, Nancy Marie",
+      "fr": "Pecchia, Nancy Marie"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327419/br-external/PecchiaNancyMarie-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327419/br-external/PecchiaNancyMarie-067-261105-018-f.pdf"
+     },
+     "d": "2026-11-18",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Pereira da Silva, Paulo Eduardo",
+      "fr": "Pereira da Silva, Paulo Eduardo"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14331493/br-external/PereiraDaSilvaPauloEduardo-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14331493/br-external/PereiraDaSilvaPauloEduardo-067-261109-025-f.pdf"
+     },
+     "d": "2026-11-18",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Raise the Age Canada",
+      "fr": "Raise the Age Canada"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14331152/br-external/RaiseTheAgeCanada-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14331152/br-external/RaiseTheAgeCanada-067-261109-041-f.pdf"
+     },
+     "d": "2026-12-01",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Sagesse Domestic Violence Prevention Society",
+      "fr": "Sagesse Domestic Violence Prevention Society"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327420/br-external/SagesseDomesticViolencePreventionSociety-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327420/br-external/SagesseDomesticViolencePreventionSociety-067-261105016-f.pdf"
+     },
+     "d": "2026-11-12",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Teach Us Consent Global",
+      "fr": "Teach Us Consent Global"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327589/br-external/TeachUsConsentGlobal-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327589/br-external/TeachUsConsentGlobal-067-261109-024-f.pdf"
+     },
+     "d": "2026-11-18",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Wang, Mu Jung",
+      "fr": "Wang, Mu Jung"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327422/br-external/WangMuJung-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327422/br-external/WangMuJung-067-261106-030-f.pdf"
+     },
+     "d": "2026-12-01",
      "s": 13668976
     }
    ]
@@ -9923,9 +10696,33 @@
     }
    ],
    "checked": {
-    "13632941": "2026-11-07T17:43:31.573Z"
+    "13632941": "2026-12-04T16:34:10.310Z"
    },
    "briefs": [
+    {
+     "n": {
+      "en": "Amnistie internationale Canada francophone",
+      "fr": "Amnistie internationale Canada francophone"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14386606/br-external/AmnistieInternationaleCanadaFrancophone-067-261127-037-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14386606/br-external/AmnistieInternationaleCanadaFrancophone-f.pdf"
+     },
+     "d": "2026-12-03",
+     "s": 13632941
+    },
+    {
+     "n": {
+      "en": "Anishinabek Nation",
+      "fr": "Nation Anishinabek"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14346397/br-external/AnishinabekNation-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14346397/br-external/AnishinabekNation-067-261113-040-f.pdf"
+     },
+     "d": "2026-11-19",
+     "s": 13632941
+    },
     {
      "n": {
       "en": "Canadian Environmental Law Association",
@@ -9940,6 +10737,114 @@
     },
     {
      "n": {
+      "en": "Chiefs of Ontario",
+      "fr": "Chiefs of Ontario"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14359393/br-external/ChiefsOfOntario-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14359393/br-external/ChiefsOfOntario-067-261123-023-f.pdf"
+     },
+     "d": "2026-11-27",
+     "s": 13632941
+    },
+    {
+     "n": {
+      "en": "Chiefs Steering Committee on Technical Services",
+      "fr": "Chiefs Steering Committee on Technical Services"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14339009/br-external/ChiefsSteeringCommitteeOnTechnicalServices-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14339009/br-external/ChiefsSteeringCommitteeOnTechnicalServices-067-261117-024-f.pdf"
+     },
+     "d": "2026-11-20",
+     "s": 13632941
+    },
+    {
+     "n": {
+      "en": "Federation of Sovereign Indigenous Nations",
+      "fr": "Fédération des nations autochtones souveraines"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14326246/br-external/FederationOfSovereignIndigenousNations-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14326246/br-external/FederationOfSovereignIndigenousNations-067-261109-017-f.pdf"
+     },
+     "d": "2026-11-16",
+     "s": 13632941
+    },
+    {
+     "n": {
+      "en": "File Hills Qu'Appelle Tribal Council",
+      "fr": "File Hills Qu'Appelle Tribal Council"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14386609/br-external/FileHillsQuAppelleTribalCouncil-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14386609/br-external/FileHillsQuAppelleTribalCouncil- 067-261127-036-f.pdf"
+     },
+     "d": "2026-12-02",
+     "s": 13632941
+    },
+    {
+     "n": {
+      "en": "Grand Council Treaty No. 3",
+      "fr": "Grand Council Treaty No. 3"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14377341/br-external/GrandCouncilTreatyN3-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14377341/br-external/GrandCouncilTreatyN3-067-261123-005-f.pdf"
+     },
+     "d": "2026-11-26",
+     "s": 13632941
+    },
+    {
+     "n": {
+      "en": "Jointly submitted study brief pdf document",
+      "fr": "Document pdf du mémoire soumis conjointement"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14368037/br-external/AssemblyOfFirstNations-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14368037/br-external/AssemblyOfFirstNations-067-261124-055-f.pdf"
+     },
+     "d": "2026-12-01",
+     "s": 13632941
+    },
+    {
+     "n": {
+      "en": "Longchap, Gerald",
+      "fr": "Longchap, Gerald"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14366570/br-external/LongchapGerald-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14366570/br-external/LongchapGerald-067-261124-045-f.pdf"
+     },
+     "d": "2026-11-26",
+     "s": 13632941
+    },
+    {
+     "n": {
+      "en": "Ministry of Environment, Conservation and Parks Government of Ontario",
+      "fr": "Ministère de l’Environnement, de la Protection de la nature et des Parcs du gouvernement de l’Ontario"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14404130/br-external/MinistryOfEnvironmentConservationAndParksGovernmentOfOntario-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14404130/br-external/MinistryOfEnvironmentConservationAndParksGovernmentOfOntario-f.pdf"
+     },
+     "d": "2026-12-02",
+     "s": 13632941
+    },
+    {
+     "n": {
+      "en": "Nishnawbe Aski Nation",
+      "fr": "Nation Nishnawbe Aski"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14357989/br-external/NishnawbeAskiNation-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14357989/br-external/NishnawbeAskiNation-067-261113-029-f.pdf"
+     },
+     "d": "2026-11-23",
+     "s": 13632941
+    },
+    {
+     "n": {
       "en": "Penticton Indian Band",
       "fr": "Penticton Indian Band"
      },
@@ -9948,6 +10853,42 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14286347/br-external/PentictonIndianBand-067-261027-005-f.pdf"
      },
      "d": "2026-11-02",
+     "s": 13632941
+    },
+    {
+     "n": {
+      "en": "PipeQuote Pro Inc.",
+      "fr": "PipeQuote Pro Inc."
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14307228/br-external/PipeQuoteProInc-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14307228/br-external/PipeQuoteProInc-067-261103-008-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13632941
+    },
+    {
+     "n": {
+      "en": "Walpole Island First Nation",
+      "fr": "Première nation de Walpole Island"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14402056/br-external/WalpoleIslandFirstNation-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14402056/br-external/WalpoleIslandFirstNation-067-261127-038-f.pdf"
+     },
+     "d": "2026-12-02",
+     "s": 13632941
+    },
+    {
+     "n": {
+      "en": "Water Movement",
+      "fr": "Water Movement"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14346039/br-external/WaterMovement-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14346039/br-external/WaterMovement-067-261119-005-f.pdf"
+     },
+     "d": "2026-11-23",
      "s": 13632941
     }
    ]
@@ -9983,7 +10924,7 @@
     }
    ],
    "checked": {
-    "13605084": "2026-11-07T17:43:03.751Z"
+    "13605084": "2026-12-04T16:34:02.884Z"
    },
    "briefs": [
     {
@@ -10002,7 +10943,7 @@
   },
   "14223396": {
    "num": "C-39",
-   "activite": "\"2026-10-08\"",
+   "activite": "\"2026-12-03\"",
    "studies": [
     {
      "acr": "CC39",
@@ -10010,7 +10951,7 @@
     }
    ],
    "checked": {
-    "13631207": "2026-11-07T17:43:39.009Z"
+    "13631207": "2026-12-04T16:33:05.230Z"
    },
    "briefs": [
     {
@@ -10023,6 +10964,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14324260/br-external/350Org-067-261026-049-f.pdf"
      },
      "d": "2026-11-06",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Action Boréale",
+      "fr": "Action Boréale"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329132/br-external/ActionBoreale-067-261027-018-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329132/br-external/ActionBoreale-f.pdf"
+     },
+     "d": "2026-11-10",
      "s": 13631207
     },
     {
@@ -10075,6 +11028,42 @@
     },
     {
      "n": {
+      "en": "Amnesty International",
+      "fr": "Amnistie internationale"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14326839/br-external/AmnestyInternational-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14326839/br-external/AmnestyInternational-067-261026-053-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Anishinabek Nation",
+      "fr": "Nation Anishinabek"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14326840/br-external/AnishinabekNation-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14326840/br-external/AnishinabekNation-067-261027-016-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Assembly of First Nations",
+      "fr": "Assemblée des Premières Nations"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14326841/br-external/AssemblyOfFirstNations-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14326841/br-external/AssemblyOfFirstNations-067-261026-053-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Assembly of Manitoba Chiefs",
       "fr": "Assemblée des chefs du Manitoba"
      },
@@ -10087,6 +11076,18 @@
     },
     {
      "n": {
+      "en": "Association of Canadian Port Authorities",
+      "fr": "Association des administrations portuaires canadiennes"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327076/br-external/AssociationOfCanadianPortAuthorities-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327076/br-external/AssociationOfCanadianPortAuthorities-067-261026-053-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Association of Consulting Engineering Companies – Canada",
       "fr": "Association des firmes de génie-conseil – Canada"
      },
@@ -10095,6 +11096,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14324316/br-external/AssociationOfConsultingEngineeringCompanies-Canada-067-261026-047-f.pdf"
      },
      "d": "2026-11-06",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Association québécoise pour l'évaluation d'impacts",
+      "fr": "Association québécoise pour l'évaluation d'impacts"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329440/br-external/AssociationQuebecoisePourLEvaluationDImpacts-067-261026-052-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329440/br-external/AssociationQuebecoisePourLEvaluationDImpacts-f.pdf"
+     },
+     "d": "2026-11-10",
      "s": 13631207
     },
     {
@@ -10135,6 +11148,18 @@
     },
     {
      "n": {
+      "en": "Barreau du Québec",
+      "fr": "Barreau du Québec"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327081/br-external/BarreauDuQuebec-067-261026-052-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327081/br-external/BarreauDuQuebec-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Baumann, Erich",
       "fr": "Baumann, Erich"
      },
@@ -10159,6 +11184,18 @@
     },
     {
      "n": {
+      "en": "Beaver, Dwight",
+      "fr": "Beaver, Dwight"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327114/br-external/BeaverDwight-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327114/br-external/BeaverDwight-067-261026-051-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Beere, Lisa",
       "fr": "Beere, Lisa"
      },
@@ -10167,6 +11204,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14282272/br-external/BeereLisa-067-261015-024-f.pdf"
      },
      "d": "2026-10-23",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Blundell, Hetty",
+      "fr": "Blundell, Hetty"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327117/br-external/BlundellHetty-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327117/br-external/BlundellHetty-067-261026-046-f.pdf"
+     },
+     "d": "2026-11-09",
      "s": 13631207
     },
     {
@@ -10231,6 +11280,18 @@
     },
     {
      "n": {
+      "en": "British Columbia Maritime Employers Association",
+      "fr": "British Columbia Maritime Employers Association"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327086/br-external/BCMaritimeEmployersAssociation-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327086/br-external/BCMaritimeEmployersAssociation-067-261027-016-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Brown, David S.",
       "fr": "Brown, David S."
      },
@@ -10267,6 +11328,18 @@
     },
     {
      "n": {
+      "en": "BWXT Canada Ltd.",
+      "fr": "BWXT Canada Ltd."
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14334055/br-external/BWXCanadaLtd-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14334055/br-external/BWXCanadaLtd-067-261103-025-f.pdf"
+     },
+     "d": "2026-11-16",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Campbell, Michelle",
       "fr": "Campbell, Michelle"
      },
@@ -10275,6 +11348,42 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14271164/br-external/CampbellMichelle-067-261013-016-f.pdf"
      },
      "d": "2026-10-21",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Canada Truck Operators Association",
+      "fr": "Association canadienne des camionneurs"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14334291/br-external/CanadaTruckOperatorsAssociation-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14334291/br-external/CanadaTruckOperatorsAssociation-067-261103-025-f.pdf"
+     },
+     "d": "2026-11-16",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Canadian Association of Insolvency and Restructuring Professionals",
+      "fr": "Association canadienne des professionnels de l'insolvabilité et de la réorganisation"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327088/br-external/CanadianAssociationOfInsolvencyAndRestructuringProfessionals-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327088/br-external/CanadianAssociationOfInsolvencyAndRestructuringProfessionals-067-261027-016-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Canadian Association of Professional Employees",
+      "fr": "Association canadienne des employés professionnels"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327501/br-external/CanadianAssociationOfProfessionalEmployees-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327501/br-external/CanadianAssociationOfProfessionalEmployees-067-261026-054-f.pdf"
+     },
+     "d": "2026-11-10",
      "s": 13631207
     },
     {
@@ -10363,6 +11472,18 @@
     },
     {
      "n": {
+      "en": "Canadian Council for Indigenous Business",
+      "fr": "Conseil canadien pour l'entreprise autochtone"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14339990/br-external/CanadianCouncilForIndigenousBusiness-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14339990/br-external/CanadianCouncilForIndigenousBusiness-067-261106-026-f.pdf"
+     },
+     "d": "2026-11-17",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Canadian Environmental Law Association",
       "fr": "Association canadienne du droit de l'environnement"
      },
@@ -10395,6 +11516,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14319912/br-external/CanadianInstituteOfQuantitySurveyors-067-261026-043-f.pdf"
      },
      "d": "2026-11-05",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Canadian Labour Congress",
+      "fr": "Congrès du travail du Canada"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327509/br-external/CanadianLabourCongress-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327509/br-external/CanadianLabourCongress-067-261026-054-f.pdf"
+     },
+     "d": "2026-11-09",
      "s": 13631207
     },
     {
@@ -10459,6 +11592,18 @@
     },
     {
      "n": {
+      "en": "Canadian Research Institute for the Advancement of Women",
+      "fr": "Institut canadien de recherches sur les femmes"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329476/br-external/CanadianResearchInstituteForTheAdvancementOfWomen-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329476/br-external/CanadianResearchInstituteForTheAdvancementOfWomen-067-261026-041-f.pdf"
+     },
+     "d": "2026-11-10",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Canadian Society for Ecology and Evolution",
       "fr": "Société Canadienne d'Écologie et d'Évolution"
      },
@@ -10467,6 +11612,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14314302/br-external/CanadianSocietyForEcologyAndEvolution-067-261026-054-f.pdf"
      },
      "d": "2026-11-04",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Canadian Teachers' Federation",
+      "fr": "Fédération canadienne des enseignantes et des enseignants"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14334308/br-external/CanadianTeachersFederation-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14334308/br-external/CanadianTeachersFederation-067-261103-025-f.pdf"
+     },
+     "d": "2026-11-16",
      "s": 13631207
     },
     {
@@ -10495,6 +11652,18 @@
     },
     {
      "n": {
+      "en": "Canadian Union of Postal Workers",
+      "fr": "Syndicat des travailleurs et travailleuses des postes"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327516/br-external/CanadianUnionOfPostalWorkers-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327516/br-external/CanadianUnionOfPostalWorkers-067-261106-005-f.pdf"
+     },
+     "d": "2026-11-17",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Canadian Union of Public Employees",
       "fr": "Syndicat canadien de la fonction publique"
      },
@@ -10503,6 +11672,42 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14319915/br-external/CanadianUnionOfPublicEmployees-067-261026-045-f.pdf"
      },
      "d": "2026-11-05",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Canadian Wildlife Federation",
+      "fr": "Fédération canadienne de la faune"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327094/br-external/CanadianWildlifeFederation-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327094/br-external/CanadianWildlifeFederation-067-261026-046-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Cardinal, Doreen",
+      "fr": "Cardinal, Doreen"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327126/br-external/CardinalDoreen-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327126/br-external/CardinalDoreen-067-261026-046-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Cardus",
+      "fr": "Cardus"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14334353/br-external/Cardus-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14334353/br-external/Cardus-067-261104-021-f.pdf"
+     },
+     "d": "2026-11-16",
      "s": 13631207
     },
     {
@@ -10543,6 +11748,18 @@
     },
     {
      "n": {
+      "en": "Centrale des syndicats du Québec",
+      "fr": "Centrale des syndicats du Québec"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327101/br-external/CentraleDesSyndicatsDuQuebec-067-261026-052-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327101/br-external/CentraleDesSyndicatsDuQuebec-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Chamber of Marine Commerce",
       "fr": "Chambre de commerce maritime"
      },
@@ -10575,6 +11792,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14324758/br-external/ChemistryIndustryAssociationOfCanada-067-261026-044-f.pdf"
      },
      "d": "2026-11-06",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Chiefs of Ontario",
+      "fr": "Chiefs of Ontario"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327103/br-external/ChiefsOfOntario-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327103/br-external/ChiefsOfOntario-067-261026-051-f.pdf"
+     },
+     "d": "2026-11-09",
      "s": 13631207
     },
     {
@@ -10627,14 +11856,26 @@
     },
     {
      "n": {
+      "en": "Collingwood, Sharon",
+      "fr": "Collingwood, Sharon"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329478/br-external/ColllingwoodSharon-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329478/br-external/ColllingwoodSharon-067-261026-041-f.pdf"
+     },
+     "d": "2026-11-10",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Confédération des syndicats nationaux",
       "fr": "Confédération des syndicats nationaux"
      },
      "u": {
-      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14324152/br-external/ConfederationDesSyndicatsNationaux-e.pdf",
-      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14324152/br-external/ConfederationDesSyndicatsNationaux-067-261026-048-f.pdf"
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14326558/br-external/ConfederationDesSyndicatsNationaux-067-261026-052-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14326558/br-external/ConfederationDesSyndicatsNationaux-f.pdf"
      },
-     "d": "2026-11-06",
+     "d": "2026-11-09",
      "s": 13631207
     },
     {
@@ -10651,6 +11892,18 @@
     },
     {
      "n": {
+      "en": "Conseil du patronat du Québec",
+      "fr": "Conseil du patronat du Québec"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329486/br-external/ConseilDuPatronatDuQuébec-067-261027-018-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329486/br-external/ConseilDuPatronatDuQuébec-f.pdf"
+     },
+     "d": "2026-11-10",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Council of Canadians",
       "fr": "Conseil des Canadiens"
      },
@@ -10659,6 +11912,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14314079/br-external/CouncilOfCanadians-067-261026-050-f.pdf"
      },
      "d": "2026-11-04",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Council of Canadians - Fredericton Chapter",
+      "fr": "Conseil des canadians - chapitre de Fredericton"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327082/br-external/CouncilOfCanadians-FrederictonChapter-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327082/br-external/CouncilOfCanadians-FrederictonChapter-067-261027-016-f.pdf"
+     },
+     "d": "2026-11-09",
      "s": 13631207
     },
     {
@@ -10783,6 +12048,18 @@
     },
     {
      "n": {
+      "en": "Dulal-Whiteway, Christine",
+      "fr": "Dulal-Whiteway, Christine"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327153/br-external/Dulal-WhitewayChristine-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327153/br-external/Dulal-WhitewayChristine-067-261026-051-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Eagle Lake First Nation",
       "fr": "Première Nation d’Eagle Lake"
      },
@@ -10855,6 +12132,18 @@
     },
     {
      "n": {
+      "en": "Elgie, Stewart",
+      "fr": "Elgie, Stewart"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327159/br-external/ElgieStewart-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327159/br-external/ElgieStewart-067-261027-016-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Enbridge Inc.",
       "fr": "Enbridge Inc."
      },
@@ -10915,6 +12204,18 @@
     },
     {
      "n": {
+      "en": "Environmental Planning and Assessment Caucus",
+      "fr": "Caucus de planification et d’évaluation environnementales"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14334378/br-external/EnvironmentalPlanningAndAssessmentCaucus-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14334378/br-external/EnvironmentalPlanningAndAssessmentCaucus-067-261103-025-f.pdf"
+     },
+     "d": "2026-11-16",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Équiterre",
       "fr": "Équiterre"
      },
@@ -10923,6 +12224,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14308940/br-external/Equiterre-f.pdf"
      },
      "d": "2026-11-03",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Evidence for Democracy",
+      "fr": "Evidence for Democracy"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327102/br-external/EvidenceForDemocracy-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327102/br-external/EvidenceForDemocracy-067-261026-046-f.pdf"
+     },
+     "d": "2026-11-09",
      "s": 13631207
     },
     {
@@ -10947,6 +12260,30 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14303569/br-external/FaveriGail-067-261020-020-f.pdf"
      },
      "d": "2026-11-02",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Federally Regulated Employers - Transportation and Communications",
+      "fr": "Employeurs des transports et communications de régie fédérale"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327537/br-external/FederallyRegulatedEmployersTransportationAndCommunications-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327537/br-external/FederallyRegulatedEmployersTransportationAndCommunications-067-261026-043-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Fédération des chambres de commerce du Québec",
+      "fr": "Fédération des chambres de commerce du Québec"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327104/br-external/FederationDesChambresDeCommerceDuQuebec-067-261026-052-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327104/br-external/FederationDesChambresDeCommerceDuQuebec-f.pdf"
+     },
+     "d": "2026-11-09",
      "s": 13631207
     },
     {
@@ -10987,6 +12324,18 @@
     },
     {
      "n": {
+      "en": "File Hills Qu'Appelle Tribal Council",
+      "fr": "File Hills Qu'Appelle Tribal Council"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14340051/br-external/FileHillsQuAppelleTribalCouncil-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14340051/br-external/FileHillsQuAppelleTribalCouncil-067-261110-023-f.pdf"
+     },
+     "d": "2026-11-17",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "First Nations Land Management Resource Centre",
       "fr": "Centre de ressources sur la gestion des terres des Premières Nations"
      },
@@ -11019,6 +12368,54 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14321511/br-external/FishFoodAndAlliedWorkersUnion-067-261026-045-f.pdf"
      },
      "d": "2026-11-06",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Fondation Rivières",
+      "fr": "Fondation Rivières"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327571/br-external/FondationRivieres-067-261027-020-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327571/br-external/FondationRivieres-f.pdf"
+     },
+     "d": "2026-11-10",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Food, Health & Consumer Products of Canada",
+      "fr": "Produits alimentaires, de santé et de consommation du Canada"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329490/br-external/FoodHealthAndConsumerProductsOfCanada-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329490/br-external/FoodHealthAndConsumerProductsOfCanada-067-261026-041-f.pdf"
+     },
+     "d": "2026-11-10",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Fort McKay First Nation",
+      "fr": "Première Nation de Fort McKay"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327124/br-external/FortMcKayFirstNation-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327124/br-external/FortMcKayFirstNation-067-261026-046-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Fort William First Nation",
+      "fr": "Première nation de Fort William"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329492/br-external/FortWilliamFirstNation-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329492/br-external/FortWilliamFirstNation-067-261026-041-f.pdf"
+     },
+     "d": "2026-11-10",
      "s": 13631207
     },
     {
@@ -11071,6 +12468,18 @@
     },
     {
      "n": {
+      "en": "Goldman, Lori",
+      "fr": "Goldman, Lori"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14340122/br-external/GoldmanLori-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14340122/br-external/GoldmanLori-067-261110-023-f.pdf"
+     },
+     "d": "2026-11-17",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Gordon, Zoe",
       "fr": "Gordon, Zoe"
      },
@@ -11115,6 +12524,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14314691/br-external/GrandRiverkeeperLabrador-067-261026-042-f.pdf"
      },
      "d": "2026-11-04",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Greenpeace Canada",
+      "fr": "Greenpeace Canada"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329497/br-external/GreenpeaceCanada-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329497/br-external/GreenpeaceCanada-067-261026-041-f.pdf"
+     },
+     "d": "2026-11-10",
      "s": 13631207
     },
     {
@@ -11275,7 +12696,19 @@
     },
     {
      "n": {
-      "en": "I Am Union Canada",
+      "en": "Hopkins, Mark",
+      "fr": "Hopkins, Mark"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327307/br-external/HopkinsMark-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327307/br-external/HopkinsMark-067-261026-051-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "IAM Union Canada",
       "fr": "Syndicat de l’AIM Canada"
      },
      "u": {
@@ -11359,6 +12792,30 @@
     },
     {
      "n": {
+      "en": "International Union of Operating Engineers",
+      "fr": "International Union of Operating Engineers"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329499/br-external/InternationalUnionOfOperatingEngineers-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329499/br-external/InternationalUnionOfOperatingEngineers-067-261102-016-f.pdf"
+     },
+     "d": "2026-11-10",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "James Bay Advisory Committee on the Environment",
+      "fr": "Comité consultatif pour l'environnement de la Baie James"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327322/br-external/JamesBayAdvisoryCommitteeOnTheEnvironment-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327322/br-external/JamesBayAdvisoryCommitteeOnTheEnvironment-067-261026-053-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Jensen, Sarah",
       "fr": "Jensen, Sarah"
      },
@@ -11379,6 +12836,54 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14297853/br-external/JohnstonKane-067-261016-001-f.pdf"
      },
      "d": "2026-10-29",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Jointly submitted study brief pdf document",
+      "fr": "Document pdf du mémoire soumis conjointement"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14334434/br-external/Jointly06-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14334434/br-external/Jointly06-067-261103-025-f.pdf"
+     },
+     "d": "2026-11-16",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Jointly submitted study brief pdf document",
+      "fr": "Document pdf du mémoire soumis conjointement"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329477/br-external/Jointly01-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329477/br-external/Jointly01-067-261026-051-f.pdf"
+     },
+     "d": "2026-11-10",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Jointly submitted study brief pdf document",
+      "fr": "Document pdf du mémoire soumis conjointement"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14304229/br-external/Jointly05-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14304229/br-external/Jointly05-067-261022-017-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Jointly submitted study brief pdf document",
+      "fr": "Document pdf du mémoire soumis conjointement"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327321/br-external/Jointly02-067-261026-052-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327321/br-external/Jointly02-f.pdf"
+     },
+     "d": "2026-11-09",
      "s": 13631207
     },
     {
@@ -11415,6 +12920,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14282223/br-external/JordanMeg-067-261015-023-f.pdf"
      },
      "d": "2026-10-23",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Kativik Environmental Advisory Committee",
+      "fr": "Comité consultatif de l'environnement Kativik"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327146/br-external/KativikEnvironmentalAdvisoryCommittee-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327146/br-external/KativikEnvironmentalAdvisoryCommittee-067-261026-053-f.pdf"
+     },
+     "d": "2026-11-09",
      "s": 13631207
     },
     {
@@ -11515,14 +13032,26 @@
     },
     {
      "n": {
-      "en": "Legal Advocates for Natures Defence",
-      "fr": "Legal Advocates for Natures Defence"
+      "en": "Legal Advocates for Nature's Defence",
+      "fr": "Legal Advocates for Nature's Defence"
      },
      "u": {
       "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14304918/br-external/LegalAdvocatesForNaturesDefence-e.pdf",
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14304918/br-external/LegalAdvocatesForNaturesDefence-067-261022-039-f.pdf"
      },
      "d": "2026-11-02",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Leneveu, Denis",
+      "fr": "Leneveu, Denis"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327315/br-external/LeneveuDenis-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327315/br-external/LeneveuDenis-067-261026-051-f.pdf"
+     },
+     "d": "2026-11-09",
      "s": 13631207
     },
     {
@@ -11547,6 +13076,30 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14314342/br-external/LheidliTennehFirstNation-067-261027-012-f.pdf"
      },
      "d": "2026-11-04",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Manitoba Eco-Network",
+      "fr": "Réseau écologique du Manitoba"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327158/br-external/ManitobaEco-Network-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327158/br-external/ManitobaEco-Network-067-261026-046-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Matawa Chiefs Council",
+      "fr": "Matawa Chiefs Council"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327274/br-external/MatawaChiefsCouncil-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327274/br-external/MatawaChiefsCouncil-067-261027-016-f.pdf"
+     },
+     "d": "2026-11-09",
      "s": 13631207
     },
     {
@@ -11607,6 +13160,30 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14271168/br-external/McLarenAngelika-067-261014-015-f.pdf"
      },
      "d": "2026-10-21",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "McLeod, Heather",
+      "fr": "McLeod, Heather"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327157/br-external/McLeodHeather-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327157/br-external/McLeodHeather-067-261026-051-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Mères au front",
+      "fr": "Mères au front"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329550/br-external/MeresAuFront-067-261027-020-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329550/br-external/MeresAuFront-f.pdf"
+     },
+     "d": "2026-11-10",
      "s": 13631207
     },
     {
@@ -11683,6 +13260,18 @@
     },
     {
      "n": {
+      "en": "Mohawk Council of Kahnawake",
+      "fr": "Conseil mohawk de Kahnawake"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14326842/br-external/MohawkCouncilOfKahnawake-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14326842/br-external/MohawkCouncilOfKahnawake-067-261026-046-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Mouvement écocitoyen UNEPlanète",
       "fr": "Mouvement écocitoyen UNEPlanète"
      },
@@ -11703,6 +13292,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14305244/br-external/NaglieHarvey-067-261023-042-f.pdf"
      },
      "d": "2026-11-02",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Naskapi Nation of Kawawachikamach",
+      "fr": "Nation Naskapi de Kawawachikamach"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14334355/br-external/NaskapiNationOfKawawachikamach-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14334355/br-external/NaskapiNationOfKawawachikamach-067-261103-025-f.pdf"
+     },
+     "d": "2026-11-16",
      "s": 13631207
     },
     {
@@ -11767,6 +13368,18 @@
     },
     {
      "n": {
+      "en": "Nature Canada",
+      "fr": "Nature Canada"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14326848/br-external/NatureCanada-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14326848/br-external/NatureCanada-067-261026-046-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Nature Conservancy of Canada",
       "fr": "Conservation de la nature Canada"
      },
@@ -11775,6 +13388,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14321543/br-external/NatureConservancyOfCanada-067-261026-045-f.pdf"
      },
      "d": "2026-11-06",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Nature Québec",
+      "fr": "Nature Québec"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329502/br-external/NatureQuebec-067-261027-018-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329502/br-external/NatureQuebec-f.pdf"
+     },
+     "d": "2026-11-10",
      "s": 13631207
     },
     {
@@ -11839,6 +13464,18 @@
     },
     {
      "n": {
+      "en": "Nishnawbe Aski Nation",
+      "fr": "Nation Nishnawbe Aski"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327075/br-external/NishnawbeAskiNation-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327075/br-external/NishnawbeAskiNation-067-261026-046-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Noël, Louis-Philippe",
       "fr": "Noël, Louis-Philippe"
      },
@@ -11847,6 +13484,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14265682/br-external/NoelLouis-Phillippe-f.pdf"
      },
      "d": "2026-10-19",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Northwatch",
+      "fr": "Northwatch"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327079/br-external/Northwatch-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327079/br-external/Northwatch-067-261027-016-f.pdf"
+     },
+     "d": "2026-11-09",
      "s": 13631207
     },
     {
@@ -11899,6 +13548,18 @@
     },
     {
      "n": {
+      "en": "Office of Religious Congregations for Integral Ecology",
+      "fr": "Bureau des congrégations religieuses pour une écologie intégrale"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327584/br-external/OfficeOfReligiousCongregationsForIntegralEcology-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327584/br-external/OfficeOfReligiousCongregationsForIntegralEcology-067-261110-022-f.pdf"
+     },
+     "d": "2026-11-19",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Omar, Maria",
       "fr": "Omar, Maria"
      },
@@ -11943,6 +13604,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14293493/br-external/OntarioHeadwatersInstitute-067-261021-002-f.pdf"
      },
      "d": "2026-10-28",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Ontario Nature",
+      "fr": "Ontario Nature"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329513/br-external/OntarioNature-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329513/br-external/OntarioNature-067-261026-041-f.pdf"
+     },
+     "d": "2026-11-10",
      "s": 13631207
     },
     {
@@ -12019,6 +13692,18 @@
     },
     {
      "n": {
+      "en": "Passamaquoddy Recognition Group Inc.",
+      "fr": "Passamaquoddy Recognition Group inc."
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327085/br-external/PassamaquoddyRecognitionGroupInc-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327085/br-external/PassamaquoddyRecognitionGroupInc-067-261026-046-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Peters, Karl",
       "fr": "Peters, Karl"
      },
@@ -12039,6 +13724,30 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14324361/br-external/PicheJosh-067-261026-049-f.pdf"
      },
      "d": "2026-11-06",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Progressive Contractors Association of Canada",
+      "fr": "Progressive Contractors Association of Canada"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327587/br-external/ProgressiveContractorsAssociationOfCanada-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327587/br-external/ProgressiveContractorsAssociationOfCanada-067-261026-043-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Prospectors and Developers Association of Canada",
+      "fr": "Association canadienne des prospecteurs et entrepreneurs"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327100/br-external/ProspectorsAndDevelopersAssociationOfCanada-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327100/br-external/ProspectorsAndDevelopersAssociationOfCanada-067-261027-016-f.pdf"
+     },
+     "d": "2026-11-09",
      "s": 13631207
     },
     {
@@ -12067,6 +13776,54 @@
     },
     {
      "n": {
+      "en": "Quebec Business Council on the Environment",
+      "fr": "Conseil Patronal de l’Environnement du Québec"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327078/br-external/QuebecBusinessCouncilOnTheEnvironment-067-261026-052-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327078/br-external/QuebecBusinessCouncilOnTheEnvironment-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Quebec Environmental Law Centre",
+      "fr": "Centre québécois du droit de l’environnement"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327125/br-external/QuebecEnvironmentalLawCentre-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327125/br-external/QuebecEnvironmentalLawCentre-067-261026-053-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Québec Mining Association",
+      "fr": "Association minière du Québec"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14347975/br-external/QuebecMiningAssociation-067-261110-024-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14347975/br-external/QuebecMiningAssociation-f.pdf"
+     },
+     "d": "2026-11-19",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Quinn, Judith",
+      "fr": "Quinn, Judith"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327208/br-external/QuinnJudith-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327208/br-external/QuinnJudith-067-261026-051-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Railway Association of Canada",
       "fr": "Association des chemins de fer du Canada"
      },
@@ -12079,6 +13836,18 @@
     },
     {
      "n": {
+      "en": "Rajewicz, Jill",
+      "fr": "Rajewicz, Jill"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327308/br-external/RajewiczJill-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327308/br-external/RajewiczJill-067-261026-051-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Registered Nurses Association of Ontario",
       "fr": "L’Association des infirmières et infirmiers autorisés de l’Ontario"
      },
@@ -12087,6 +13856,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14321589/br-external/RegisteredNursesAssociationOfOntario-067-261026-043-f.pdf"
      },
      "d": "2026-11-06",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Regroupement Vigilance Mines de l’Abitibi et du Témiscamingue",
+      "fr": "Regroupement Vigilance Mines de l’Abitibi et du Témiscamingue"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327156/br-external/RegroupementVigilanceMinesDeLAbitibiEtDuTemiscamingue-067-261026-052-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327156/br-external/RegroupementVigilanceMinesDeLAbitibiEtDuTemiscamingue-f.pdf"
+     },
+     "d": "2026-11-09",
      "s": 13631207
     },
     {
@@ -12111,6 +13892,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14324154/br-external/RestoreAssertDefendNetwork-067-261027-013-f.pdf"
      },
      "d": "2026-11-06",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Ricard Turcotte, Jennifer",
+      "fr": "Ricard Turcotte, Jennifer"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329518/br-external/RicardTurcotteJennifer-067-261027-018-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329518/br-external/RicardTurcotteJennifer-f.pdf"
+     },
+     "d": "2026-11-10",
      "s": 13631207
     },
     {
@@ -12159,6 +13952,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14313681/br-external/SeafarersInternationalUnionOfCanada-067-261026-054-f.pdf"
      },
      "d": "2026-11-04",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Seniors for Climate Action Now!",
+      "fr": "Aînés pour l'action climatique urgente"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14326561/br-external/SeniorsForClimateActionNow-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14326561/br-external/SeniorsForClimateActionNow-067-261027-016-f.pdf"
+     },
+     "d": "2026-11-09",
      "s": 13631207
     },
     {
@@ -12283,6 +14088,18 @@
     },
     {
      "n": {
+      "en": "Société pour la nature et les parcs",
+      "fr": "Société pour la nature et les parcs"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327366/br-external/SociétéPourLaNatureEtLesParcsQuebec-067-261026-052-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327366/br-external/SociétéPourLaNatureEtLesParcsQuebec-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Sturgeon Lake Cree Nation",
       "fr": "Sturgeon Lake Cree Nation"
      },
@@ -12307,6 +14124,18 @@
     },
     {
      "n": {
+      "en": "Syndicat de la fonction publique et parapublique du Québec",
+      "fr": "Syndicat de la fonction publique et parapublique du Québec"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327421/br-external/SyndicatDeLaFonctionPubliqueEtParapubliqueDuQuebec-067-261026-052-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327421/br-external/SyndicatDeLaFonctionPubliqueEtParapubliqueDuQuebec-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Tassone, Vanessa",
       "fr": "Tassone, Vanessa"
      },
@@ -12315,6 +14144,30 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14265684/br-external/TassoneVanessa-067-261014-033-f.pdf"
      },
      "d": "2026-10-19",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "TC Energy Corporation",
+      "fr": "Corporation TC Énergie"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14348097/br-external/TCEnergyCorporation-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14348097/br-external/TCEnergyCorporation-067-261110-022-f.pdf"
+     },
+     "d": "2026-11-19",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Teamsters Canada",
+      "fr": "Teamsters Canada"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329515/br-external/TeamstersCanada-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329515/br-external/TeamstersCanada-067-261026-041-f.pdf"
+     },
+     "d": "2026-11-10",
      "s": 13631207
     },
     {
@@ -12379,6 +14232,18 @@
     },
     {
      "n": {
+      "en": "Thompson, Anne",
+      "fr": "Thompson, Anne"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14348130/br-external/ThompsonAnne-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14348130/br-external/ThompsonAnne-067-261110-022-f.pdf"
+     },
+     "d": "2026-11-19",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Thorn, Patricia",
       "fr": "Thorn, Patricia"
      },
@@ -12415,6 +14280,30 @@
     },
     {
      "n": {
+      "en": "Treaty 8 Sovereign Nations",
+      "fr": "Nations souveraines du traité no. 8"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329534/br-external/Treaty8SovereignNations-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329534/br-external/Treaty8SovereignNations-067-261026-041-f.pdf"
+     },
+     "d": "2026-11-10",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Tree Canada",
+      "fr": "Arbres Canada"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327073/br-external/TreeCanada-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327073/br-external/TreeCanada-067-261027-016-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Tremblay, Philippe",
       "fr": "Tremblay, Philippe"
      },
@@ -12423,6 +14312,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14297694/br-external/TremblayPhilippe-067-261015-024-f.pdf"
      },
      "d": "2026-10-29",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Trigon Pacific Terminals Ltd.",
+      "fr": "Trigon Pacific Terminals Ltd."
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327077/br-external/TrigonPacificTerminals-067-261026-052-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327077/br-external/TrigonPacificTerminals-f.pdf"
+     },
+     "d": "2026-11-09",
      "s": 13631207
     },
     {
@@ -12451,6 +14352,18 @@
     },
     {
      "n": {
+      "en": "Tupinier Martin, Frédéric",
+      "fr": "Tupinier Martin, Frédéric"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327314/br-external/TupinierMartinFrederic-067-261026-052-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327314/br-external/TupinierMartinFrederic-f.pdf"
+     },
+     "d": "2026-11-09",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Unifor",
       "fr": "Unifor"
      },
@@ -12459,6 +14372,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14314104/br-external/Unifor-067-261027-012-f.pdf"
      },
      "d": "2026-11-04",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Union des municipalités du Québec",
+      "fr": "Union des municipalités du Québec"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327083/br-external/UnionDesMunicipalitesDuQuebec-067-261026-052-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327083/br-external/UnionDesMunicipalitesDuQuebec-f.pdf"
+     },
+     "d": "2026-11-09",
      "s": 13631207
     },
     {
@@ -12511,6 +14436,18 @@
     },
     {
      "n": {
+      "en": "Vancouver Fraser Port Authority",
+      "fr": "Administration portuaire Vancouver-Fraser"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329526/br-external/VancouverFraserPortAuthority-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329526/br-external/VancouverFraserPortAuthority-067-261026-041-f.pdf"
+     },
+     "d": "2026-11-10",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Veltri, Mary",
       "fr": "Veltri, Mary"
      },
@@ -12519,6 +14456,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14282258/br-external/VeltriMary-067-261015-023-f.pdf"
      },
      "d": "2026-10-23",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "W8banaki",
+      "fr": "W8banaki"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327087/br-external/W8banaki-067-261026-052-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327087/br-external/W8banaki-f.pdf"
+     },
+     "d": "2026-11-09",
      "s": 13631207
     },
     {
@@ -12559,6 +14508,18 @@
     },
     {
      "n": {
+      "en": "Wildlife Conservation Society of Canada",
+      "fr": "Wildlife Conservation Society of Canada"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329530/br-external/WildlifeConservationSociety-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14329530/br-external/WildlifeConservationSociety-067-261026-041-f.pdf"
+     },
+     "d": "2026-11-10",
+     "s": 13631207
+    },
+    {
+     "n": {
       "en": "Willard, Bob",
       "fr": "Willard, Bob"
      },
@@ -12567,6 +14528,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14271180/br-external/WillardBob-067-261014-035-f.pdf"
      },
      "d": "2026-10-21",
+     "s": 13631207
+    },
+    {
+     "n": {
+      "en": "Wiltmann, Victor",
+      "fr": "Wiltmann, Victor"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327319/br-external/WiltmannVictor-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327319/br-external/WiltmannVictor-067-261026-051-f.pdf"
+     },
+     "d": "2026-11-09",
      "s": 13631207
     },
     {
@@ -12679,9 +14652,130 @@
     }
    ],
    "checked": {
-    "13655580": "2026-11-07T17:43:19.497Z"
+    "13655580": "2026-12-04T16:34:08.797Z"
    },
-   "briefs": []
+   "briefs": [
+    {
+     "n": {
+      "en": "Acosys Consulting Services Inc.",
+      "fr": "Services conseils Acosys inc."
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/NDDN/Brief/BR14340248/br-external/AcosysConsultingServicesInc-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/NDDN/Brief/BR14340248/br-external/AcosysConsultingServicesInc-067-261110-002-f.pdf"
+     },
+     "d": "2026-11-17",
+     "s": 13655580
+    },
+    {
+     "n": {
+      "en": "First Spear Group",
+      "fr": "First Spear Group"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/NDDN/Brief/BR14364776/br-external/FirstSpearGroup-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/NDDN/Brief/BR14364776/br-external/FirstSpearGroup-067-261118-022-f.pdf"
+     },
+     "d": "2026-11-24",
+     "s": 13655580
+    },
+    {
+     "n": {
+      "en": "KF Aerospace",
+      "fr": "KF Aerospace"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/NDDN/Brief/BR14360222/br-external/KFAerospace-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/NDDN/Brief/BR14360222/br-external/KFAerospace-067-261117-001-f.pdf"
+     },
+     "d": "2026-11-23",
+     "s": 13655580
+    },
+    {
+     "n": {
+      "en": "Modular Building Institute",
+      "fr": "Modular Building Institute"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/NDDN/Brief/BR14365709/br-external/ModularBuildingInstitute-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/NDDN/Brief/BR14365709/br-external/ModularBuildingInstitute-067-261118-020-f.pdf"
+     },
+     "d": "2026-11-24",
+     "s": 13655580
+    },
+    {
+     "n": {
+      "en": "National Police Federation",
+      "fr": "Fédération de la police nationale"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/NDDN/Brief/BR14365718/br-external/NationalPoliceFederation-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/NDDN/Brief/BR14365718/br-external/NationalPoliceFederation-067-261118-020-f.pdf"
+     },
+     "d": "2026-11-26",
+     "s": 13655580
+    },
+    {
+     "n": {
+      "en": "Northern Inference",
+      "fr": "Northern Inference"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/NDDN/Brief/BR14352405/br-external/NorthernInferenceInc-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/NDDN/Brief/BR14352405/br-external/NorthernInferenceInc-067-261113-013-f.pdf"
+     },
+     "d": "2026-11-20",
+     "s": 13655580
+    },
+    {
+     "n": {
+      "en": "Québec Defence Industry Association",
+      "fr": "Association des entreprises en défense du Québec"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/NDDN/Brief/BR14361028/br-external/AssociationDesEntreprisesEnDefenseDuQuebec-067-261117-002-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/NDDN/Brief/BR14361028/br-external/AssociationDesEntreprisesEnDefenseDuQuebec-f.pdf"
+     },
+     "d": "2026-11-23",
+     "s": 13655580
+    },
+    {
+     "n": {
+      "en": "Reaction Dynamics",
+      "fr": "Reaction Dynamics"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/NDDN/Brief/BR14365730/br-external/ReactionDynamics-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/NDDN/Brief/BR14365730/br-external/ReactionDynamics-067-261118-020-f.pdf"
+     },
+     "d": "2026-11-24",
+     "s": 13655580
+    },
+    {
+     "n": {
+      "en": "University of Alberta",
+      "fr": "University of Alberta"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/NDDN/Brief/BR14365776/br-external/UniversityOfAlberta-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/NDDN/Brief/BR14365776/br-external/UniversityOfAlberta-067-261118-020-f.pdf"
+     },
+     "d": "2026-11-24",
+     "s": 13655580
+    },
+    {
+     "n": {
+      "en": "Volatus Aerospace Inc",
+      "fr": "Volatus Aerospace Inc"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/NDDN/Brief/BR14362236/br-external/VolatusAerospaceInc-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/NDDN/Brief/BR14362236/br-external/VolatusAerospaceInc-067-26118-027-f.pdf"
+     },
+     "d": "2026-11-23",
+     "s": 13655580
+    }
+   ]
   },
   "14246258": {
    "num": "C-292",
@@ -12713,17 +14807,613 @@
   },
   "14268770": {
    "num": "S-252",
-   "activite": "\"2026-10-19\"",
+   "activite": "\"2026-12-03\"",
    "studies": [],
    "checked": {},
    "briefs": []
   },
   "14279940": {
    "num": "C-41",
-   "activite": "\"2026-10-27\"",
-   "studies": [],
-   "checked": {},
-   "briefs": []
+   "activite": "\"2026-11-17\"",
+   "studies": [
+    {
+     "acr": "JUST",
+     "id": 13702458
+    }
+   ],
+   "checked": {
+    "13702458": "2026-12-04T16:33:41.696Z"
+   },
+   "briefs": [
+    {
+     "n": {
+      "en": "Alliance for Life Ontario",
+      "fr": "Alliance pour la vie Ontario"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360225/br-external/AllianceForLifeOntario-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360225/br-external/AllianceForLifeOntario-067-261123-019-f.pdf"
+     },
+     "d": "2026-11-27",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "ARCH Disability Law Centre",
+      "fr": "ARCH Disability Law Centre"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14406796/br-external/ARCHDisabilityLawCentre-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14406796/br-external/ARCHDisabilityLawCentre-067-261125-049-f.pdf"
+     },
+     "d": "2026-12-03",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Association des avocats de la défense de Montréal",
+      "fr": "Association des avocats de la défense de Montréal"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14344082/br-external/AssociationDesAvocatsDeLaDefenseDeMontreal-067-261118-034-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14344082/br-external/AssociationDesAvocatsDeLaDefenseDeMontreal-f.pdf"
+     },
+     "d": "2026-11-27",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Association for Reformed Political Action Canada",
+      "fr": "Association for Reformed Political Action Canada"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360297/br-external/AssociationForReformedPoliticalAction-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360297/br-external/AssociationForReformedPoliticalAction-067-261123-020-f.pdf"
+     },
+     "d": "2026-11-27",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Association québécoise pour le droit de mourir dans la dignité",
+      "fr": "Association québécoise pour le droit de mourir dans la dignité"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360389/br-external/AssociationQuebecoisePourLeDroitDeMourirDansLaDignite-067-261123-033-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360389/br-external/AssociationQuebecoisePourLeDroitDeMourirDansLaDignite-f.pdf"
+     },
+     "d": "2026-11-30",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Bach, Michael",
+      "fr": "Bach, Michael"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360053/br-external/BachMichael-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360053/br-external/BachMichael-067-261123-018-f.pdf"
+     },
+     "d": "2026-11-27",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "British Columbia Humanist Association",
+      "fr": "British Columbia Humanist Association"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14406770/br-external/BritishColumbiaHumanistAssociation-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14406770/br-external/BritishColumbiaHumanistAssociation-067-261125-038-f.pdf"
+     },
+     "d": "2026-12-03",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Campaign Life Coalition",
+      "fr": "La coalition nationale pour la vie"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14346398/br-external/CampaignLifeCoalition-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14346398/br-external/CampaignLifeCoalition-067-261119-008-f.pdf"
+     },
+     "d": "2026-11-25",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Canadian Conference of Catholic Bishops",
+      "fr": "Conférence des évêques catholiques du Canada"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14343860/br-external/CanadianConferenceOfCatholicBishops-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14343860/br-external/CanadianConferenceOfCatholicBishops-067-261118-011-f.pdf"
+     },
+     "d": "2026-11-26",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Canadian Muslim Healthcare Network",
+      "fr": "Canadian Muslim Healthcare Network"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14365912/br-external/CanadianMuslimHealthcareNetwork-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14365912/br-external/CanadianMuslimHealthcareNetwork-067-261124-033-f.pdf"
+     },
+     "d": "2026-11-30",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Cardus",
+      "fr": "Cardus"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14392563/br-external/Cardus-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14392563/br-external/Cardus-067-261124-043-f.pdf"
+     },
+     "d": "2026-11-30",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Christian Legal Fellowship",
+      "fr": "Alliance des chrétiens en droit"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14365922/br-external/ChristianLegalFellowship-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14365922/br-external/ChristianLegalFellowship-067-261124-033-f.pdf"
+     },
+     "d": "2026-11-30",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Coelho, Ramona",
+      "fr": "Coelho, Ramona"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14343850/br-external/CoelhoRamona-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14343850/br-external/CoelhoRamona-067-261118-009-f.pdf"
+     },
+     "d": "2026-11-27",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Collins, Patrick",
+      "fr": "Collins, Patrick"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14342660/br-external/CollinsPatrick-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14342660/br-external/CollinsPatrick-067-261030-017-f.pdf"
+     },
+     "d": "2026-11-20",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Dementia Justice Canada",
+      "fr": "Dementia Justice Canada"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14343849/br-external/DementiaJusticeCanada-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14343849/br-external/DementiaJusticeCanada-067-261117-041-f.pdf"
+     },
+     "d": "2026-11-23",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Desjardins, Susan",
+      "fr": "Desjardins, Susan"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360290/br-external/DesjardinsSusan-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360290/br-external/DesjardinsSusan-067-261123-019-f.pdf"
+     },
+     "d": "2026-11-27",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Drijber, Philip",
+      "fr": "Drijber, Philip"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14346425/br-external/DrijberPhil-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14346425/br-external/DrijberPhil-067-261119-012-f.pdf"
+     },
+     "d": "2026-11-25",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Duncan, Alicia",
+      "fr": "Duncan, Alicia"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14365929/br-external/DuncanAlicia-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14365929/br-external/DuncanAlicia-067-261124-033-f.pdf"
+     },
+     "d": "2026-11-30",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Dying with Dignity Canada",
+      "fr": "Mourir dans la dignité Canada"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14347804/br-external/DyingWithDignityCanada-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14347804/br-external/DyingWithDignityCanada-067-261119-026-f.pdf"
+     },
+     "d": "2026-11-26",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Ferrier, Catherine",
+      "fr": "Ferrier, Catherine"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360374/br-external/FerrierCatherine-067-261123-017-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360374/br-external/FerrierCatherine-f.pdf"
+     },
+     "d": "2026-12-04",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Finlay, Tracey",
+      "fr": "Finlay, Tracey"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360073/br-external/FinlayTracey-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360073/br-external/FinlayTracey-067-261123-018-f.pdf"
+     },
+     "d": "2026-11-27",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Gallagher, Romayne",
+      "fr": "Gallagher, Romayne"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360024/br-external/GallagherRomayne-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360024/br-external/GallagherRomayne-067-261120-007-f.pdf"
+     },
+     "d": "2026-11-26",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Hale, Kerrie",
+      "fr": "Hale, Kerrie"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14406825/br-external/HaleKerrie-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14406825/br-external/HaleKerrie-067-261125-049-f.pdf"
+     },
+     "d": "2026-12-03",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Herrity, Tracy",
+      "fr": "Herrity, Tracy"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360224/br-external/HerrityTracy-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360224/br-external/HerrityTracy-067-261123-019-f.pdf"
+     },
+     "d": "2026-11-27",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Inclusion Canada",
+      "fr": "Inclusion Canada"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14404265/br-external/InclusionCanada-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14404265/br-external/InclusionCanada-067-261126-005-f.pdf"
+     },
+     "d": "2026-12-02",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Jointly submitted study brief pdf document",
+      "fr": "Document pdf du mémoire soumis conjointement"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360954/br-external/Jontly-02-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360954/br-external/Jontly-02-067-261123-020-f.pdf"
+     },
+     "d": "2026-11-27",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Jointly submitted study brief pdf document",
+      "fr": "Document pdf du mémoire soumis conjointement"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14343874/br-external/Jointly-01-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14343874/br-external/Jointly-01-067-261118-033-f.pdf"
+     },
+     "d": "2026-11-20",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Kafie, Stephanie",
+      "fr": "Kafie, Stephanie"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14351420/br-external/KafieStephanie-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14351420/br-external/KafieStephanie-067-261120-007-f.pdf"
+     },
+     "d": "2026-11-26",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Kaltio, Darcy",
+      "fr": "Kaltio, Darcy"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14412944/br-external/KaltioDarcy-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14412944/br-external/KaltioDarcy-067-261126-004-f.pdf"
+     },
+     "d": "2026-12-04",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Klukas, Martin",
+      "fr": "Klukas, Martin"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360209/br-external/KlukasMartin-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360209/br-external/KlukasMartin-067-261123-018-f.pdf"
+     },
+     "d": "2026-11-27",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Lawrenson, Irena",
+      "fr": "Lawrenson, Irena"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360129/br-external/LawrensonIrena-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360129/br-external/LawrensonIrena-067-261123-018-f.pdf"
+     },
+     "d": "2026-11-27",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Living With Dignity",
+      "fr": "Vivre dans la dignité"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14365906/br-external/LivingWithDignity-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14365906/br-external/LivingWithDignity-067-261124-034-f.pdf"
+     },
+     "d": "2026-11-30",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Lyon, Christopher",
+      "fr": "Lyon, Christopher"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14404109/br-external/LyonChristopher-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14404109/br-external/LyonChristopher-067-261125-047-f.pdf"
+     },
+     "d": "2026-12-02",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "McKay, Erin",
+      "fr": "McKay, Erin"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14371723/br-external/McKayErin-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14371723/br-external/McKayErin-067-261125-029-f.pdf"
+     },
+     "d": "2026-11-30",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "McLachlan, Selena",
+      "fr": "McLachlan, Selena"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360174/br-external/McLachlanSelena-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360174/br-external/McLachlanSelena-067-261123-018-f.pdf"
+     },
+     "d": "2026-11-27",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Mueller-Wilm, Carol",
+      "fr": "Mueller-Wilm, Carol"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14365928/br-external/MuellerWilmCarol-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14365928/br-external/MuellerWilmCarol-067-261124-033-f.pdf"
+     },
+     "d": "2026-11-30",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Noël, Louis-Philippe",
+      "fr": "Noël, Louis-Philippe"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14343851/br-external/NoelLouisPhilippe-067-261118-010-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14343851/br-external/NoelLouisPhilippe-f.pdf"
+     },
+     "d": "2026-11-30",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "O'Connor, Michael",
+      "fr": "O'Connor, Michael"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14365931/br-external/OConnorMichael-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14365931/br-external/OConnorMichael-067-261124-033-f.pdf"
+     },
+     "d": "2026-11-30",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Oldfield, Margaret",
+      "fr": "Oldfield, Margaret"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360368/br-external/OldfieldMargaret-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360368/br-external/OldfieldMargaret-067-261123-021-f.pdf"
+     },
+     "d": "2026-11-30",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Pageau, Félix",
+      "fr": "Pageau, Félix"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360387/br-external/PageauFelix-067-261123-017-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360387/br-external/PageauFelix-f.pdf"
+     },
+     "d": "2026-12-04",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Penner, Alison",
+      "fr": "Penner, Alison"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14343836/br-external/PennerAlison-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14343836/br-external/PennerAlison-067-261030-017-f.pdf"
+     },
+     "d": "2026-11-20",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Ribeyre, Jean-Marie M.",
+      "fr": "Ribeyre, Jean-Marie M."
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14343852/br-external/RibeyreJeanMarieM-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14343852/br-external/RibeyreJeanMichelM-067-261118-009-f.pdf"
+     },
+     "d": "2026-11-27",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Roberts, Patricia",
+      "fr": "Roberts, Patricia"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14371726/br-external/RobertsPatricia-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14371726/br-external/RobertsPatricia-067-261125-029-f.pdf"
+     },
+     "d": "2026-11-30",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Secord, Tanya",
+      "fr": "Secord, Tanya"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360304/br-external/SecordTanya-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360304/br-external/SecordTanya-067-261123-020-f.pdf"
+     },
+     "d": "2026-11-27",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Spinal Cord Injury Ontario",
+      "fr": "Spinal Cord Injury Ontario"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360242/br-external/SpinalCordInjuryOntario-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360242/br-external/SpinalCordInjuryOntario-067-261125-048-f.pdf"
+     },
+     "d": "2026-12-03",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Taylor, Isobel",
+      "fr": "Taylor, Isobel"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14406817/br-external/TaylorIsobel-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14406817/br-external/TaylorIsobel-067-261125-049-f.pdf"
+     },
+     "d": "2026-12-03",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "The deVeber Institute for Bioethics and Social Research",
+      "fr": "The deVeber Institute for Bioethics and Social Research"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360257/br-external/TheDeVeberInstituteForBioethicsAndSocialResearch-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360257/br-external/TheDeVeberInstituteForBioethicsAndSocialResearch-067-261123-019-f.pdf"
+     },
+     "d": "2026-11-27",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Thomas, Linda",
+      "fr": "Thomas, Linda"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360322/br-external/ThomasLinda-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14360322/br-external/ThomasLinda-067-261123-021-f.pdf"
+     },
+     "d": "2026-11-30",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "van Popta, George",
+      "fr": "van Popta, George"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14392554/br-external/vanPoptaGeorge-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14392554/br-external/vanPoptaGeorge-067-261125-029-f.pdf"
+     },
+     "d": "2026-11-30",
+     "s": 13702458
+    }
+   ]
   },
   "14297192": {
    "num": "S-253",
@@ -12748,7 +15438,7 @@
   },
   "14335040": {
    "num": "C-42",
-   "activite": "\"2026-11-24\"",
+   "activite": "\"2026-12-03\"",
    "studies": [],
    "checked": {},
    "briefs": []
