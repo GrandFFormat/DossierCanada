@@ -1,22 +1,22 @@
 {
- "generatedAt": "2026-12-02T17:00:51.637Z",
+ "generatedAt": "2026-12-05T17:01:48.330Z",
  "source": "https://www.ourcommons.ca/Committees/fr/Meetings",
  "modele": "claude-haiku-4-5",
  "dernierPassage": {
-  "appels": 2,
-  "entree": 71785,
-  "sortie": 2004,
-  "coutUSD": 0.0818
+  "appels": 5,
+  "entree": 216466,
+  "sortie": 6219,
+  "coutUSD": 0.2476
  },
  "joursLus": {
-  "2026-11-25": "2026-12-02",
-  "2026-11-24": "2026-12-02",
-  "2026-11-23": "2026-12-02",
-  "2026-11-20": "2026-12-02",
-  "2026-11-19": "2026-12-02",
+  "2026-11-25": "2026-12-05",
+  "2026-11-24": "2026-12-05",
+  "2026-11-23": "2026-12-05",
+  "2026-11-20": "2026-12-05",
+  "2026-11-19": "2026-12-05",
   "2026-11-18": "2026-12-02",
   "2026-11-17": "2026-12-02",
-  "2026-11-16": "2026-11-26",
+  "2026-11-16": "2026-12-05",
   "2026-11-13": "2026-11-26",
   "2026-11-12": "2026-11-26",
   "2026-11-11": "2026-11-26",
@@ -35,11 +35,113 @@
   "2026-10-23": "2026-11-26",
   "2026-10-22": "2026-11-26",
   "2026-11-27": "2026-11-29",
-  "2026-11-26": "2026-12-02",
-  "2026-11-30": "2026-12-02",
-  "2026-12-01": "2026-12-02"
+  "2026-11-26": "2026-12-05",
+  "2026-11-30": "2026-12-05",
+  "2026-12-01": "2026-12-05",
+  "2026-12-04": "2026-12-05",
+  "2026-12-03": "2026-12-05",
+  "2026-12-02": "2026-12-05"
  },
  "seances": [
+  {
+   "id": "CHPC-45-1-58",
+   "date": "2026-12-03",
+   "comite": "CHPC",
+   "comiteNom": "Patrimoine canadien",
+   "sujets": [
+    "Projet de loi C-34, Loi sur les médias sociaux sécuritaires"
+   ],
+   "pls": [
+    "C-34"
+   ],
+   "session": "45-1",
+   "reunion": 58,
+   "heures": "11 h 42 - 13 h 56 (HNE)",
+   "url": null
+  },
+  {
+   "id": "HUMA-45-1-60",
+   "date": "2026-12-03",
+   "comite": "HUMA",
+   "comiteNom": "Ressources humaines, développement des compétences, développement social et condition des personnes handicapées",
+   "sujets": [
+    "Projet de loi S-209"
+   ],
+   "pls": [
+    "S-209"
+   ],
+   "session": "45-1",
+   "reunion": 60,
+   "heures": "11 h 36 - 13 h 29 (HNE)",
+   "url": null
+  },
+  {
+   "id": "INAN-45-1-51",
+   "date": "2026-12-03",
+   "comite": "INAN",
+   "comiteNom": "Affaires autochtones et du Nord",
+   "sujets": [
+    "Projet de loi C-37, Loi sur l'eau propre des Premières Nations",
+    "Projet de loi C-37, Loi sur l’eau propre des Premières Nations"
+   ],
+   "pls": [
+    "C-37"
+   ],
+   "session": "45-1",
+   "reunion": 51,
+   "heures": "8 h 16 - 10 h 17 (HNE)",
+   "url": null
+  },
+  {
+   "id": "JUST-45-1-50",
+   "date": "2026-12-03",
+   "comite": "JUST",
+   "comiteNom": "Justice et droits de la personne",
+   "sujets": [
+    "Projet de loi C-29",
+    "Projet de loi C-41"
+   ],
+   "pls": [
+    "C-29",
+    "C-41"
+   ],
+   "session": "45-1",
+   "reunion": 50,
+   "heures": "8 h 20 - 10 h 30 (HNE)",
+   "url": null
+  },
+  {
+   "id": "TRAN-45-1-34",
+   "date": "2026-12-03",
+   "comite": "TRAN",
+   "comiteNom": "Transports, infrastructure et collectivités",
+   "sujets": [
+    "Objet du projet de loi C-28"
+   ],
+   "pls": [
+    "C-28"
+   ],
+   "session": "45-1",
+   "reunion": 34,
+   "heures": "11 h 32 - 13 h 45 (HNE)",
+   "url": null
+  },
+  {
+   "id": "SECU-45-1-60",
+   "date": "2026-12-02",
+   "comite": "SECU",
+   "comiteNom": "Sécurité publique et nationale",
+   "sujets": [
+    "Projet de loi C-263"
+   ],
+   "pls": [
+    "C-263"
+   ],
+   "session": "45-1",
+   "reunion": 60,
+   "heures": "16 h 54 - 18 h 06 (HNE)",
+   "url": null
+  },
   {
    "id": "CHPC-45-1-57",
    "date": "2026-12-01",
@@ -155,7 +257,145 @@
    "session": "45-1",
    "reunion": 54,
    "heures": "11 h 01 - 13 h 24 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/NDDN/reunion-54/temoignages",
+   "mots": 22537,
+   "resume": {
+    "puces": [
+     "L'hon. David McGuinty, ministre de la Défense nationale, a témoigné que le budget supplémentaire des dépenses (B) 2026-2027 demande environ 5 milliards de dollars en crédits votés supplémentaires pour soutenir les Forces armées canadiennes et mener à bien les priorités du Canada en matière de défense et les engagements envers l'OTAN, notamment le renforcement de la souveraineté dans l'Arctique et le soutien à l'Ukraine.",
+     "Le Centre de la sécurité des télécommunications Canada, représenté par Scott Jones, a expliqué que la cybersécurité fait face à des menaces croissantes, notamment avec l'intelligence artificielle qui automatise les cyberattaques, et que l'authentification multifactorielle et les mesures de base sont essentielles pour se protéger.",
+     "Les trois crédits votés du budget supplémentaire des dépenses (B) du ministère de la Défense nationale (crédit 1b, 5b et 10b) totalisant environ 5,1 milliards de dollars ont tous été adoptés par le Comité.",
+     "Le projet de loi S-246, Loi concernant la reconnaissance du service en temps de guerre, a fait l'objet d'une étude article par article au cours de laquelle quatre amendements gouvernementaux et un amendement libéral ont été adoptés, apportant des modifications techniques et des exigences de transparence accrue.",
+     "Le projet de loi S-246 modifié a été adopté par le Comité et fera rapport à la Chambre."
+    ],
+    "pucesEn": [
+     "The Hon. David McGuinty, Minister of National Defence, testified that the 2026-2027 Supplementary Estimates (B) request approximately 5 billion dollars in additional voted appropriations to support the Canadian Armed Forces and advance Canada's defence priorities and NATO commitments, including strengthening sovereignty in the Arctic and supporting Ukraine.",
+     "The Communications Security Establishment Canada, represented by Scott Jones, explained that cybersecurity faces growing threats, particularly with artificial intelligence automating cyberattacks, and that multifactor authentication and basic security measures are essential for protection.",
+     "All three voted appropriations of the Department of National Defence's Supplementary Estimates (B) (vote 1b, 5b, and 10b) totalling approximately 5.1 billion dollars were all adopted by the Committee.",
+     "Bill S-246, An Act respecting the recognition of service during times of war, underwent clause-by-clause study during which four government amendments and one Liberal amendment were adopted, introducing technical modifications and enhanced transparency requirements.",
+     "The modified Bill S-246 was adopted by the Committee and will be reported to the House."
+    ],
+    "votes": [
+     {
+      "objet": "Crédit 1b du ministère de la Défense nationale (Dépenses de fonctionnement), 2 014 303 596 $",
+      "objetEn": "Vote 1b, Department of National Defence (Operating expenditures), $2,014,303,596",
+      "pour": 6,
+      "contre": 4,
+      "abstentions": 0,
+      "resultat": "adopte",
+      "appelNominal": true
+     },
+     {
+      "objet": "Crédits 5b et 10b du ministère de la Défense nationale (Dépenses en capital, 2 699 285 589 $ et Subventions et contributions, 403 000 000 $)",
+      "objetEn": "Votes 5b and 10b, Department of National Defence (Capital expenditures, $2,699,285,589 and Grants and contributions, $403,000,000)",
+      "pour": 6,
+      "contre": 5,
+      "abstentions": 0,
+      "resultat": "adopte",
+      "appelNominal": true,
+      "qui": {
+       "pour": [
+        {
+         "nom": "Serge Cormier",
+         "parti": "LPC"
+        },
+        {
+         "nom": "Lori Idlout",
+         "parti": "LPC"
+        },
+        {
+         "nom": "Viviane Lapointe",
+         "parti": "LPC"
+        },
+        {
+         "nom": "Sherry Romanado",
+         "parti": "LPC"
+        },
+        {
+         "nom": "Tim Watchorn",
+         "parti": "LPC"
+        },
+        {
+         "nom": "Patrick Weiler",
+         "parti": "LPC"
+        }
+       ],
+       "contre": [
+        {
+         "nom": "Scott Anderson",
+         "parti": "CPC"
+        },
+        {
+         "nom": "James Bezan",
+         "parti": "CPC"
+        },
+        {
+         "nom": "Xavier Barsalou-Duval",
+         "parti": "BQ"
+        },
+        {
+         "nom": "Cheryl Gallant",
+         "parti": "CPC"
+        },
+        {
+         "nom": "Jeff Kibble",
+         "parti": "CPC"
+        }
+       ]
+      }
+     },
+     {
+      "objet": "Amendement G-1 à l'article 6 du projet de loi S-246",
+      "objetEn": "Amendment G-1 to clause 6 of Bill S-246",
+      "pour": 0,
+      "contre": 0,
+      "abstentions": 0,
+      "resultat": "adopte",
+      "appelNominal": false
+     },
+     {
+      "objet": "Amendement G-2 à l'article 6 du projet de loi S-246",
+      "objetEn": "Amendment G-2 to clause 6 of Bill S-246",
+      "pour": 0,
+      "contre": 0,
+      "abstentions": 0,
+      "resultat": "adopte",
+      "appelNominal": false
+     },
+     {
+      "objet": "Amendement G-3 à l'article 7 du projet de loi S-246",
+      "objetEn": "Amendment G-3 to clause 7 of Bill S-246",
+      "pour": 0,
+      "contre": 0,
+      "abstentions": 0,
+      "resultat": "adopte",
+      "appelNominal": false
+     },
+     {
+      "objet": "Amendement G-4 à l'article 7 du projet de loi S-246",
+      "objetEn": "Amendment G-4 to clause 7 of Bill S-246",
+      "pour": 0,
+      "contre": 0,
+      "abstentions": 0,
+      "resultat": "adopte",
+      "appelNominal": false
+     },
+     {
+      "objet": "Amendement LIB-1 à l'article 7 du projet de loi S-246",
+      "objetEn": "Amendment LIB-1 to clause 7 of Bill S-246",
+      "pour": 0,
+      "contre": 0,
+      "abstentions": 0,
+      "resultat": "adopte",
+      "appelNominal": false
+     }
+    ],
+    "aSuivre": "Le Comité doit faire rapport du projet de loi S-246 modifié à la Chambre et poursuivra son étude d'autres questions lors de réunions futures.",
+    "aSuivreEn": "The Committee will report the modified Bill S-246 to the House and will continue its study of other matters at future meetings."
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-05T17:00:46.177Z",
+   "rejets": 0,
+   "nominauxLus": "2026-12-05"
   },
   {
    "id": "TRAN-45-1-33",
@@ -321,7 +561,9 @@
    "session": null,
    "reunion": null,
    "heures": "9 h 10 - 23 h 54 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/CC39/reunion-10/temoignages",
+   "mots": 98007,
+   "rejets": 1
   },
   {
    "id": "CHPC-45-1-54",
@@ -337,7 +579,32 @@
    "session": "45-1",
    "reunion": 54,
    "heures": "11 h - 13 h 09 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/CHPC/reunion-54/temoignages",
+   "mots": 22839,
+   "resume": {
+    "puces": [
+     "Kyla Lee (avocate) demande que les règlements du projet de loi soient déposés au Parlement plutôt que laissés au Cabinet, et met en garde contre une définition de la haine inférieure au seuil pénal et contre l'interdiction des comptes aux moins de 16 ans qui ne respecte pas l'atteinte minimale.",
+     "Emily Levitt (psychologue clinicienne) appuie le projet de loi C-34 avec approche multidimensionnelle, mais demande une évaluation indépendante et longitudinale de son impact réel sur les jeunes, notamment sur la dépression et l'angoisse.",
+     "Lianna McDonald et Lloyd Richardson (Centre canadien de protection de l'enfance) appuient fermement le projet de loi, citant 300 % d'augmentation des signalements de leurre depuis 2020 et demandant des règlements rapides pour suivre l'évolution technologique.",
+     "Kate Marland (Free Speech Union of Canada) s'inquiète de la création d'une commission non élue pouvant censurer les propos, du pouvoir de dénonciation publique et de l'absence de définition claire de « contenu préjudiciable ».",
+     "Dre Charlotte Moore Hepburn (Hospital for Sick Children) appuie fermement l'adoption rapide du projet de loi C-34 comme première mondiale en matière de régime d'octroi de permis et demande un article 21 renforcé pour modifier, restreindre et éliminer les fonctionnalités problématiques.",
+     "Lydia Lefebvre Fortin (L'Arc-en-ciel, prévention des dépendances) soutient que l'interdiction à 16 ans seule pourrait s'avérer inefficace et demande des investissements en prévention, en solutions de rechange saines et en soutien aux jeunes en difficulté."
+    ],
+    "pucesEn": [
+     "Kyla Lee (lawyer) requests that bill regulations be tabled in Parliament rather than left to Cabinet, and warns against hate speech definition below criminal threshold and account ban for under-16s that does not meet minimal impairment.",
+     "Emily Levitt (clinical psychologist) supports Bill C-34 with multidimensional approach but requests independent and longitudinal evaluation of its actual impact on youth, particularly regarding depression and anxiety.",
+     "Lianna McDonald and Lloyd Richardson (Canadian Centre for Child Protection) strongly support the bill, citing 300% increase in luring reports since 2020 and requesting rapid regulations to keep pace with technological change.",
+     "Kate Marland (Free Speech Union of Canada) worries about creation of unelected commission that can censor speech, power of public denunciation and lack of clear definition of 'harmful content'.",
+     "Dr. Charlotte Moore Hepburn (Hospital for Sick Children) strongly supports rapid adoption of Bill C-34 as world-first licensing regime and asks for strengthened article 21 to modify, restrict and eliminate problematic features.",
+     "Lydia Lefebvre Fortin (L'Arc-en-ciel, addiction prevention) maintains that 16-year age ban alone may be ineffective and requests investments in prevention, healthy alternatives and support for youth in distress."
+    ],
+    "votes": [],
+    "aSuivre": "La réunion reprend avec l'examen article par article du projet de loi C-34.",
+    "aSuivreEn": "The meeting resumes with clause-by-clause examination of Bill C-34."
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-05T17:01:45.662Z",
+   "rejets": 0
   },
   {
    "id": "HUMA-45-1-56",
@@ -353,7 +620,32 @@
    "session": "45-1",
    "reunion": 56,
    "heures": "11 h - 13 h 11 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/HUMA/reunion-56/temoignages",
+   "mots": 21220,
+   "resume": {
+    "puces": [
+     "Emily Laidlaw (professeure, University of Calgary) a recommandé que le projet de loi S-209 s'inscrive dans une législation plus large sur les préjudices en ligne, et mis en garde contre le blocage de sites Web comme outil disproportionné, préférant laisser cette décision aux tribunaux.",
+     "Janine Benedet (professeure, University of British Columbia) a soutenu l'adoption du projet de loi, établissant un lien entre la consommation de pornographie violente et l'acceptation d'attitudes misogynes, et affirmant que l'industrie pornographique doit prendre des mesures pour empêcher l'accès des jeunes.",
+     "Keith Jansa (Conseil de gouvernance numérique) a recommandé de reconnaître les normes (notamment la norme CAN/DGSI 127) comme outil de mise en œuvre législative, d'évaluation indépendante de conformité, et de coordination des normes entre les différentes législations concernées.",
+     "María Hernández-Mora Ruiz del Castillo (psychologue, Centre Francophone de Ressources et d'Accompagnement de l'Addiction à la Pornographie) a témoigné que l'exposition précoce à la pornographie cause une effraction psychique aux enfants, entraînant troubles anxio-dépressifs, automutilation, et construction psychosexuelle dysfonctionnelle, avec 50 % des enfants de 12 ans en France consommant régulièrement de la pornographie.",
+     "Brent Arnold (La société canadienne de l'Internet) a exprimé des préoccupations quant au champ d'application, à la sécurité des données d'âge, aux risques des outils d'estimation d'âge sur les minorités visibles, au blocage de sites, et à l'incohérence avec le projet de loi C-34, recommandant de limiter le champ aux services exclusivement consacrés à la pornographie.",
+     "André Côté (The Dais, Université métropolitaine de Toronto) a soutenu les objectifs du projet de loi mais préconisé d'intégrer ces mesures dans le projet de loi C-34 pour éviter la duplication, la confusion des Canadiens, et les coûts d'une réglementation duale, tout en établissant des définitions et des mécanismes d'application cohérents."
+    ],
+    "pucesEn": [
+     "Emily Laidlaw (Professor, University of Calgary) recommended that Bill S-209 be framed within broader legislation on online harms and warned against website blocking as a disproportionate tool, preferring to leave this decision to courts.",
+     "Janine Benedet (Professor, University of British Columbia) supported the bill's adoption, establishing a link between consumption of violent pornography and acceptance of misogynistic attitudes, and asserting that the pornography industry must take measures to prevent youth access.",
+     "Keith Jansa (Digital Governance Council) recommended recognizing standards (including CAN/DGSI 127) as a legislative implementation tool, independent conformity assessment, and coordination of standards across related legislation.",
+     "María Hernández-Mora Ruiz del Castillo (Psychologist, Francophone Centre for Resources and Support for Pornography Addiction) testified that early exposure to pornography causes psychological trauma in children, leading to anxiety-depression disorders, self-harm, and dysfunctional psychosexual development, with 50% of 12-year-olds in France regularly consuming pornography.",
+     "Brent Arnold (Canadian Internet Society) expressed concerns about scope of application, security of age data, risks of age estimation tools for visible minorities, website blocking, and inconsistency with Bill C-34, recommending limiting scope to services exclusively dedicated to pornography.",
+     "André Côté (The Dais, Toronto Metropolitan University) supported the bill's objectives but advocated integrating these measures into Bill C-34 to avoid duplication, confusion for Canadians, and costs of dual regulation, while establishing coherent definitions and enforcement mechanisms."
+    ],
+    "votes": [],
+    "aSuivre": "Le Comité se réunira à nouveau le mardi 24 novembre 2026 pour poursuivre l'étude du projet de loi S-209.",
+    "aSuivreEn": "The Committee will meet again on Tuesday, November 24, 2026 to continue study of Bill S-209."
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-05T17:01:33.066Z",
+   "rejets": 0
   },
   {
    "id": "JUST-45-1-46",
@@ -369,7 +661,30 @@
    "session": "45-1",
    "reunion": 46,
    "heures": "8 h 17 - 10 h 16 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/JUST/reunion-46/temoignages",
+   "mots": 19561,
+   "resume": {
+    "puces": [
+     "Ministre Fraser (Justice) : exclusion indéfinie de l'AMM pour troubles mentaux; inclusion des demandes anticipées avec critères rigoureux (maladie irrémédiable, souffrances intolérables), deux évaluateurs médicaux, registre obligatoire, révocation possible du consentement en tout temps.",
+     "Ministre Michel (Santé) : reconnaissance de la souffrance des personnes atteintes de troubles mentaux; dialogue national 2024-2025 avec 46 000 Canadiens appuie les demandes anticipées mais non l'AMM pour troubles mentaux; financement fédéral de 1,2 milliard $ renouvelé jusqu'au 31 mars 2028 pour améliorer l'accès aux soins de santé mentale.",
+     "Dépôt du projet de loi C-41 : modifie le Code criminel et la Loi modifiant le Code criminel (aide médicale à mourir) concernant deux enjeux : maintien de l'exclusion des troubles mentaux et autorisation des demandes anticipées avec mesures de sauvegarde nationales.",
+     "Articles et amendements : aucune étude article par article menée lors de cette réunion; témoignages des deux ministres et de fonctionnaires ministériels (Justice et Santé) sur les principes du projet de loi et les consultations effectuées.",
+     "Préoccupations soulevées : délai serré de mise en œuvre (mars 2027 pour l'exclusion des troubles mentaux); absence de données du Québec sur les demandes anticipées; notions de « moyens raisonnables » et démence heureuse; risques liés au consentement antérieur et à la détection de la résistance; disparités provinciales potentielles."
+    ],
+    "pucesEn": [
+     "Minister Fraser (Justice): indefinite exclusion of MAiD for mental illness; inclusion of advance requests with rigorous criteria (incurable illness, intolerable suffering), two independent medical evaluators, mandatory registry, right to revoke consent at any time.",
+     "Minister Michel (Health): recognition of suffering of people with mental illness; national dialogue 2024–2025 with 46,000 Canadians supports advance requests but not MAiD for mental illness; federal funding of $1.2 billion extended to March 31, 2028 to improve access to mental health services.",
+     "Bill C-41 introduced: amends Criminal Code and Criminalization of the Intentional Killing Act regarding two issues: maintaining exclusion of mental illness and authorizing advance requests with national safeguards.",
+     "Articles and amendments: no article-by-article study conducted at this meeting; testimony from both ministers and ministry officials (Justice and Health) on bill principles and consultations conducted.",
+     "Concerns raised: tight implementation timeline (March 2027 for mental illness exclusion); absence of data from Quebec on advance requests; concepts of 'reasonable means' and happy dementia; risks related to prior consent and detection of resistance; potential provincial disparities."
+    ],
+    "votes": [],
+    "aSuivre": "La séance est suspendue jusqu'au passage à d'autres témoins; reprise prévue après l'examen du projet de loi article par article.",
+    "aSuivreEn": "The meeting is suspended until the next witnesses appear; resumption planned after article-by-article study of the bill."
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-05T17:00:58.331Z",
+   "rejets": 0
   },
   {
    "id": "CC-2026-11-18",
