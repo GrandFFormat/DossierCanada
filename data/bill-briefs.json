@@ -1,7 +1,7 @@
 {
  "source": "https://www.ourcommons.ca/committees (GetBriefs)",
  "session": "45-1",
- "scrapedAt": "2026-12-04T16:32:55.268Z",
+ "scrapedAt": "2026-12-05T16:42:32.070Z",
  "bills": {
   "13538627": {
    "num": "C-201",
@@ -6171,7 +6171,7 @@
   },
   "13698308": {
    "num": "S-3",
-   "activite": "\"2026-03-12\"",
+   "activite": "\"2026-12-04\"",
    "studies": [],
    "checked": {},
    "briefs": []

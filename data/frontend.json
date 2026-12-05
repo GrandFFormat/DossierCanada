@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:37:08.960Z",
+  "generatedAt": "2026-12-05T16:43:47.609Z",
   "session": "45-1",
   "meta": {
     "counts": {
@@ -11,6 +11,89 @@
     "formerMembersInVotes": 13
   },
   "bills": [
+    {
+      "id": 13698308,
+      "num": "S-3",
+      "session": "45-1",
+      "parliament": 45,
+      "sessionNumber": 1,
+      "chamber": "senate",
+      "type": {
+        "en": "Senate Government Bill",
+        "fr": "Projet de loi émanant du gouvernement (Sénat)"
+      },
+      "isGovernment": true,
+      "title": {
+        "en": "An Act to amend the Weights and Measures Act, the Electricity and Gas Inspection Act, the Weights and Measures Regulations and the Electricity and Gas Inspection Regulations",
+        "fr": "Loi modifiant la Loi sur les poids et mesures, la Loi sur l’inspection de l’électricité et du gaz, le Règlement sur les poids et mesures et le Règlement sur l’inspection de l’électricité et du gaz"
+      },
+      "shortTitle": null,
+      "sponsor": {
+        "en": "Hon. Pierre Moreau",
+        "fr": "L'hon. Pierre Moreau"
+      },
+      "status": {
+        "en": "At consideration in committee in the House of Commons",
+        "fr": "À l'examen en comité à la Chambre des communes"
+      },
+      "state": "encours",
+      "milestones": [
+        {
+          "stage": "senate_first_reading",
+          "chamber": "senate",
+          "reading": 1,
+          "date": "2025-10-27"
+        },
+        {
+          "stage": "senate_second_reading",
+          "chamber": "senate",
+          "reading": 2,
+          "date": "2025-11-27"
+        },
+        {
+          "stage": "senate_third_reading",
+          "chamber": "senate",
+          "reading": 3,
+          "date": "2026-03-11"
+        },
+        {
+          "stage": "commons_first_reading",
+          "chamber": "commons",
+          "reading": 1,
+          "date": "2026-03-12"
+        },
+        {
+          "stage": "commons_second_reading",
+          "chamber": "commons",
+          "reading": 2,
+          "date": "2026-12-04"
+        }
+      ],
+      "royalAssent": null,
+      "reinstated": false,
+      "latestActivity": {
+        "en": "At consideration in committee in the House of Commons",
+        "fr": "À l'examen en comité à la Chambre des communes",
+        "date": "2026-12-04"
+      },
+      "lastActivity": "2026-12-04",
+      "url": {
+        "en": "https://www.parl.ca/legisinfo/en/bill/45-1/s-3",
+        "fr": "https://www.parl.ca/legisinfo/fr/projet-de-loi/45-1/s-3"
+      },
+      "sponsorPersonId": 120079,
+      "sponsorName": {
+        "first": "Pierre",
+        "last": "Moreau"
+      },
+      "fullSummaryAvailable": true,
+      "summary": {
+        "en": "A legislative summary is currently being prepared for this bill by the Parliamentary Information and Research Service of the Library of Parliament. Meanwhile, the following executive summary is available.\n\nOn 28 October 2025, Sen. Pierre Moreau introduced Bill S-3, An Act to amend the Weights and Measures Act, the Electricity and Gas Inspection Act, the Weights and Measures Regulations and the Electricity and Gas Inspection Regulations in the Senate and it was given first reading.\n\nBill S-3 amends the Weights and Measures Act to, among other things, clarify existing powers, duties and functions of the Minister of Industry and inspectors, provide the Minister with certain powers, including with respect to sampling when devices are examined and with respect to corrective and preventive measures, and provide inspectors with certain powers.\n\nIt also amends the Electricity and Gas Inspection Act to, among other things, broaden the definition of “meter”, provide the president with the authority to grant certain exemptions, clarify the steps required to put a device into service, clarify existing powers, duties and functions of the Minister and inspectors, provide the Minister with certain powers, including with respect to sampling when meters are examined and with respect to corrective and preventive measures, and provide inspectors with certain powers.\n\nIt also repeals certain provisions in the Weights and Measures Regulations and the Electricity and Gas Inspection Regulations. Finally, it includes transitional provisions.A legislative summary is currently being prepared for this bill by the Parliamentary Information and Research Service of the Library of Parliament. Meanwhile, the following executive summary is available.\n\nOn 28 October 2025, Sen. Pierre Moreau introduced Bill S-3, An Act to amend the Weights and Measures Act, the Electricity and Gas Inspection Act, the Weights and Measures Regulations and the Electricity and Gas Inspection Regulations in the Senate and it was given first reading.\n\nBill S-3 amends the Weights and Measures Act to, among other things, clarify existing powers, duties and functions of the Minister of Industry and inspectors, provide the Minister with certain powers, including with respect to sampling when devices are examined and with respect to corrective and preventive measures, and provide inspectors with certain powers.\n\nIt also amends the Electricity and Gas Inspection Act to, among other things, broaden the definition of “meter”, provide the president with the authority to grant certain exemptions, clarify the steps required to put a device into service, clarify existing powers, duties and functions of the Minister and inspectors, provide the Minister with certain powers, including with respect to sampling when meters are examined and with respect to corrective and preventive measures, and provide inspectors with certain powers.\n\nIt also repeals certain provisions in the Weights and Measures Regulations and the Electricity and Gas Inspection Regulations. Finally, it includes transitional provisions.",
+        "fr": "Le Service d'information et de recherche parlementaires de la Bibliothèque du Parlement rédige actuellement le résumé législatif de ce projet de loi. Entre-temps, le Service met à votre disposition le sommaire suivant.\n\nLe 28 octobre 2025, Sénateur Pierre Moreau a déposé le projet de loi S-3, Loi modifiant la Loi sur les poids et mesures, la Loi sur l’inspection de l’électricité et du gaz, le Règlement sur les poids et mesures et le Règlement sur l’inspection de l’électricité et du gaz au Sénat en première lecture.\n\nLe projet de loi S-3 modifie la Loi sur les poids et mesures afin, notamment de clarifier les attributions du ministre de l’Industrie et des inspecteurs, de conférer au ministre certains pouvoirs concernant, entre autres, l’échantillonnage aux fins d’examen des instruments et la prise de mesures correctives et préventives et de conférer aux inspecteurs certains pouvoirs.\n\nIl modifie aussi la Loi sur l’inspection de l’électricité et du gaz afin, notamment, d’élargir la définition de « compteur », de conférer au président le pouvoir d’accorder certaines exemptions, de clarifier les étapes précédant la mise en service d’un appareil, de clarifier les attributions du ministre et des inspecteurs, de conférer au ministre certains pouvoirs concernant, entre autres, l’échantillonnage aux fins d’examen des compteurs et la prise de mesures correctives et préventives et de conférer aux inspecteurs certains pouvoirs.\n\nIl abroge également certaines dispositions du Règlement sur les poids et mesures et du Règlement sur l’inspection de l’électricité et du gaz. Enfin, il prévoit des dispositions transitoires.Le Service d'information et de recherche parlementaires de la Bibliothèque du Parlement rédige actuellement le résumé législatif de ce projet de loi. Entre-temps, le Service met à votre disposition le sommaire suivant.\n\nLe 28 octobre 2025, Sénateur Pierre Moreau a déposé le projet de loi S-3, Loi modifiant la Loi sur les poids et mesures, la Loi sur l’inspection de l’électricité et du gaz, le Règlement sur les poids et mesures et le Règlement sur l’inspection de l’électricité et du gaz au Sénat en première lecture.\n\nLe projet de loi S-3 modifie la Loi sur les poids et mesures afin, notamment de clarifier les attributions du ministre de l’Industrie et des inspecteurs, de conférer au ministre certains pouvoirs concernant, entre autres, l’échantillonnage aux fins d’examen des instruments et la prise de mesures correctives et préventives et de conférer aux inspecteurs certains pouvoirs.\n\nIl modifie aussi la Loi sur l’inspection de l’électricité et du gaz afin, notamment, d’élargir la définition de « compteur », de conférer au président le pouvoir d’accorder certaines exemptions, de clarifier les étapes précédant la mise en service d’un appareil, de clarifier les attributions du ministre et des inspecteurs, de conférer au ministre certains pouvoirs concernant, entre autres, l’échantillonnage aux fins d’examen des compteurs et la prise de mesures correctives et préventives et de conférer aux inspecteurs certains pouvoirs.\n\nIl abroge également certaines dispositions du Règlement sur les poids et mesures et du Règlement sur l’inspection de l’électricité et du gaz. Enfin, il prévoit des dispositions transitoires."
+      },
+      "summarySource": "library",
+      "divisions": []
+    },
     {
       "id": 13611963,
       "num": "S-235",
@@ -11319,83 +11402,6 @@
         "fr": "Le texte modifie le Code criminel afin de créer des infractions relatives au trafic de ferraille criminellement obtenue et une infraction de méfait à l’égard des infrastructures essentielles."
       },
       "summarySource": "bill",
-      "divisions": []
-    },
-    {
-      "id": 13698308,
-      "num": "S-3",
-      "session": "45-1",
-      "parliament": 45,
-      "sessionNumber": 1,
-      "chamber": "senate",
-      "type": {
-        "en": "Senate Government Bill",
-        "fr": "Projet de loi émanant du gouvernement (Sénat)"
-      },
-      "isGovernment": true,
-      "title": {
-        "en": "An Act to amend the Weights and Measures Act, the Electricity and Gas Inspection Act, the Weights and Measures Regulations and the Electricity and Gas Inspection Regulations",
-        "fr": "Loi modifiant la Loi sur les poids et mesures, la Loi sur l’inspection de l’électricité et du gaz, le Règlement sur les poids et mesures et le Règlement sur l’inspection de l’électricité et du gaz"
-      },
-      "shortTitle": null,
-      "sponsor": {
-        "en": "Hon. Pierre Moreau",
-        "fr": "L'hon. Pierre Moreau"
-      },
-      "status": {
-        "en": "At second reading in the House of Commons",
-        "fr": "À la deuxième lecture à la Chambre des communes"
-      },
-      "state": "encours",
-      "milestones": [
-        {
-          "stage": "senate_first_reading",
-          "chamber": "senate",
-          "reading": 1,
-          "date": "2025-10-27"
-        },
-        {
-          "stage": "senate_second_reading",
-          "chamber": "senate",
-          "reading": 2,
-          "date": "2025-11-27"
-        },
-        {
-          "stage": "senate_third_reading",
-          "chamber": "senate",
-          "reading": 3,
-          "date": "2026-03-11"
-        },
-        {
-          "stage": "commons_first_reading",
-          "chamber": "commons",
-          "reading": 1,
-          "date": "2026-03-12"
-        }
-      ],
-      "royalAssent": null,
-      "reinstated": false,
-      "latestActivity": {
-        "en": "At second reading in the House of Commons",
-        "fr": "À la deuxième lecture à la Chambre des communes",
-        "date": "2026-03-12"
-      },
-      "lastActivity": "2026-03-12",
-      "url": {
-        "en": "https://www.parl.ca/legisinfo/en/bill/45-1/s-3",
-        "fr": "https://www.parl.ca/legisinfo/fr/projet-de-loi/45-1/s-3"
-      },
-      "sponsorPersonId": 120079,
-      "sponsorName": {
-        "first": "Pierre",
-        "last": "Moreau"
-      },
-      "fullSummaryAvailable": true,
-      "summary": {
-        "en": "A legislative summary is currently being prepared for this bill by the Parliamentary Information and Research Service of the Library of Parliament. Meanwhile, the following executive summary is available.\n\nOn 28 October 2025, Sen. Pierre Moreau introduced Bill S-3, An Act to amend the Weights and Measures Act, the Electricity and Gas Inspection Act, the Weights and Measures Regulations and the Electricity and Gas Inspection Regulations in the Senate and it was given first reading.\n\nBill S-3 amends the Weights and Measures Act to, among other things, clarify existing powers, duties and functions of the Minister of Industry and inspectors, provide the Minister with certain powers, including with respect to sampling when devices are examined and with respect to corrective and preventive measures, and provide inspectors with certain powers.\n\nIt also amends the Electricity and Gas Inspection Act to, among other things, broaden the definition of “meter”, provide the president with the authority to grant certain exemptions, clarify the steps required to put a device into service, clarify existing powers, duties and functions of the Minister and inspectors, provide the Minister with certain powers, including with respect to sampling when meters are examined and with respect to corrective and preventive measures, and provide inspectors with certain powers.\n\nIt also repeals certain provisions in the Weights and Measures Regulations and the Electricity and Gas Inspection Regulations. Finally, it includes transitional provisions.A legislative summary is currently being prepared for this bill by the Parliamentary Information and Research Service of the Library of Parliament. Meanwhile, the following executive summary is available.\n\nOn 28 October 2025, Sen. Pierre Moreau introduced Bill S-3, An Act to amend the Weights and Measures Act, the Electricity and Gas Inspection Act, the Weights and Measures Regulations and the Electricity and Gas Inspection Regulations in the Senate and it was given first reading.\n\nBill S-3 amends the Weights and Measures Act to, among other things, clarify existing powers, duties and functions of the Minister of Industry and inspectors, provide the Minister with certain powers, including with respect to sampling when devices are examined and with respect to corrective and preventive measures, and provide inspectors with certain powers.\n\nIt also amends the Electricity and Gas Inspection Act to, among other things, broaden the definition of “meter”, provide the president with the authority to grant certain exemptions, clarify the steps required to put a device into service, clarify existing powers, duties and functions of the Minister and inspectors, provide the Minister with certain powers, including with respect to sampling when meters are examined and with respect to corrective and preventive measures, and provide inspectors with certain powers.\n\nIt also repeals certain provisions in the Weights and Measures Regulations and the Electricity and Gas Inspection Regulations. Finally, it includes transitional provisions.",
-        "fr": "Le Service d'information et de recherche parlementaires de la Bibliothèque du Parlement rédige actuellement le résumé législatif de ce projet de loi. Entre-temps, le Service met à votre disposition le sommaire suivant.\n\nLe 28 octobre 2025, Sénateur Pierre Moreau a déposé le projet de loi S-3, Loi modifiant la Loi sur les poids et mesures, la Loi sur l’inspection de l’électricité et du gaz, le Règlement sur les poids et mesures et le Règlement sur l’inspection de l’électricité et du gaz au Sénat en première lecture.\n\nLe projet de loi S-3 modifie la Loi sur les poids et mesures afin, notamment de clarifier les attributions du ministre de l’Industrie et des inspecteurs, de conférer au ministre certains pouvoirs concernant, entre autres, l’échantillonnage aux fins d’examen des instruments et la prise de mesures correctives et préventives et de conférer aux inspecteurs certains pouvoirs.\n\nIl modifie aussi la Loi sur l’inspection de l’électricité et du gaz afin, notamment, d’élargir la définition de « compteur », de conférer au président le pouvoir d’accorder certaines exemptions, de clarifier les étapes précédant la mise en service d’un appareil, de clarifier les attributions du ministre et des inspecteurs, de conférer au ministre certains pouvoirs concernant, entre autres, l’échantillonnage aux fins d’examen des compteurs et la prise de mesures correctives et préventives et de conférer aux inspecteurs certains pouvoirs.\n\nIl abroge également certaines dispositions du Règlement sur les poids et mesures et du Règlement sur l’inspection de l’électricité et du gaz. Enfin, il prévoit des dispositions transitoires.Le Service d'information et de recherche parlementaires de la Bibliothèque du Parlement rédige actuellement le résumé législatif de ce projet de loi. Entre-temps, le Service met à votre disposition le sommaire suivant.\n\nLe 28 octobre 2025, Sénateur Pierre Moreau a déposé le projet de loi S-3, Loi modifiant la Loi sur les poids et mesures, la Loi sur l’inspection de l’électricité et du gaz, le Règlement sur les poids et mesures et le Règlement sur l’inspection de l’électricité et du gaz au Sénat en première lecture.\n\nLe projet de loi S-3 modifie la Loi sur les poids et mesures afin, notamment de clarifier les attributions du ministre de l’Industrie et des inspecteurs, de conférer au ministre certains pouvoirs concernant, entre autres, l’échantillonnage aux fins d’examen des instruments et la prise de mesures correctives et préventives et de conférer aux inspecteurs certains pouvoirs.\n\nIl modifie aussi la Loi sur l’inspection de l’électricité et du gaz afin, notamment, d’élargir la définition de « compteur », de conférer au président le pouvoir d’accorder certaines exemptions, de clarifier les étapes précédant la mise en service d’un appareil, de clarifier les attributions du ministre et des inspecteurs, de conférer au ministre certains pouvoirs concernant, entre autres, l’échantillonnage aux fins d’examen des compteurs et la prise de mesures correctives et préventives et de conférer aux inspecteurs certains pouvoirs.\n\nIl abroge également certaines dispositions du Règlement sur les poids et mesures et du Règlement sur l’inspection de l’électricité et du gaz. Enfin, il prévoit des dispositions transitoires."
-      },
-      "summarySource": "library",
       "divisions": []
     },
     {
