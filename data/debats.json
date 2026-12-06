@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-05T17:01:48.330Z",
+ "generatedAt": "2026-12-06T17:00:41.201Z",
  "source": "https://www.ourcommons.ca/Committees/fr/Meetings",
  "modele": "claude-haiku-4-5",
  "dernierPassage": {
-  "appels": 5,
-  "entree": 216466,
-  "sortie": 6219,
-  "coutUSD": 0.2476
+  "appels": 1,
+  "entree": 50471,
+  "sortie": 1408,
+  "coutUSD": 0.0575
  },
  "joursLus": {
-  "2026-11-25": "2026-12-05",
-  "2026-11-24": "2026-12-05",
-  "2026-11-23": "2026-12-05",
-  "2026-11-20": "2026-12-05",
-  "2026-11-19": "2026-12-05",
+  "2026-11-25": "2026-12-06",
+  "2026-11-24": "2026-12-06",
+  "2026-11-23": "2026-12-06",
+  "2026-11-20": "2026-12-06",
+  "2026-11-19": "2026-12-06",
   "2026-11-18": "2026-12-02",
   "2026-11-17": "2026-12-02",
   "2026-11-16": "2026-12-05",
@@ -34,13 +34,13 @@
   "2026-10-26": "2026-11-29",
   "2026-10-23": "2026-11-26",
   "2026-10-22": "2026-11-26",
-  "2026-11-27": "2026-11-29",
-  "2026-11-26": "2026-12-05",
-  "2026-11-30": "2026-12-05",
-  "2026-12-01": "2026-12-05",
+  "2026-11-27": "2026-12-06",
+  "2026-11-26": "2026-12-06",
+  "2026-11-30": "2026-12-06",
+  "2026-12-01": "2026-12-06",
   "2026-12-04": "2026-12-05",
-  "2026-12-03": "2026-12-05",
-  "2026-12-02": "2026-12-05"
+  "2026-12-03": "2026-12-06",
+  "2026-12-02": "2026-12-06"
  },
  "seances": [
   {
@@ -563,7 +563,175 @@
    "heures": "9 h 10 - 23 h 54 (HNE)",
    "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/CC39/reunion-10/temoignages",
    "mots": 98007,
-   "rejets": 1
+   "rejets": 0,
+   "resume": {
+    "puces": [
+     "Amendement NDP-51 (article 109) : Ajout de la Loi sur les espèces en péril et de la Loi sur les parcs nationaux du Canada aux lois ne pouvant être ajoutées à l'annexe 2, proposé par Leah Gazan (Winnipeg-Centre, NPD) suite à des conseils d'Ecojustice et de West Coast Environmental Law. Rejeté par 10 voix contre 1.",
+     "Amendement NDP-52 (article 109) : Maintien d'une disposition de temporarisation de cinq ans pour les pouvoirs de désignation de projets d'intérêt national. Rejeté par 8 voix contre 1.",
+     "Amendement BQ-17 (article 109) : Ajout d'une disposition de temporarisation de cinq ans pour les projets d'intérêt national en vertu de la Loi visant à bâtir le Canada, proposé par Jean-Denis Garon (Mirabel, BQ) et appuyé par la Commission libérale féminine nationale. Rejeté par 6 voix contre 5.",
+     "Amendement BQ-18 (article 109) : Ajout d'une disposition de temporarisation de quatre ans pour les régions d'intérêt national (suite de BQ-17), proposé par Gabriel Ste-Marie (Joliette—Manawan, BQ). Vote par appel nominal tenu.",
+     "Amendement NDP-59 (article 119) : Ajout d'une définition de la hiérarchie des mesures d'atténuation dans le Guide de dépôt de la Régie canadienne de l'énergie. Proposé par Jenny Kwan (Vancouver East, NPD). Rejeté par 10 voix contre 1."
+    ],
+    "pucesEn": [
+     "Amendment NDP-51 (section 109): Addition of the Species at Risk Act and the Canada National Parks Act to laws that cannot be added to Schedule 2, proposed by Leah Gazan (Winnipeg Centre, NDP) following advice from Ecojustice and West Coast Environmental Law. Rejected 10-1.",
+     "Amendment NDP-52 (section 109): Maintenance of a five-year sunsetting clause for the powers to designate projects of national interest. Rejected 8-1.",
+     "Amendment BQ-17 (section 109): Addition of a five-year sunsetting clause for projects of national interest under the Building Canada Act, proposed by Jean-Denis Garon (Mirabel, BQ) and supported by the Liberal Women's Commission. Rejected 6-5.",
+     "Amendment BQ-18 (section 109): Addition of a four-year sunsetting clause for regions of national interest (continuation of BQ-17), proposed by Gabriel Ste-Marie (Joliette—Manawan, BQ). Recorded division held.",
+     "Amendment NDP-59 (section 119): Addition of a definition of mitigation hierarchy in the Canadian Energy Regulator's Filing Guide. Proposed by Jenny Kwan (Vancouver East, NDP). Rejected 10-1."
+    ],
+    "votes": [
+     {
+      "objet": "Amendement NDP-51 — Ajout de protections pour la Loi sur les espèces en péril et la Loi sur les parcs nationaux du Canada.",
+      "objetEn": "Amendment NDP-51 — Addition of protections for the Species at Risk Act and Canada National Parks Act.",
+      "pour": 1,
+      "contre": 10,
+      "abstentions": 0,
+      "resultat": "rejete",
+      "appelNominal": false
+     },
+     {
+      "objet": "Amendement NDP-52 — Maintien d'une disposition de temporarisation de cinq ans pour les pouvoirs de désignation.",
+      "objetEn": "Amendment NDP-52 — Maintenance of five-year sunsetting clause for designation powers.",
+      "pour": 1,
+      "contre": 8,
+      "abstentions": 0,
+      "resultat": "rejete",
+      "appelNominal": false
+     },
+     {
+      "objet": "Amendement BQ-17 — Disposition de temporarisation de cinq ans pour les projets d'intérêt national.",
+      "objetEn": "Amendment BQ-17 — Five-year sunsetting clause for projects of national interest.",
+      "pour": 5,
+      "contre": 6,
+      "abstentions": 0,
+      "resultat": "rejete",
+      "appelNominal": true,
+      "qui": {
+       "pour": [
+        {
+         "nom": "Dan Albas",
+         "parti": "CPC"
+        },
+        {
+         "nom": "Jean-Denis Garon",
+         "parti": "BQ"
+        },
+        {
+         "nom": "Jacques Gourde",
+         "parti": "CPC"
+        },
+        {
+         "nom": "Philip Lawrence",
+         "parti": "CPC"
+        },
+        {
+         "nom": "Branden Leslie",
+         "parti": "CPC"
+        }
+       ],
+       "contre": [
+        {
+         "nom": "Parm Bains",
+         "parti": "LPC"
+        },
+        {
+         "nom": "Caroline Desrochers",
+         "parti": "LPC"
+        },
+        {
+         "nom": "Emma Harrison",
+         "parti": "LPC"
+        },
+        {
+         "nom": "Mike Kelloway",
+         "parti": "LPC"
+        },
+        {
+         "nom": "Tim Louis",
+         "parti": "LPC"
+        },
+        {
+         "nom": "Danielle Martin",
+         "parti": "LPC"
+        }
+       ]
+      }
+     },
+     {
+      "objet": "Amendement NDP-59 — Définition de la hiérarchie des mesures d'atténuation dans le Guide de dépôt.",
+      "objetEn": "Amendment NDP-59 — Definition of mitigation hierarchy in Filing Guide.",
+      "pour": 1,
+      "contre": 10,
+      "abstentions": 0,
+      "resultat": "rejete",
+      "appelNominal": false
+     },
+     {
+      "objet": "Article 119 — Adoption de l'article 119 avec les modifications votées.",
+      "objetEn": "Section 119 — Adoption of section 119 with voted amendments.",
+      "pour": 10,
+      "contre": 1,
+      "abstentions": 0,
+      "resultat": "adopte",
+      "appelNominal": true,
+      "qui": {
+       "pour": [
+        {
+         "nom": "Dan Albas",
+         "parti": "CPC"
+        },
+        {
+         "nom": "Parm Bains",
+         "parti": "LPC"
+        },
+        {
+         "nom": "Fred Davies",
+         "parti": "CPC"
+        },
+        {
+         "nom": "Caroline Desrochers",
+         "parti": "LPC"
+        },
+        {
+         "nom": "Emma Harrison",
+         "parti": "LPC"
+        },
+        {
+         "nom": "Mike Kelloway",
+         "parti": "LPC"
+        },
+        {
+         "nom": "Philip Lawrence",
+         "parti": "CPC"
+        },
+        {
+         "nom": "Tim Louis",
+         "parti": "LPC"
+        },
+        {
+         "nom": "Danielle Martin",
+         "parti": "LPC"
+        },
+        {
+         "nom": "Shannon Stubbs",
+         "parti": "CPC"
+        }
+       ],
+       "contre": [
+        {
+         "nom": "Gabriel Ste-Marie",
+         "parti": "BQ"
+        }
+       ]
+      }
+     }
+    ],
+    "aSuivre": "Article 119.1 (amendement CPC-19.1) à l'étude demain à 9 h.",
+    "aSuivreEn": "Section 119.1 (amendment CPC-19.1) to be studied tomorrow at 9 a.m."
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-06T17:00:38.785Z",
+   "nominauxLus": "2026-12-06"
   },
   {
    "id": "CHPC-45-1-54",
