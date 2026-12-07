@@ -1,6 +1,6 @@
 {
   "model": "claude-opus-5",
-  "generatedAt": "2026-12-06T16:42:47.104Z",
+  "generatedAt": "2026-12-07T21:12:39.411Z",
   "summaries": {
     "13538627": {
       "num": "C-201",
@@ -956,10 +956,10 @@
     },
     "13948667": {
       "num": "C-263",
-      "hash": "8676024b6a680b652e6d693349e40d6e718e9cc59ac50dd3b0e26c3bc0072733",
-      "fr": "- Crée une nouvelle loi qui oblige le ministre de la Sécurité publique à bâtir un plan national d'alertes SILVER.\n- Définit l'alerte SILVER comme un avis d'urgence lancé au public quand une personne âgée vulnérable, dont une personne atteinte de démence, disparaît.\n- Exige que le ministre consulte les provinces et territoires, les corps policiers, les organismes qui lancent les alertes et les proches aidants.\n- Demande d'utiliser partout au Canada le système d'alerte déjà en place, y compris les alertes envoyées aux téléphones cellulaires.\n- Oblige à fixer les mêmes critères partout avant de lancer une alerte, par exemple un risque réel pour la santé ou la sécurité de la personne.\n- Prévoit des règles de protection de la vie privée sur les renseignements diffusés et sur la durée de l'alerte.\n- Permet des alertes ciblées sur une région précise ou lancées d'une province à l'autre.\n- Fixe un délai d'un an pour déposer le plan au Parlement, puis un examen de son efficacité dans les deux ans suivants.",
-      "en": "- Creates a new law requiring the Minister of Public Safety to build a national silver alert framework.\n- Defines a silver alert as an emergency notice to the public when a vulnerable older person, including someone with dementia, goes missing.\n- Requires the Minister to consult provinces and territories, police forces, alerting organizations and caregivers who serve older people.\n- Calls for consistent use across Canada of the existing public alert system, including alerts sent to cell phones.\n- Requires the same criteria everywhere before an alert goes out, such as reasonable grounds that the person's health or safety is at risk.\n- Sets privacy rules on what personal information can be shared in an alert and how long the alert lasts.\n- Allows alerts aimed at a specific area as well as alerts that cross provincial borders.\n- Gives one year to table the framework in Parliament, with a review of how well it works within the following two years.",
-      "at": "2026-10-16T09:53:01.284Z"
+      "hash": "96622c3f622c7ec3c4923335ecad6ee547a5e076c37006f72437f379b3379a6e",
+      "fr": "- Crée une nouvelle loi qui oblige le ministre de la Sécurité publique à bâtir un plan national d'alertes SILVER.\n- Définit l'alerte SILVER comme un avis d'urgence lancé au public quand une personne âgée vulnérable, par exemple atteinte de démence, disparaît.\n- Exige que le ministre consulte les provinces et les territoires, la police, les organismes qui diffusent les alertes et les proches aidants.\n- Demande d'utiliser le réseau d'alertes publiques déjà en place, y compris les alertes envoyées aux téléphones cellulaires.\n- Oblige le plan à fixer des critères communs partout au pays avant de lancer une alerte, pour éviter les alertes inutiles.\n- Prévoit des règles de protection de la vie privée sur les renseignements diffusés et sur la durée de l'alerte.\n- Donne au ministre un an pour déposer le plan au Parlement, puis 10 jours pour le publier en ligne.\n- Exige un examen de l'efficacité du plan dans les deux ans suivant son dépôt, avec conclusions et recommandations.",
+      "en": "- Creates a new law requiring the Minister of Public Safety to build a national silver alert plan.\n- Defines a silver alert as an emergency notice to the public when a vulnerable older person, such as someone with dementia, goes missing.\n- Requires the minister to consult provinces and territories, police forces, alerting organizations and caregivers.\n- Calls for using Canada's existing public alert system, including alerts sent to cell phones.\n- Requires common nationwide rules on when an alert can be issued, to cut down on alerts sent by mistake.\n- Sets privacy guidelines on what personal information can be shared and how long an alert lasts.\n- Gives the minister one year to table the plan in Parliament, then 10 days to post it online.\n- Requires a review of how well the plan works within two years of it being tabled, with conclusions and recommendations.",
+      "at": "2026-12-07T21:12:02.614Z"
     },
     "13951565": {
       "num": "C-268",
