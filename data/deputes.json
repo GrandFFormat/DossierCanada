@@ -3,8 +3,8 @@
     "en": "https://www.ourcommons.ca/members/en/search/xml",
     "fr": "https://www.ourcommons.ca/members/fr/search/xml"
   },
-  "scrapedAt": "2026-12-07T21:12:40.300Z",
-  "count": 336,
+  "scrapedAt": "2026-12-08T19:55:08.961Z",
+  "count": 342,
   "deputes": [
     {
       "id": 89156,
@@ -1279,6 +1279,31 @@
       "url": {
         "en": "https://www.ourcommons.ca/members/en/71270",
         "fr": "https://www.ourcommons.ca/members/fr/71270"
+      }
+    },
+    {
+      "id": 7904,
+      "honorific": null,
+      "firstName": "Pierre",
+      "lastName": "Céré",
+      "name": "Pierre Céré",
+      "party": {
+        "code": "NDP",
+        "en": "NDP",
+        "fr": "NPD"
+      },
+      "constituency": {
+        "en": "Rosemont—La Petite-Patrie",
+        "fr": "Rosemont—La Petite-Patrie"
+      },
+      "province": {
+        "en": "Quebec",
+        "fr": "Québec"
+      },
+      "memberSince": "2026-12-07",
+      "url": {
+        "en": "https://www.ourcommons.ca/members/en/7904",
+        "fr": "https://www.ourcommons.ca/members/fr/7904"
       }
     },
     {
@@ -5107,6 +5132,31 @@
       }
     },
     {
+      "id": 143838,
+      "honorific": null,
+      "firstName": "James",
+      "lastName": "Li",
+      "name": "James Li",
+      "party": {
+        "code": "LPC",
+        "en": "Liberal",
+        "fr": "Libéral"
+      },
+      "constituency": {
+        "en": "Scarborough North",
+        "fr": "Scarborough-Nord"
+      },
+      "province": {
+        "en": "Ontario",
+        "fr": "Ontario"
+      },
+      "memberSince": "2026-12-07",
+      "url": {
+        "en": "https://www.ourcommons.ca/members/en/143838",
+        "fr": "https://www.ourcommons.ca/members/fr/143838"
+      }
+    },
+    {
       "id": 88532,
       "honorific": "Hon.",
       "firstName": "Joël",
@@ -5304,6 +5354,31 @@
       "url": {
         "en": "https://www.ourcommons.ca/members/en/122394",
         "fr": "https://www.ourcommons.ca/members/fr/122394"
+      }
+    },
+    {
+      "id": 104813,
+      "honorific": null,
+      "firstName": "Nimâ",
+      "lastName": "Machouf",
+      "name": "Nimâ Machouf",
+      "party": {
+        "code": "NDP",
+        "en": "NDP",
+        "fr": "NPD"
+      },
+      "constituency": {
+        "en": "Laurier—Sainte-Marie",
+        "fr": "Laurier—Sainte-Marie"
+      },
+      "province": {
+        "en": "Quebec",
+        "fr": "Québec"
+      },
+      "memberSince": "2026-12-07",
+      "url": {
+        "en": "https://www.ourcommons.ca/members/en/104813",
+        "fr": "https://www.ourcommons.ca/members/fr/104813"
       }
     },
     {
@@ -6332,6 +6407,31 @@
       }
     },
     {
+      "id": 122831,
+      "honorific": null,
+      "firstName": "Joy",
+      "lastName": "O'Donnell",
+      "name": "Joy O'Donnell",
+      "party": {
+        "code": "LPC",
+        "en": "Liberal",
+        "fr": "Libéral"
+      },
+      "constituency": {
+        "en": "Brantford—Brant South",
+        "fr": "Brantford—Brant-Sud"
+      },
+      "province": {
+        "en": "Ontario",
+        "fr": "Ontario"
+      },
+      "memberSince": "2026-12-07",
+      "url": {
+        "en": "https://www.ourcommons.ca/members/en/122831",
+        "fr": "https://www.ourcommons.ca/members/fr/122831"
+      }
+    },
+    {
       "id": 122933,
       "honorific": null,
       "firstName": "Dominique",
@@ -6554,6 +6654,31 @@
       "url": {
         "en": "https://www.ourcommons.ca/members/en/413",
         "fr": "https://www.ourcommons.ca/members/fr/413"
+      }
+    },
+    {
+      "id": 143841,
+      "honorific": null,
+      "firstName": "Nelson",
+      "lastName": "Pohl",
+      "name": "Nelson Pohl",
+      "party": {
+        "code": "CPC",
+        "en": "Conservative",
+        "fr": "Conservateur"
+      },
+      "constituency": {
+        "en": "Yorkton—Melville",
+        "fr": "Yorkton—Melville"
+      },
+      "province": {
+        "en": "Saskatchewan",
+        "fr": "Saskatchewan"
+      },
+      "memberSince": "2026-12-07",
+      "url": {
+        "en": "https://www.ourcommons.ca/members/en/143841",
+        "fr": "https://www.ourcommons.ca/members/fr/143841"
       }
     },
     {
@@ -7529,6 +7654,31 @@
       "url": {
         "en": "https://www.ourcommons.ca/members/en/123229",
         "fr": "https://www.ourcommons.ca/members/fr/123229"
+      }
+    },
+    {
+      "id": 143827,
+      "honorific": null,
+      "firstName": "Chantal",
+      "lastName": "Soucy",
+      "name": "Chantal Soucy",
+      "party": {
+        "code": "LPC",
+        "en": "Liberal",
+        "fr": "Libéral"
+      },
+      "constituency": {
+        "en": "Saint-Hyacinthe—Bagot—Acton",
+        "fr": "Saint-Hyacinthe—Bagot—Acton"
+      },
+      "province": {
+        "en": "Quebec",
+        "fr": "Québec"
+      },
+      "memberSince": "2026-12-07",
+      "url": {
+        "en": "https://www.ourcommons.ca/members/en/143827",
+        "fr": "https://www.ourcommons.ca/members/fr/143827"
       }
     },
     {

@@ -1,7 +1,7 @@
 {
  "source": "https://www.ourcommons.ca/committees (GetBriefs)",
  "session": "45-1",
- "scrapedAt": "2026-12-07T21:11:21.709Z",
+ "scrapedAt": "2026-12-08T19:53:52.760Z",
  "bills": {
   "13538627": {
    "num": "C-201",
@@ -6659,7 +6659,7 @@
   },
   "13797949": {
    "num": "S-242",
-   "activite": "\"2026-05-27\"",
+   "activite": "\"2026-12-07\"",
    "studies": [],
    "checked": {},
    "briefs": []
@@ -15450,9 +15450,16 @@
    "checked": {},
    "briefs": []
   },
+  "14366172": {
+   "num": "C-301",
+   "activite": "\"2026-12-08\"",
+   "studies": [],
+   "checked": {},
+   "briefs": []
+  },
   "14368367": {
    "num": "C-43",
-   "activite": "\"2026-11-26\"",
+   "activite": "\"2026-12-07\"",
    "studies": [],
    "checked": {},
    "briefs": []
