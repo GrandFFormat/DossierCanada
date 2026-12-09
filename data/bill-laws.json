@@ -2,7 +2,7 @@
  "source": "https://www.parl.ca/DocumentViewer (XML de première lecture)",
  "session": "45-1",
  "parser": 2,
- "scrapedAt": "2026-12-08T19:53:55.572Z",
+ "scrapedAt": "2026-12-09T22:55:05.363Z",
  "bills": {
   "13538627": {
    "num": "C-201",
@@ -627,6 +627,12 @@
     "Loi sur les douanes",
     "Tarif des douanes"
    ]
+  },
+  "13579514": {
+   "num": "C-302",
+   "xml": "https://www.parl.ca/Content/Bills/451/Private/C-302/C-302_1/C-302_E.xml",
+   "en": [],
+   "fr": []
   },
   "13583158": {
    "num": "C-226",
@@ -2938,6 +2944,22 @@
    ],
    "fr": [
     "Loi sur le bien-être des vétérans"
+   ]
+  },
+  "14415752": {
+   "num": "C-44",
+   "xml": null,
+   "en": [],
+   "fr": []
+  },
+  "14418789": {
+   "num": "C-303",
+   "xml": "https://www.parl.ca/Content/Bills/451/Private/C-303/C-303_1/C-303_E.xml",
+   "en": [
+    "Firearms Act"
+   ],
+   "fr": [
+    "Loi sur les armes à feu"
    ]
   }
  }

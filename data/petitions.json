@@ -1,29 +1,8 @@
 {
   "source": "https://www.ourcommons.ca/petitions/",
-  "scrapedAt": "2026-12-08T19:55:29.297Z",
+  "scrapedAt": "2026-12-09T22:57:06.969Z",
   "count": 20,
   "petitions": [
-    {
-      "code": "e-7991",
-      "topic": {
-        "en": "Foreign affairs",
-        "fr": "Affaires étrangères"
-      },
-      "keywords": {
-        "en": "Economic sanctions Foreign policy Gaza Humanitarian assistance and workers International conflict and international ... Israel",
-        "fr": "Aide humanitaire et travailleurs humanitaires Conflits internationaux et résolution de ... Gaza Israël Politique étrangère Sanctions économiques"
-      },
-      "status": {
-        "en": "Open for signature until December 25, 2026, at 11:48 a.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 25 décembre 2026 à 11 h 48 (HAE)"
-      },
-      "sponsor": "Salma Zahid",
-      "signatures": 4093,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7991",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7991"
-      }
-    },
     {
       "code": "e-8004",
       "topic": {
@@ -39,7 +18,7 @@
         "fr": "Ouverte pour signature jusqu'au 3 avril 2027 à 14 h 49 (HAE)"
       },
       "sponsor": "Elizabeth May",
-      "signatures": 3268,
+      "signatures": 3599,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8004",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8004"
@@ -60,7 +39,7 @@
         "fr": "Ouverte pour signature jusqu'au 25 février 2027 à 11 h 56 (HAE)"
       },
       "sponsor": "Adam Chambers",
-      "signatures": 2374,
+      "signatures": 2602,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8013",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8013"
@@ -81,7 +60,7 @@
         "fr": "Ouverte pour signature jusqu'au 31 mars 2027 à 13 h 52 (HAE)"
       },
       "sponsor": "Madeleine Chenette",
-      "signatures": 1106,
+      "signatures": 1139,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7834",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7834"
@@ -102,7 +81,7 @@
         "fr": "Ouverte pour signature jusqu'au 25 janvier 2027 à 14 h 58 (HAE)"
       },
       "sponsor": "Scott Reid",
-      "signatures": 1054,
+      "signatures": 1080,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7950",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7950"
@@ -123,7 +102,7 @@
         "fr": "Ouverte pour signature jusqu'au 27 mars 2027 à 11 h 54 (HAE)"
       },
       "sponsor": "Mona Fortier",
-      "signatures": 934,
+      "signatures": 942,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7824",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7824"
@@ -144,7 +123,7 @@
         "fr": "Ouverte pour signature jusqu'au 25 janvier 2027 à 15 h 00 (HAE)"
       },
       "sponsor": "Danielle Martin",
-      "signatures": 596,
+      "signatures": 597,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7899",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7899"
@@ -165,7 +144,7 @@
         "fr": "Ouverte pour signature jusqu'au 3 janvier 2027 à 15 h 55 (HAE)"
       },
       "sponsor": "Helena Konanz",
-      "signatures": 327,
+      "signatures": 463,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8037",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8037"
@@ -186,7 +165,7 @@
         "fr": "Ouverte pour signature jusqu'au 3 avril 2027 à 11 h 03 (HAE)"
       },
       "sponsor": "Shelby Kramp-Neuman",
-      "signatures": 292,
+      "signatures": 426,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8043",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8043"
@@ -207,31 +186,10 @@
         "fr": "Ouverte pour signature jusqu'au 6 avril 2027 à 14 h 31 (HAE)"
       },
       "sponsor": "Jenny Kwan",
-      "signatures": 248,
+      "signatures": 307,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8024",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8024"
-      }
-    },
-    {
-      "code": "e-7995",
-      "topic": {
-        "en": "Health",
-        "fr": "Santé"
-      },
-      "keywords": {
-        "en": "Drug review process Parkinson's disease",
-        "fr": "Maladie de Parkinson Processus d'examen des médicaments"
-      },
-      "status": {
-        "en": "Open for signature until March 25, 2027, at 11:40 a.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 25 mars 2027 à 11 h 40 (HAE)"
-      },
-      "sponsor": "Greg McLean",
-      "signatures": 242,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7995",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7995"
       }
     },
     {
@@ -249,7 +207,7 @@
         "fr": "Ouverte pour signature jusqu'au 26 mars 2027 à 15 h 03 (HAE)"
       },
       "sponsor": "Patrick Weiler",
-      "signatures": 147,
+      "signatures": 173,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8008",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8008"
@@ -270,10 +228,31 @@
         "fr": "Ouverte pour signature jusqu'au 27 mars 2027 à 15 h 20 (HAE)"
       },
       "sponsor": "Leah Gazan",
-      "signatures": 141,
+      "signatures": 159,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8003",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8003"
+      }
+    },
+    {
+      "code": "e-8042",
+      "topic": {
+        "en": "Social affairs and equality",
+        "fr": "Affaires sociales et égalité"
+      },
+      "keywords": {
+        "en": "C-256, An Act to amend certain Acts in r ... Surviving spouses Survivor pensions",
+        "fr": "C-256, Loi modifiant certaines lois ayan ... Conjoint survivant Pensions de conjoint survivant"
+      },
+      "status": {
+        "en": "Open for signature until February 6, 2027, at 2:55 p.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 6 février 2027 à 14 h 55 (HAE)"
+      },
+      "sponsor": "Eric Duncan",
+      "signatures": 146,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8042",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8042"
       }
     },
     {
@@ -291,7 +270,7 @@
         "fr": "Ouverte pour signature jusqu'au 31 mars 2027 à 13 h 53 (HAE)"
       },
       "sponsor": "John Williamson",
-      "signatures": 102,
+      "signatures": 116,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7928",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7928"
@@ -312,31 +291,10 @@
         "fr": "Ouverte pour signature jusqu'au 2 avril 2027 à 11 h 02 (HAE)"
       },
       "sponsor": "Jean-Denis Garon",
-      "signatures": 77,
+      "signatures": 82,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7937",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7937"
-      }
-    },
-    {
-      "code": "e-7972",
-      "topic": {
-        "en": "Taxation",
-        "fr": "Fiscalité"
-      },
-      "keywords": {
-        "en": "Cost of living International development and aid Public finance",
-        "fr": "Aide au développement international Coût de la vie Finances publiques"
-      },
-      "status": {
-        "en": "Open for signature until March 25, 2027, at 11:32 a.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 25 mars 2027 à 11 h 32 (HAE)"
-      },
-      "sponsor": "Rob Morrison",
-      "signatures": 59,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7972",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7972"
       }
     },
     {
@@ -354,10 +312,52 @@
         "fr": "Ouverte pour signature jusqu'au 2 avril 2027 à 10 h 57 (HAE)"
       },
       "sponsor": "Tanveer Shahnawaz",
-      "signatures": 31,
+      "signatures": 32,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7924",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7924"
+      }
+    },
+    {
+      "code": "e-7973",
+      "topic": {
+        "en": "Taxation",
+        "fr": "Fiscalité"
+      },
+      "keywords": {
+        "en": "Menstrual products Tax credits",
+        "fr": "Crédits d'impôt Produits menstruels"
+      },
+      "status": {
+        "en": "Open for signature until April 6, 2027, at 2:12 p.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 6 avril 2027 à 14 h 12 (HAE)"
+      },
+      "sponsor": "Will Greaves",
+      "signatures": 21,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7973",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7973"
+      }
+    },
+    {
+      "code": "e-8028",
+      "topic": {
+        "en": "Natural resources and energy",
+        "fr": "Ressources naturelles et énergie"
+      },
+      "keywords": {
+        "en": "Indoor heating systems National Heat Pump Rebate",
+        "fr": "Programme national de rabais pour les th ... Systèmes de chauffage intérieur"
+      },
+      "status": {
+        "en": "Open for signature until April 3, 2027, at 10:52 a.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 3 avril 2027 à 10 h 52 (HAE)"
+      },
+      "sponsor": "Peter Schiefke",
+      "signatures": 20,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8028",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8028"
       }
     },
     {
@@ -382,45 +382,45 @@
       }
     },
     {
-      "code": "e-8028",
+      "code": "e-7821",
       "topic": {
-        "en": "Natural resources and energy",
-        "fr": "Ressources naturelles et énergie"
+        "en": "Official languages",
+        "fr": "Langues officielles"
       },
       "keywords": {
-        "en": "Indoor heating systems National Heat Pump Rebate",
-        "fr": "Programme national de rabais pour les th ... Systèmes de chauffage intérieur"
+        "en": "Language training Official languages policy Youth employment",
+        "fr": "Emploi des jeunes Formation linguistique Politique des langues officielles"
       },
       "status": {
-        "en": "Open for signature until April 3, 2027, at 10:52 a.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 3 avril 2027 à 10 h 52 (HAE)"
+        "en": "Open for signature until April 7, 2027, at 3:16 p.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 7 avril 2027 à 15 h 16 (HAE)"
       },
-      "sponsor": "Peter Schiefke",
-      "signatures": 18,
+      "sponsor": "Jean-Yves Duclos",
+      "signatures": 12,
       "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8028",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8028"
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7821",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7821"
       }
     },
     {
-      "code": "e-7973",
+      "code": "e-8053",
       "topic": {
-        "en": "Taxation",
-        "fr": "Fiscalité"
+        "en": "Culture and heritage",
+        "fr": "Culture et patrimoine"
       },
       "keywords": {
-        "en": "Menstrual products Tax credits",
-        "fr": "Crédits d'impôt Produits menstruels"
+        "en": "Flags Government policy",
+        "fr": "Drapeaux Politique gouvernementale"
       },
       "status": {
-        "en": "Open for signature until April 6, 2027, at 2:12 p.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 6 avril 2027 à 14 h 12 (HAE)"
+        "en": "Open for signature until April 7, 2027, at 3:03 p.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 7 avril 2027 à 15 h 03 (HAE)"
       },
-      "sponsor": "Will Greaves",
-      "signatures": 16,
+      "sponsor": "Dean Allison",
+      "signatures": 8,
       "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7973",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7973"
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8053",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8053"
       }
     }
   ]

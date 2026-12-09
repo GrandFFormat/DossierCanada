@@ -1,7 +1,7 @@
 {
   "source": "https://www.ourcommons.ca/members/en/{PersonId}",
-  "scrapedAt": "2026-12-08T19:55:19.533Z",
-  "count": 336,
+  "scrapedAt": "2026-12-09T22:56:47.582Z",
+  "count": 339,
   "emails": {
     "376": "mario.beaulieu@parl.gc.ca",
     "413": "louis.plamondon@parl.gc.ca",
@@ -278,6 +278,7 @@
     "122788": "chris.malette@parl.gc.ca",
     "122801": "amandeep.sodhi@parl.gc.ca",
     "122825": "amarjeet.gill@parl.gc.ca",
+    "122831": "joy.odonnell@parl.gc.ca",
     "122850": "bruce.fanjoy@parl.gc.ca",
     "122899": "maggie.chi@parl.gc.ca",
     "122911": "vince.gasparro@parl.gc.ca",
@@ -338,6 +339,8 @@
     "123675": "rebecca.alty@parl.gc.ca",
     "141713": "doly.begum@parl.gc.ca",
     "142763": "tanveer.shahnawaz@parl.gc.ca",
-    "142764": "braeden.caley@parl.gc.ca"
+    "142764": "braeden.caley@parl.gc.ca",
+    "143827": "chantal.soucy@parl.gc.ca",
+    "143841": "nelson.pohl@parl.gc.ca"
   }
 }
