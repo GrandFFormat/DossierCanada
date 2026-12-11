@@ -1,6 +1,6 @@
 {
   "source": "https://www.ourcommons.ca/petitions/",
-  "scrapedAt": "2026-12-09T22:57:06.969Z",
+  "scrapedAt": "2026-12-11T00:53:22.154Z",
   "count": 20,
   "petitions": [
     {
@@ -18,7 +18,7 @@
         "fr": "Ouverte pour signature jusqu'au 3 avril 2027 à 14 h 49 (HAE)"
       },
       "sponsor": "Elizabeth May",
-      "signatures": 3599,
+      "signatures": 3872,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8004",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8004"
@@ -39,7 +39,7 @@
         "fr": "Ouverte pour signature jusqu'au 25 février 2027 à 11 h 56 (HAE)"
       },
       "sponsor": "Adam Chambers",
-      "signatures": 2602,
+      "signatures": 2697,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8013",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8013"
@@ -60,31 +60,10 @@
         "fr": "Ouverte pour signature jusqu'au 31 mars 2027 à 13 h 52 (HAE)"
       },
       "sponsor": "Madeleine Chenette",
-      "signatures": 1139,
+      "signatures": 1182,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7834",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7834"
-      }
-    },
-    {
-      "code": "e-7950",
-      "topic": {
-        "en": "Health",
-        "fr": "Santé"
-      },
-      "keywords": {
-        "en": "Drug review process ENCELTO Health services accessibility Macular Telangiectasia Type 2",
-        "fr": "Accessibilité des services de santé ENCELTO Processus d'examen des médicaments Télangiectasie maculaire de type 2"
-      },
-      "status": {
-        "en": "Open for signature until January 25, 2027, at 2:58 p.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 25 janvier 2027 à 14 h 58 (HAE)"
-      },
-      "sponsor": "Scott Reid",
-      "signatures": 1080,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7950",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7950"
       }
     },
     {
@@ -102,31 +81,10 @@
         "fr": "Ouverte pour signature jusqu'au 27 mars 2027 à 11 h 54 (HAE)"
       },
       "sponsor": "Mona Fortier",
-      "signatures": 942,
+      "signatures": 954,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7824",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7824"
-      }
-    },
-    {
-      "code": "e-7899",
-      "topic": {
-        "en": "Taxation",
-        "fr": "Fiscalité"
-      },
-      "keywords": {
-        "en": "Cannabis Excise taxes",
-        "fr": "Cannabis Taxe d'accise"
-      },
-      "status": {
-        "en": "Open for signature until January 25, 2027, at 3:00 p.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 25 janvier 2027 à 15 h 00 (HAE)"
-      },
-      "sponsor": "Danielle Martin",
-      "signatures": 597,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7899",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7899"
       }
     },
     {
@@ -144,7 +102,7 @@
         "fr": "Ouverte pour signature jusqu'au 3 janvier 2027 à 15 h 55 (HAE)"
       },
       "sponsor": "Helena Konanz",
-      "signatures": 463,
+      "signatures": 498,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8037",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8037"
@@ -165,7 +123,7 @@
         "fr": "Ouverte pour signature jusqu'au 3 avril 2027 à 11 h 03 (HAE)"
       },
       "sponsor": "Shelby Kramp-Neuman",
-      "signatures": 426,
+      "signatures": 453,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8043",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8043"
@@ -186,52 +144,10 @@
         "fr": "Ouverte pour signature jusqu'au 6 avril 2027 à 14 h 31 (HAE)"
       },
       "sponsor": "Jenny Kwan",
-      "signatures": 307,
+      "signatures": 409,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8024",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8024"
-      }
-    },
-    {
-      "code": "e-8008",
-      "topic": {
-        "en": "Environment",
-        "fr": "Environnement"
-      },
-      "keywords": {
-        "en": "Greenhouse gases Regulation",
-        "fr": "Gaz à effet de serre Réglementation"
-      },
-      "status": {
-        "en": "Open for signature until March 26, 2027, at 3:03 p.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 26 mars 2027 à 15 h 03 (HAE)"
-      },
-      "sponsor": "Patrick Weiler",
-      "signatures": 173,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8008",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8008"
-      }
-    },
-    {
-      "code": "e-8003",
-      "topic": {
-        "en": "Health",
-        "fr": "Santé"
-      },
-      "keywords": {
-        "en": "Food labelling Nutritional information Packaging and labelling Sugar",
-        "fr": "Emballage et étiquetage Étiquetage des aliments Information nutritionnelle Sucre"
-      },
-      "status": {
-        "en": "Open for signature until March 27, 2027, at 3:20 p.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 27 mars 2027 à 15 h 20 (HAE)"
-      },
-      "sponsor": "Leah Gazan",
-      "signatures": 159,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8003",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8003"
       }
     },
     {
@@ -249,10 +165,31 @@
         "fr": "Ouverte pour signature jusqu'au 6 février 2027 à 14 h 55 (HAE)"
       },
       "sponsor": "Eric Duncan",
-      "signatures": 146,
+      "signatures": 188,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8042",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8042"
+      }
+    },
+    {
+      "code": "e-8003",
+      "topic": {
+        "en": "Health",
+        "fr": "Santé"
+      },
+      "keywords": {
+        "en": "Food labelling Nutritional information Packaging and labelling Sugar",
+        "fr": "Emballage et étiquetage Étiquetage des aliments Information nutritionnelle Sucre"
+      },
+      "status": {
+        "en": "Open for signature until March 27, 2027, at 3:20 p.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 27 mars 2027 à 15 h 20 (HAE)"
+      },
+      "sponsor": "Leah Gazan",
+      "signatures": 175,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8003",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8003"
       }
     },
     {
@@ -270,7 +207,7 @@
         "fr": "Ouverte pour signature jusqu'au 31 mars 2027 à 13 h 53 (HAE)"
       },
       "sponsor": "John Williamson",
-      "signatures": 116,
+      "signatures": 131,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7928",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7928"
@@ -291,10 +228,52 @@
         "fr": "Ouverte pour signature jusqu'au 2 avril 2027 à 11 h 02 (HAE)"
       },
       "sponsor": "Jean-Denis Garon",
-      "signatures": 82,
+      "signatures": 83,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7937",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7937"
+      }
+    },
+    {
+      "code": "e-8061",
+      "topic": {
+        "en": "Animals",
+        "fr": "Animaux"
+      },
+      "keywords": {
+        "en": "Advisory bodies Criminal Code Cruelty to animals Sentencing",
+        "fr": "Code criminel Cruauté envers les animaux Organismes consultatifs Sentences pénales"
+      },
+      "status": {
+        "en": "Open for signature until April 9, 2027, at 1:07 p.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 9 avril 2027 à 13 h 07 (HAE)"
+      },
+      "sponsor": "Chris Bittle",
+      "signatures": 77,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8061",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8061"
+      }
+    },
+    {
+      "code": "e-8015",
+      "topic": {
+        "en": "Government services and administration",
+        "fr": "Administration et services gouvernementaux"
+      },
+      "keywords": {
+        "en": "Canada Post Corporation Modernization Postal services",
+        "fr": "Modernisation Service des postes Société canadienne des postes"
+      },
+      "status": {
+        "en": "Open for signature until January 9, 2027, at 1:09 p.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 9 janvier 2027 à 13 h 09 (HAE)"
+      },
+      "sponsor": "Marie-Hélène Gaudreau",
+      "signatures": 41,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8015",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8015"
       }
     },
     {
@@ -312,7 +291,7 @@
         "fr": "Ouverte pour signature jusqu'au 2 avril 2027 à 10 h 57 (HAE)"
       },
       "sponsor": "Tanveer Shahnawaz",
-      "signatures": 32,
+      "signatures": 34,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7924",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7924"
@@ -333,7 +312,7 @@
         "fr": "Ouverte pour signature jusqu'au 6 avril 2027 à 14 h 12 (HAE)"
       },
       "sponsor": "Will Greaves",
-      "signatures": 21,
+      "signatures": 26,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7973",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7973"
@@ -354,7 +333,7 @@
         "fr": "Ouverte pour signature jusqu'au 3 avril 2027 à 10 h 52 (HAE)"
       },
       "sponsor": "Peter Schiefke",
-      "signatures": 20,
+      "signatures": 21,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8028",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8028"
@@ -375,7 +354,7 @@
         "fr": "Ouverte pour signature jusqu'au 27 mars 2027 à 15 h 12 (HAE)"
       },
       "sponsor": "Kevin Waugh",
-      "signatures": 19,
+      "signatures": 21,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8017",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8017"
@@ -396,7 +375,7 @@
         "fr": "Ouverte pour signature jusqu'au 7 avril 2027 à 15 h 16 (HAE)"
       },
       "sponsor": "Jean-Yves Duclos",
-      "signatures": 12,
+      "signatures": 14,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7821",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7821"
@@ -417,10 +396,31 @@
         "fr": "Ouverte pour signature jusqu'au 7 avril 2027 à 15 h 03 (HAE)"
       },
       "sponsor": "Dean Allison",
-      "signatures": 8,
+      "signatures": 12,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8053",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8053"
+      }
+    },
+    {
+      "code": "e-8067",
+      "topic": {
+        "en": "Environment",
+        "fr": "Environnement"
+      },
+      "keywords": {
+        "en": "Climate change and global warming Information dissemination Risk management",
+        "fr": "Changements climatiques et réchauffement ... Diffusion de l'information Gestion des risques"
+      },
+      "status": {
+        "en": "Open for signature until April 9, 2027, at 1:12 p.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 9 avril 2027 à 13 h 12 (HAE)"
+      },
+      "sponsor": "Elizabeth May",
+      "signatures": 9,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8067",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8067"
       }
     }
   ]

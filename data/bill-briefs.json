@@ -1,7 +1,7 @@
 {
  "source": "https://www.ourcommons.ca/committees (GetBriefs)",
  "session": "45-1",
- "scrapedAt": "2026-12-09T22:54:49.167Z",
+ "scrapedAt": "2026-12-11T00:51:25.929Z",
  "bills": {
   "13538627": {
    "num": "C-201",
@@ -7520,9 +7520,16 @@
   },
   "13865078": {
    "num": "C-21",
-   "activite": "\"2026-02-12\"",
-   "studies": [],
-   "checked": {},
+   "activite": "\"2026-12-09\"",
+   "studies": [
+    {
+     "acr": "INAN",
+     "id": 13775550
+    }
+   ],
+   "checked": {
+    "13775550": "2026-12-11T00:51:37.978Z"
+   },
    "briefs": []
   },
   "13865920": {
@@ -8084,7 +8091,7 @@
   },
   "13881240": {
    "num": "S-5",
-   "activite": "\"2026-05-28\"",
+   "activite": "\"2026-12-09\"",
    "studies": [],
    "checked": {},
    "briefs": []
@@ -10950,7 +10957,7 @@
   },
   "14223396": {
    "num": "C-39",
-   "activite": "\"2026-12-03\"",
+   "activite": "\"2026-12-10\"",
    "studies": [
     {
      "acr": "CC39",
@@ -10958,7 +10965,7 @@
     }
    ],
    "checked": {
-    "13631207": "2026-12-04T16:33:05.230Z"
+    "13631207": "2026-12-11T00:51:28.977Z"
    },
    "briefs": [
     {
@@ -13243,8 +13250,8 @@
     },
     {
      "n": {
-      "en": "Mining Watch Canada",
-      "fr": "Mining Watch Canada"
+      "en": "MiningWatch Canada",
+      "fr": "Mines Alerte Canada"
      },
      "u": {
       "en": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14314354/br-external/MiningWatchCanada-e.pdf",
@@ -14651,7 +14658,7 @@
   },
   "14240249": {
    "num": "C-40",
-   "activite": "\"2026-10-26\"",
+   "activite": "\"2026-12-10\"",
    "studies": [
     {
      "acr": "NDDN",
@@ -14659,7 +14666,7 @@
     }
    ],
    "checked": {
-    "13655580": "2026-12-04T16:34:08.797Z"
+    "13655580": "2026-12-11T00:51:32.403Z"
    },
    "briefs": [
     {
@@ -15501,7 +15508,7 @@
   },
   "14415752": {
    "num": "C-44",
-   "activite": "\"2026-12-08\"",
+   "activite": "\"2026-12-10\"",
    "studies": [],
    "checked": {},
    "briefs": []
