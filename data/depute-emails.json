@@ -1,7 +1,7 @@
 {
   "source": "https://www.ourcommons.ca/members/en/{PersonId}",
-  "scrapedAt": "2026-12-12T01:01:12.672Z",
-  "count": 341,
+  "scrapedAt": "2026-12-12T23:31:32.573Z",
+  "count": 342,
   "emails": {
     "376": "mario.beaulieu@parl.gc.ca",
     "413": "louis.plamondon@parl.gc.ca",
@@ -165,6 +165,7 @@
     "104773": "mario.simard@parl.gc.ca",
     "104786": "alexis.brunelle-duceppe@parl.gc.ca",
     "104806": "mh.gaudreau@parl.gc.ca",
+    "104813": "nima.machouf@parl.gc.ca",
     "104947": "christine.normandin@parl.gc.ca",
     "104957": "patricia.lattanzio@parl.gc.ca",
     "104973": "andreanne.larouche@parl.gc.ca",
