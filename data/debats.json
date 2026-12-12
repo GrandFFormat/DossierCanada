@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-08T17:00:27.152Z",
+ "generatedAt": "2026-12-12T17:02:52.154Z",
  "source": "https://www.ourcommons.ca/Committees/fr/Meetings",
  "modele": "claude-haiku-4-5",
  "dernierPassage": {
-  "appels": 0,
-  "entree": 0,
-  "sortie": 0,
-  "coutUSD": 0
+  "appels": 9,
+  "entree": 281114,
+  "sortie": 11586,
+  "coutUSD": 0.339
  },
  "joursLus": {
-  "2026-11-25": "2026-12-08",
-  "2026-11-24": "2026-12-08",
-  "2026-11-23": "2026-12-08",
-  "2026-11-20": "2026-12-08",
+  "2026-11-25": "2026-12-12",
+  "2026-11-24": "2026-12-12",
+  "2026-11-23": "2026-12-12",
+  "2026-11-20": "2026-12-12",
   "2026-11-19": "2026-12-06",
   "2026-11-18": "2026-12-02",
   "2026-11-17": "2026-12-02",
@@ -35,15 +35,102 @@
   "2026-10-23": "2026-11-26",
   "2026-10-22": "2026-11-26",
   "2026-11-27": "2026-12-06",
-  "2026-11-26": "2026-12-08",
-  "2026-11-30": "2026-12-08",
-  "2026-12-01": "2026-12-08",
-  "2026-12-04": "2026-12-05",
-  "2026-12-03": "2026-12-08",
-  "2026-12-02": "2026-12-08",
-  "2026-12-07": "2026-12-08"
+  "2026-11-26": "2026-12-12",
+  "2026-11-30": "2026-12-12",
+  "2026-12-01": "2026-12-12",
+  "2026-12-04": "2026-12-12",
+  "2026-12-03": "2026-12-12",
+  "2026-12-02": "2026-12-12",
+  "2026-12-07": "2026-12-12",
+  "2026-12-11": "2026-12-12",
+  "2026-12-10": "2026-12-12",
+  "2026-12-09": "2026-12-12",
+  "2026-12-08": "2026-12-12"
  },
  "seances": [
+  {
+   "id": "SECU-45-1-62",
+   "date": "2026-12-09",
+   "comite": "SECU",
+   "comiteNom": "Sécurité publique et nationale",
+   "sujets": [
+    "Projet de loi C-240"
+   ],
+   "pls": [
+    "C-240"
+   ],
+   "session": "45-1",
+   "reunion": 62,
+   "heures": "16 h 32 - 17 h 09 (HNE)",
+   "url": null
+  },
+  {
+   "id": "CHPC-45-1-59",
+   "date": "2026-12-08",
+   "comite": "CHPC",
+   "comiteNom": "Patrimoine canadien",
+   "sujets": [
+    "Projet de loi C-34, Loi sur les médias sociaux sécuritaires"
+   ],
+   "pls": [
+    "C-34"
+   ],
+   "session": "45-1",
+   "reunion": 59,
+   "heures": "15 h 40 - 19 h 36 (HNE)",
+   "url": null
+  },
+  {
+   "id": "HUMA-45-1-61",
+   "date": "2026-12-08",
+   "comite": "HUMA",
+   "comiteNom": "Ressources humaines, développement des compétences, développement social et condition des personnes handicapées",
+   "sujets": [
+    "Projet de loi S-209",
+    "Objet du Budget supplémentaire des dépenses (B) 2026-2027"
+   ],
+   "pls": [
+    "S-209"
+   ],
+   "session": "45-1",
+   "reunion": 61,
+   "heures": "11 h 01 - 13 h 43 (HNE)",
+   "url": null
+  },
+  {
+   "id": "INAN-45-1-52",
+   "date": "2026-12-08",
+   "comite": "INAN",
+   "comiteNom": "Affaires autochtones et du Nord",
+   "sujets": [
+    "Projet de loi C-37, Loi sur l'eau propre des Premières Nations",
+    "Projet de loi C-37, Loi sur l’eau propre des Premières Nations"
+   ],
+   "pls": [
+    "C-37"
+   ],
+   "session": "45-1",
+   "reunion": 52,
+   "heures": "15 h 40 - 17 h 35 (HNE)",
+   "url": null
+  },
+  {
+   "id": "TRAN-45-1-35",
+   "date": "2026-12-08",
+   "comite": "TRAN",
+   "comiteNom": "Transports, infrastructure et collectivités",
+   "sujets": [
+    "Travaux du Comité",
+    "Objet du projet de loi C-28"
+   ],
+   "pls": [
+    "C-28"
+   ],
+   "session": "45-1",
+   "reunion": 35,
+   "heures": "15 h 59 - 17 h 44 (HNE)",
+   "url": null
+  },
   {
    "id": "SECU-45-1-61",
    "date": "2026-12-07",
@@ -107,7 +194,28 @@
    "session": "45-1",
    "reunion": 51,
    "heures": "8 h 16 - 10 h 17 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/INAN/reunion-51/temoignages",
+   "mots": 14960,
+   "resume": {
+    "puces": [
+     "Terry Sheehan (Sault Ste. Marie—Algoma, Lib.) a expliqué la procédure d'étude article par article. L'article 2 sur les définitions est reporté à la fin selon le Règlement, car des amendements y ont été déposés.",
+     "Billy Morin (Edmonton-Nord-Ouest, PCC) a proposé l'amendement CPC-1 ajoutant une disposition de non-dérogation explicite reconnaissant les droits issus de traités. Douglas Fairbairn a expliqué qu'une disposition universelle de non-dérogation s'applique déjà par la Loi d'interprétation. L'amendement est reporté à la fin pour discussion écrite.",
+     "Marilène Gill (Côte-Nord—Kawawachikamach—Nitassinan, BQ) a présenté l'amendement BQ-1 ajoutant un droit humain à l'eau potable non progressif. Nelson Barbosa a expliqué que cela créerait une obligation immédiate, contrairement à la réalisation progressive dans les autres lois fédérales. L'article 3 est reporté à la fin.",
+     "Leah Gazan (Winnipeg-Centre, NPD) a présenté l'amendement NDP-3 rétablissant la compétence des Premières Nations sur l'eau dans les zones de protection hors réserves. Nelson Barbosa a expliqué que cela risque de créer des conflits de compétences avec les provinces. L'amendement NDP-3 est rejeté.",
+     "Billy Morin a présenté l'amendement NDP-4 remplaçant « guidé » par « conformément » aux droits des Premières Nations et à la Déclaration des Nations unies. Marilène Gill a relevé une différence de traduction entre les versions française et anglaise. L'amendement NDP-4 est rejeté après correction de traduction reportée à la fin."
+    ],
+    "pucesEn": [
+     "Terry Sheehan (Sault Ste. Marie—Algoma, Lib.) explained the clause-by-clause study procedure. Article 2 on definitions is deferred to the end per Standing Orders as amendments were filed.",
+     "Billy Morin (Edmonton-Nord-Ouest, PCC) proposed amendment CPC-1 adding an explicit non-derogation clause recognizing treaty rights. Douglas Fairbairn explained a universal non-derogation clause already applies through the Interpretation Act. The amendment is deferred to the end for written discussion.",
+     "Marilène Gill (Côte-Nord—Kawawachikamach—Nitassinan, BQ) presented amendment BQ-1 adding an immediate human right to clean drinking water. Nelson Barbosa explained this would create an immediate obligation, unlike progressive realization in other federal laws. Article 3 is deferred to the end.",
+     "Leah Gazan (Winnipeg-Centre, NPD) presented amendment NDP-3 restoring First Nations jurisdiction over water in protection zones outside reserves. Nelson Barbosa explained this risks creating jurisdiction conflicts with provinces. Amendment NDP-3 is rejected.",
+     "Billy Morin presented amendment NDP-4 replacing 'guided' with 'in accordance' with First Nations rights and the United Nations Declaration. Marilène Gill noted a translation difference between French and English versions. Amendment NDP-4 is rejected after translation correction deferred to the end."
+    ],
+    "votes": []
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-12T17:00:52.910Z",
+   "rejets": 0
   },
   {
    "id": "JUST-45-1-50",
@@ -157,7 +265,112 @@
    "session": "45-1",
    "reunion": 60,
    "heures": "16 h 54 - 18 h 06 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/SECU/reunion-60/temoignages",
+   "mots": 11896,
+   "resume": {
+    "puces": [
+     "Amanda Pick (Société des enfants disparus du Canada) demande un continuum d'alertes publiques, un système bidirectionnel d'information et l'intégration aux capacités existantes du Canada plutôt qu'un système cloisonné.",
+     "Martin Bélanger et Kurt Eby (Pelmorex Corp.) confirment que le système ADNA peut déjà diffuser les alertes SILVER avec efficacité via télévision, radio et téléphones, sans nécessiter d'applications. Depuis 2023, 15 alertes SILVER ont été diffusées avec succès.",
+     "Surintendant Marco Veronesi (Association canadienne des chefs de police) présente cinq recommandations : admissibilité fondée sur le risque plutôt que l'âge, diffusion proportionnée avec ciblage précis, coordination rapide interprovinciale, protection de la dignité et de la vie privée, et mesure des résultats.",
+     "Article 2 adopté. Article 3 : amendement LIB-1 adopté avec dissidence; amendement BQ-1 rejeté; amendement LIB-2 adopté avec dissidence; amendement CPC-1 rejeté.",
+     "Articles 4 (amendement G-1 adopté), 5 (rejeté par 7-4), 6 (amendement CPC-2 rejeté par 6-5; amendement LIB-3 adopté avec dissidence). Projet de loi modifié adopté et rapport ordonné."
+    ],
+    "pucesEn": [
+     "Amanda Pick (Missing Children Society of Canada) requests a continuum of public alerts, a two-way information system, and integration with existing Canadian capacity rather than a siloed system.",
+     "Martin Bélanger and Kurt Eby (Pelmorex Corp.) confirm that the ADNA system can already disseminate SILVER alerts effectively through television, radio, and phones without requiring applications. Since 2023, 15 SILVER alerts have been successfully disseminated.",
+     "Superintendent Marco Veronesi (Canadian Association of Police Chiefs) presents five recommendations: eligibility based on risk rather than age, proportionate dissemination with precise targeting, rapid interprovincial coordination, protection of dignity and privacy, and measurement of results.",
+     "Section 2 adopted. Section 3: amendment LIB-1 adopted with dissent; amendment BQ-1 rejected; amendment LIB-2 adopted with dissent; amendment CPC-1 rejected.",
+     "Sections 4 (amendment G-1 adopted), 5 (rejected 7-4), 6 (amendment CPC-2 rejected 6-5; amendment LIB-3 adopted with dissent). Modified bill adopted and report ordered."
+    ],
+    "votes": [
+     {
+      "objet": "Article 5 du projet de loi C-263",
+      "objetEn": "Section 5 of Bill C-263",
+      "pour": 0,
+      "contre": 0,
+      "abstentions": 0,
+      "resultat": "rejete",
+      "appelNominal": true
+     },
+     {
+      "objet": "Amendement CPC-2 à l'article 6 du projet de loi C-263",
+      "objetEn": "Amendment CPC-2 to section 6 of Bill C-263",
+      "pour": 0,
+      "contre": 0,
+      "abstentions": 0,
+      "resultat": "rejete",
+      "appelNominal": true
+     },
+     {
+      "objet": "Amendement LIB-1 à l'article 3 du projet de loi C-263",
+      "objetEn": "Amendment LIB-1 to section 3 of Bill C-263",
+      "pour": 0,
+      "contre": 0,
+      "abstentions": 0,
+      "resultat": "adopte",
+      "appelNominal": false
+     },
+     {
+      "objet": "Amendement BQ-1 à l'article 3 du projet de loi C-263",
+      "objetEn": "Amendment BQ-1 to section 3 of Bill C-263",
+      "pour": 0,
+      "contre": 0,
+      "abstentions": 0,
+      "resultat": "rejete",
+      "appelNominal": false
+     },
+     {
+      "objet": "Amendement LIB-2 à l'article 3 du projet de loi C-263",
+      "objetEn": "Amendment LIB-2 to section 3 of Bill C-263",
+      "pour": 0,
+      "contre": 0,
+      "abstentions": 0,
+      "resultat": "adopte",
+      "appelNominal": false
+     },
+     {
+      "objet": "Amendement CPC-1 à l'article 3 du projet de loi C-263",
+      "objetEn": "Amendment CPC-1 to section 3 of Bill C-263",
+      "pour": 0,
+      "contre": 0,
+      "abstentions": 0,
+      "resultat": "rejete",
+      "appelNominal": false
+     },
+     {
+      "objet": "Amendement BQ-2 à l'article 3 du projet de loi C-263",
+      "objetEn": "Amendment BQ-2 to section 3 of Bill C-263",
+      "pour": 0,
+      "contre": 0,
+      "abstentions": 0,
+      "resultat": "rejete",
+      "appelNominal": false
+     },
+     {
+      "objet": "Amendement G-1 à l'article 4 du projet de loi C-263",
+      "objetEn": "Amendment G-1 to section 4 of Bill C-263",
+      "pour": 0,
+      "contre": 0,
+      "abstentions": 0,
+      "resultat": "adopte",
+      "appelNominal": false
+     },
+     {
+      "objet": "Amendement LIB-3 à l'article 6 du projet de loi C-263",
+      "objetEn": "Amendment LIB-3 to section 6 of Bill C-263",
+      "pour": 0,
+      "contre": 0,
+      "abstentions": 0,
+      "resultat": "adopte",
+      "appelNominal": false
+     }
+    ],
+    "aSuivre": "La semaine suivante, le Comité tiendra deux réunions sur le projet de loi C-240 émanant d'un député.",
+    "aSuivreEn": "The following week, the Committee will hold two meetings on private member's Bill C-240."
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-12T17:01:09.412Z",
+   "rejets": 0
   },
   {
    "id": "CHPC-45-1-57",
@@ -240,7 +453,30 @@
    "session": "45-1",
    "reunion": 58,
    "heures": "11 h 04 - 12 h 59 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/HUMA/reunion-58/temoignages",
+   "mots": 13388,
+   "resume": {
+    "puces": [
+     "Charles André Villeneuve (à titre personnel) a témoigné que l'exposition à la pornographie en ligne à 10 ans a façonné sa perception des relations sexuelles et créé une dépendance comparable à celle d'une substance, l'amenant à demander l'adoption des projets de loi S-209 et C-34 pour restreindre l'accès des jeunes.",
+     "Lloyd Richardson (Centre canadien de protection de l'enfance, directeur de la technologie) a affirmé que la vérification de l'âge, utilisant des technologies de préservation de la vie privée comme les identifiants vérifiables du W3C, est une mesure raisonnable et proportionnée, réfutant les arguments de l'industrie contre sa mise en œuvre.",
+     "Hennes Doltze (Ma Mawi Wi Chi Itata Centre Inc., chef de projet) a expliqué que la pornographie modifie les attitudes des jeunes envers le sexe et les rôles sexospécifiques, que le modèle commercial favorise le contenu extrême, et que la vérification de l'âge combinée aux projets de loi harmonisés S-209 et C-34 constitue une approche recommandée.",
+     "À l'examen article par article : aucun vote n'a eu lieu pendant la première partie de la réunion consacrée aux témoignages; les questions et réponses ont porté sur l'accès à la pornographie via sites Pornhub et médias sociaux, la dépendance, les risques de contournement et la nécessité de couvrir aussi les moteurs de recherche.",
+     "Les députés des quatre partis ont exprimé leur soutien aux projets de loi S-209 et C-34, questionnant les témoins sur l'autoréglementation défaillante de l'industrie, l'efficacité de la vérification de l'âge et les lacunes entre les deux projets de loi concernant les médias sociaux et les moteurs de recherche."
+    ],
+    "pucesEn": [
+     "Charles André Villeneuve (testifying in personal capacity) testified that exposure to online pornography at age 10 shaped his perception of sexual relationships and created an addiction comparable to substance dependence, leading him to call for adoption of Bills S-209 and C-34 to restrict youth access.",
+     "Lloyd Richardson (Canadian Centre for Child Protection, Technology Director) stated that age verification using privacy-preserving technologies such as W3C verifiable credentials is a reasonable and proportionate measure, refuting industry arguments against its implementation.",
+     "Hennes Doltze (Ma Mawi Wi Chi Itata Centre Inc., Project Lead) explained that pornography changes youth attitudes toward sex and gender roles, the business model favours extreme content, and age verification combined with harmonized Bills S-209 and C-34 constitutes a recommended approach.",
+     "During article-by-article examination: no votes were held during the first part of the meeting devoted to testimony; questions and answers addressed access to pornography via Pornhub sites and social media, addiction, circumvention risks, and the need to also cover search engines.",
+     "Parliamentarians from all four parties expressed support for Bills S-209 and C-34, questioning witnesses on industry's failed self-regulation, age verification effectiveness, and gaps between the two bills regarding social media and search engines."
+    ],
+    "votes": [],
+    "aSuivre": "La réunion continue à huis clos pour régler des questions administratives; le Comité poursuivra son étude du projet de loi S-209 aux réunions subséquentes.",
+    "aSuivreEn": "The meeting continues in camera to address administrative matters; the Committee will continue its study of Bill S-209 at subsequent meetings."
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-12T17:01:22.946Z",
+   "rejets": 0
   },
   {
    "id": "JUST-45-1-48",
@@ -448,7 +684,9 @@
    "session": "45-1",
    "reunion": 46,
    "heures": "16 h 27 - 18 h 30 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/HESA/reunion-46/temoignages",
+   "mots": 19123,
+   "rejets": 1
   },
   {
    "id": "SECU-45-1-58",
@@ -464,7 +702,34 @@
    "session": "45-1",
    "reunion": 58,
    "heures": "17 h 52 - 18 h 45 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/SECU/reunion-58/temoignages",
+   "mots": 6481,
+   "resume": {
+    "puces": [
+     "Témoins du Service correctionnel du Canada, ministère de la Justice, ministère de la Sécurité publique et Commission des libérations conditionnelles du Canada ont présenté le projet de loi C-236 modifiant le Code criminel sur la dissimulation de dépouilles.",
+     "Amendement G-1 (Ramsay, Lib.) adopté : déplace la dissimulation d'un corps ou de restes humains du titre d'objectif de détermination de peine (art. 718) à celui de principe de détermination de peine (art. 718.2), ciblant l'acte de dissimulation plutôt que le refus de divulguer.",
+     "Amendement CPC-0.2 (Lloyd, PCC) rejeté : visait à harmoniser l'article 3 avec les modifications apportées par l'amendement G-1 concernant la dissimulation de restes.",
+     "Amendements CPC-1 et CPC-3 (Lloyd, PCC) rejetés : tentaient de clarifier que les juges ne pourraient pas imposer une période d'inadmissibilité à la libération conditionnelle plus courte que celle prévue par la loi.",
+     "Amendement CPC-2 (Lloyd, PCC) rejeté : visait à suspendre en appel l'ordonnance de prolongation de l'inadmissibilité à la libération conditionnelle pour protéger l'intégrité du processus.",
+     "Article 3 rejeté : aurait permis aux juges d'imposer une période d'inadmissibilité à la libération conditionnelle plus longue pour homicide involontaire coupable avec dissimulation de restes.",
+     "Amendements G-2 et G-3 (Ramsay, Lib.) adoptés : codifient l'obligation du Service correctionnel du Canada et de la Commission des libérations conditionnelles de considérer le refus de divulguer l'emplacement des restes comme principe directeur.",
+     "Article 6 rejeté ; articles 7 et 8 rejetés par vote nominal. Titre abrégé, préambule et titre adopté. Projet de loi modifié adopté et rapport ordonné à la Chambre."
+    ],
+    "pucesEn": [
+     "Witnesses from Correctional Service Canada, Department of Justice, Public Safety and Emergency Preparedness Canada, and Parole Commission of Canada presented Bill C-236 amending the Criminal Code on concealment of human remains.",
+     "Amendment G-1 (Ramsay, Lib.) adopted: moves concealment of a body or human remains from the purpose of sentencing (s. 718) to a principle of sentencing (s. 718.2), targeting the act of concealment rather than refusal to disclose.",
+     "Amendment CPC-0.2 (Lloyd, CPC) rejected: aimed to align article 3 with amendments made by amendment G-1 regarding concealment of remains.",
+     "Amendments CPC-1 and CPC-3 (Lloyd, CPC) rejected: attempted to clarify that judges could not impose a parole ineligibility period shorter than that prescribed by law.",
+     "Amendment CPC-2 (Lloyd, CPC) rejected: aimed to suspend on appeal the order extending parole ineligibility to protect the integrity of the appeals process.",
+     "Article 3 rejected: would have allowed judges to impose longer parole ineligibility periods for manslaughter with concealment of remains.",
+     "Amendments G-2 and G-3 (Ramsay, Lib.) adopted: codify the obligation of Correctional Service Canada and the Parole Commission of Canada to consider refusal to disclose the location of remains as a guiding principle.",
+     "Article 6 rejected; articles 7 and 8 rejected by recorded vote. Short title, preamble, and title adopted. Modified bill adopted and report ordered to the House."
+    ],
+    "votes": []
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-12T17:01:54.778Z",
+   "rejets": 0
   },
   {
    "id": "CHPC-45-1-55",
@@ -480,7 +745,9 @@
    "session": "45-1",
    "reunion": 55,
    "heures": "15 h 45 - 19 h 06 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/CHPC/reunion-55/temoignages",
+   "mots": 33717,
+   "rejets": 1
   },
   {
    "id": "HUMA-45-1-57",
@@ -496,7 +763,30 @@
    "session": "45-1",
    "reunion": 57,
    "heures": "11 h 02 - 13 h 07 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/HUMA/reunion-57/temoignages",
+   "mots": 18860,
+   "resume": {
+    "puces": [
+     "Sénatrice Julie Miville-Dechêne (Québec, GPS) a présenté le projet de loi S-209 limitant l'accès en ligne des jeunes au matériel pornographique. Elle demande une vérification de l'âge efficace pour les sites pornographiques commerciaux. Elle a amélioré le projet de loi depuis 2020 suite à critiques, en resserrant la définition du matériel pornographique et en renforçant les protections de la vie privée à l'article 12.",
+     "Rosemarie Falk (Battlefords—Lloydminster—Meadow Lake, PCC) a accepté de parrainer le projet de loi S-209 à la Chambre. Elle affirme que le projet de loi C-34 du gouvernement ne couvre pas toute la pornographie commerciale et propose des mesures moins protectrices que le S-209. Elle demande une adoption du S-209 malgré les deux projets de loi en étude.",
+     "Tracy Vaillancourt, professeure à l'Université d'Ottawa, confirme que l'exposition à la pornographie nuit au développement des enfants. Elle appuie le S-209 car il responsabilise les organisations, non les parents ni les enfants. Elle note une omission : le projet de loi ne couvre que le contenu visuel, pas le texte ou l'audio.",
+     "Services Aylo (Matt Kilicci et Alexzandra Kekesi) appuient la vérification de l'âge mais proposent une alternative : activer des protections intégrées aux appareils Google, Apple et Microsoft plutôt que d'obliger chaque site Web à vérifier l'âge. Ils affirment que la vérification de l'âge par les sites a échoué ailleurs.",
+     "Arnold Viersen (Peace River—Westlock, PCC) a questionnéé Aylo sur ses 27 poursuites depuis 2020, incluant un accord de 120 millions de dollars, un accord de poursuite différée pour traite sexuelle et des mesures coercitives de la Federal Trade Commission. Il reproche à l'entreprise de demander aux fabricants d'appareils de faire ce qu'elle devrait faire elle-même."
+    ],
+    "pucesEn": [
+     "Senator Julie Miville-Dechêne (Quebec, GPS) presented Bill S-209 limiting young people's online access to pornographic material. She calls for effective age verification for commercial pornography sites. She improved the bill since 2020 following criticism by narrowing the definition of pornographic material and strengthening privacy protections under section 12.",
+     "Rosemarie Falk (Battlefords—Lloydminster—Meadow Lake, CPC) agreed to sponsor Bill S-209 in the House. She argues that the government's Bill C-34 does not cover all commercial pornography and proposes less protective measures than S-209. She requests adoption of S-209 despite two bills under study.",
+     "Tracy Vaillancourt, professor at the University of Ottawa, confirms that exposure to pornography harms child development. She supports S-209 because it holds organizations accountable, not parents or children. She notes an omission: the bill covers only visual content, not text or audio.",
+     "Aylo Services (Matt Kilicci and Alexzandra Kekesi) support age verification but propose an alternative: activating protections built into Google, Apple and Microsoft devices rather than requiring every website to verify age. They claim age verification by sites has failed elsewhere.",
+     "Arnold Viersen (Peace River—Westlock, CPC) questioned Aylo about its 27 lawsuits since 2020, including a 120 million dollar settlement, a deferred prosecution agreement for sex trafficking and coercive Federal Trade Commission action. He faults the company for asking device makers to do what it should do itself."
+    ],
+    "votes": [],
+    "aSuivre": "L'examen du projet de loi S-209 article par article reprendra jeudi.",
+    "aSuivreEn": "Article-by-article examination of Bill S-209 will resume on Thursday."
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-12T17:02:08.522Z",
+   "rejets": 0
   },
   {
    "id": "INAN-45-1-49",
@@ -514,7 +804,30 @@
    "session": "45-1",
    "reunion": 49,
    "heures": "15 h 45 - 17 h 31 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/INAN/reunion-49/temoignages",
+   "mots": 15632,
+   "resume": {
+    "puces": [
+     "Cheffe nationale Cindy Woodhouse Nepinak (Assemblée des Premières Nations) demande reconnaissance du droit à l'eau propre, compétence des Premières Nations sur les sources d'eau hors réserve, financement adéquat et prévisible, et protection en matière de responsabilité.",
+     "Dre Courtney Howard (Association médicale canadienne) partage quatre préoccupations: absence de reconnaissance expresse du droit fondamental à l'eau, limitation aux terres de réserve, absence de définition de l'élaboration conjointe, absence de protection des sources d'eau en amont.",
+     "Zawad Abedin (Première Nation de Lheidli T'enneh) demande financement fondé sur coûts réels documentés, clarification du cadre en article 27 avec prise en compte obligatoire des réparations et remplacements, et zones de protection délimitées selon origine réelle de l'eau.",
+     "Cheffe Sherri-Lyn Hill (Six Nations de la rivière Grand) demande reconnaissance de l'eau comme droit de la personne, normes d'accès égales aux municipalités, financement sans plafond couvrant tous les coûts réels, et reconnaissance des obligations du Canada.",
+     "Grand chef Jerry Daniels (Southern Chiefs' Organization) demande reconnaissance expresse que l'accès à l'eau propre est un droit de la personne, abandon de la « réalisation progressive », et rôle explicite des femmes des Premières Nations dans la commission des eaux."
+    ],
+    "pucesEn": [
+     "Chief National Cindy Woodhouse Nepinak (Assembly of First Nations) requests recognition of the right to clean water, First Nations jurisdiction over off-reserve water sources, adequate and predictable funding, and liability protection.",
+     "Dr. Courtney Howard (Canadian Medical Association) shares four concerns: absence of express recognition of fundamental right to water, limitation to reserve lands, absence of definition of joint development, absence of upstream water source protection.",
+     "Zawad Abedin (Lheidli T'enneh First Nation) requests funding based on documented real costs, clarification of section 27 framework with mandatory consideration of repairs and replacements, and protection zones delimited by actual water source origin.",
+     "Chief Sherri-Lyn Hill (Six Nations of the Grand River) requests recognition of water as a human right, access standards equal to municipalities, uncapped funding covering all real costs, and recognition of Canada's obligations.",
+     "Grand Chief Jerry Daniels (Southern Chiefs' Organization) requests express recognition that access to clean water is a human right, abandonment of 'progressive realization,' and explicit role for First Nations women in water commission."
+    ],
+    "votes": [],
+    "aSuivre": "Le Comité poursuit son étude du projet de loi C-37 article par article.",
+    "aSuivreEn": "The Committee continues its study of Bill C-37 clause by clause."
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-12T17:02:19.634Z",
+   "rejets": 0
   },
   {
    "id": "CC-2026-11-23",
@@ -546,7 +859,30 @@
    "session": "45-1",
    "reunion": 47,
    "heures": "15 h 37 - 17 h 40 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/JUST/reunion-47/temoignages",
+   "mots": 16845,
+   "resume": {
+    "puces": [
+     "Dre Catherine Ferrier (médecin gériatrique) recommande de retirer les demandes anticipées d'AMM du projet de loi C-41. Elle soutient que le consentement n'est jamais éclairé puisque le patient ignore son état futur, les souffrances réelles et les options disponibles; aucun amendement ne peut rendre cette mesure sûre pour les personnes atteintes de démence.",
+     "Melissa Prokopy (OHA) et Dr Sanjeev Sockalingam (CAMH) appuient l'exclusion de l'AMM quand la maladie mentale est le seul problème médical. Ils soulèvent trois enjeux: l'accès limité aux soins de santé mentale, les inégalités systémiques d'accès, et l'absence de critères fondés sur des données probantes pour déterminer si une maladie mentale est irrémédiable.",
+     "Gabrielle Lalonde-LeBlond (chercheure) présente des données qualitatives québécoises: les demandeurs veulent éviter une trajectoire difficile; les familles se sentent mal préparées; les professionnels soulignent la charge de travail lourde et la pression sur les familles; l'évaluation soulève des ambivalences quant à l'implication des cliniciens.",
+     "Dr Mathieu Moreau (médecin en soins palliatifs, Québec) recommande de ne pas lier les manifestations cliniques à la souffrance dans la demande anticipée, de retirer le délai de 30 jours en cas de doute, et de maintenir l'évaluation continue de la souffrance au moment de l'intervention comme critère central de protection.",
+     "Dr Alain Naud (médecin en soins palliatifs, Québec) administre actuellement l'AMM sur demande anticipée au Québec. Il affirme que le consentement est éclairé si la personne est apte au moment de la demande; il accompagne les patients sur plusieurs rencontres; aucun dérapage n'a eu lieu au Québec depuis 11 ans pour les demandes contemporaines."
+    ],
+    "pucesEn": [
+     "Dr. Catherine Ferrier (geriatric physician) recommends removing advance requests for MAiD from Bill C-41. She argues that consent can never be informed because the patient does not know their future condition, actual suffering, and available options; no amendment can make this measure safe for people with dementia.",
+     "Melissa Prokopy (OHA) and Dr. Sanjeev Sockalingam (CAMH) support excluding MAiD when mental illness is the sole medical problem. They raise three concerns: limited access to mental health care, systemic access inequalities, and the absence of evidence-based criteria to determine if mental illness is irremediable.",
+     "Gabrielle Lalonde-LeBlond (researcher) presents qualitative Quebec data: requesters want to avoid a difficult trajectory; families feel ill-prepared; professionals emphasize heavy workload and pressure on families; evaluation raises ambivalence about clinician involvement.",
+     "Dr. Mathieu Moreau (palliative care physician, Quebec) recommends not linking clinical manifestations to suffering in the advance request, removing the 30-day delay in case of doubt, and maintaining continuous suffering evaluation at the time of intervention as the central protection criterion.",
+     "Dr. Alain Naud (palliative care physician, Quebec) currently administers MAiD on advance requests in Quebec. He argues consent is informed if the person is capable at the time of the request; he accompanies patients over multiple meetings; no breaches have occurred in Quebec over 11 years for contemporaneous requests."
+    ],
+    "votes": [],
+    "aSuivre": "La deuxième heure d'audiences s'est poursuivie avec les séries de questions des députés aux quatre témoins. Les délibérations doivent reprendre à la prochaine réunion du comité.",
+    "aSuivreEn": "The second hour of hearings continued with question periods from members to the four witnesses. Committee deliberations are to resume at the next meeting."
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-12T17:02:50.976Z",
+   "rejets": 0
   },
   {
    "id": "CC-2026-11-20",
