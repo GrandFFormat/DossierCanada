@@ -248,7 +248,7 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
       </div>
       <div class="filter-group">
         <button class="filter-hamburger" id="stepFilterBtn" onclick="toggleFilterPanel('step')" aria-expanded="false">☰ <span data-i18n="filter.etapes">Chamber</span></button>
-        <div class="step-filters" id="stepFilters"><!--ssr--><span class="step-chip " onclick="setBillsStepFilter('commons')">House of Commons</span><span class="step-chip " onclick="setBillsStepFilter('senate')">Senate</span><span class="step-chip lob-chip " onclick="setBillsLobbyFilter()" title="Bills with communications reported to the Commissioner of Lobbying">Lobbying <b>52</b></span><span class="step-chip om-chip " onclick="setBillsOmnibusFilter()" title="Bills that change several different acts at once, one per part">Omnibus <b>17</b></span><span class="step-chip pop-chip " onclick="toggleBillsPopular()" title="Sorted by number of explanation requests from citizens">🚀 Most popular</span><!--/ssr--></div>
+        <div class="step-filters" id="stepFilters"><!--ssr--><span class="step-chip " onclick="setBillsStepFilter('commons')">House of Commons</span><span class="step-chip " onclick="setBillsStepFilter('senate')">Senate</span><span class="step-chip lob-chip " onclick="setBillsLobbyFilter()" title="Bills with communications reported to the Commissioner of Lobbying">Lobbying <b>54</b></span><span class="step-chip om-chip " onclick="setBillsOmnibusFilter()" title="Bills that change several different acts at once, one per part">Omnibus <b>17</b></span><span class="step-chip pop-chip " onclick="toggleBillsPopular()" title="Sorted by number of explanation requests from citizens">🚀 Most popular</span><!--/ssr--></div>
       </div>
     </div>
     <p class="tous-votes" id="lienTousVotes"><a data-view="votes" href="/en/votes" data-i18n="projets.tousvotes">All recorded votes, motions included →</a></p>
@@ -259,7 +259,7 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
       <span class="ab-title">An Act to enact the Protecting Privacy and Consumer Data Act, to amend the Personal Information Protection and Electronic Documents Act and to make amendments to other Acts</span>
       
       
-      <span class="ab-lob" title="7 reported lobbying communications">7</span>
+      <span class="ab-lob" title="15 reported lobbying communications">15</span>
       <span class="depute-party" style="background:#D71920; color:#fff">LPC</span>
       <span class="status-pill status-encours">In progress</span>
       <span class="ab-caret">▾</span>
@@ -299,14 +299,46 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
         <div class="lob" id="lob-14182080" onclick="toggleLobbying(this, event)">
     <div class="lob-head">
       <span class="lob-title">Registered lobbying</span>
-      <span class="lob-count">7 communications · 5 organizations</span>
-      <span class="lob-asof">as of Nov 16, 2026</span>
-      <span class="lob-toggle">the 7 most recent +</span>
+      <span class="lob-count">15 communications · 6 organizations</span>
+      <span class="lob-asof">as of Dec 7, 2026</span>
+      <span class="lob-toggle">the 10 most recent +</span>
     </div>
-    <div class="lob-orgs"><span class="lob-org">Google Canada Corporation<b>3</b></span><span class="lob-org">LinkedIn Technology Canada Inc.<b>1</b></span><span class="lob-org">Netflix Services Canada ULC<b>1</b></span><span class="lob-org">Kyndryl Canada Limited<b>1</b></span><span class="lob-org">Lyft Canada Inc.<b>1</b></span></div>
+    <div class="lob-orgs"><span class="lob-org">Google Canada Corporation<b>9</b></span><span class="lob-org">Internet Works<b>2</b></span><span class="lob-org">LinkedIn Technology Canada Inc.<b>1</b></span><span class="lob-org">Netflix Services Canada ULC<b>1</b></span><span class="lob-org">Kyndryl Canada Limited<b>1</b></span></div>
     <div class="lob-body">
-      
-      <a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=702122" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+      <div class="lob-orgs" style="margin:0 0 10px;"><span class="lob-org">Lyft Canada Inc.<b>1</b></span></div>
+      <a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=713517" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+      <div class="lob-when">2026-11-19 · House of Commons</div>
+      <div class="lob-who">Internet Works</div>
+      <div class="lob-met">Met with : Fares Al Soud — Member of Parliament</div>
+    </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=713432" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+      <div class="lob-when">2026-11-19 · Innovation, Science and Economic Development Canada (ISED)</div>
+      <div class="lob-who">Internet Works</div>
+      <div class="lob-met">Met with : Simon Wood — Senior Parliamentary Affairs Advisor · Benjamin Ebadi — Regional Advisor (West and North)</div>
+    </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=712712" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+      <div class="lob-when">2026-10-23 · Innovation, Science and Economic Development Canada (ISED)</div>
+      <div class="lob-who">Google Canada Corporation</div>
+      <div class="lob-met">Met with : Anushka Kurian — Director of Policy</div>
+    </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=712709" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+      <div class="lob-when">2026-10-21 · House of Commons</div>
+      <div class="lob-who">Google Canada Corporation</div>
+      <div class="lob-met">Met with : Adam Chambers — Member of Parliament</div>
+    </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=712706" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+      <div class="lob-when">2026-10-20 · House of Commons</div>
+      <div class="lob-who">Google Canada Corporation</div>
+      <div class="lob-met">Met with : Chris Bittle — Member of Parliament</div>
+    </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=712696" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+      <div class="lob-when">2026-10-20 · Innovation, Science and Economic Development Canada (ISED)</div>
+      <div class="lob-who">Google Canada Corporation</div>
+      <div class="lob-met">Met with : Alexandra Dostal — Senior Assistant Deputy Minister · Etienne-Rene Massie — Assistant Deputy Minister</div>
+    </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=712694" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+      <div class="lob-when">2026-10-20 · House of Commons</div>
+      <div class="lob-who">Google Canada Corporation</div>
+      <div class="lob-met">Met with : Dave Epp — Member of Parliament</div>
+    </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=712687" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+      <div class="lob-when">2026-10-20 · House of Commons</div>
+      <div class="lob-who">Google Canada Corporation</div>
+      <div class="lob-met">Met with : Terry Dowdall — Member of Parliament</div>
+    </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=702122" target="_blank" rel="noopener" onclick="event.stopPropagation()">
       <div class="lob-when">2026-09-23 · Innovation, Science and Economic Development Canada (ISED)</div>
       <div class="lob-who">LinkedIn Technology Canada Inc.</div>
       <div class="lob-met">Met with : Anushka Kurian — Director of Policy · Simon Wood — Senior Parliamentary Affairs Advisor</div>
@@ -314,28 +346,8 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
       <div class="lob-when">2026-09-02 · Innovation, Science and Economic Development Canada (ISED)</div>
       <div class="lob-who">Lyft Canada Inc.</div>
       <div class="lob-met">Met with : Simon Wood — Senior Parlementary Affairs Advisor</div>
-    </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=701348" target="_blank" rel="noopener" onclick="event.stopPropagation()">
-      <div class="lob-when">2026-08-25 · Innovation, Science and Economic Development Canada (ISED)</div>
-      <div class="lob-who">Google Canada Corporation</div>
-      <div class="lob-met">Met with : Anushka Kurian — Director of Policy · Simon Wood — Senior Parliamentary Affairs Advisor</div>
-    </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=700882" target="_blank" rel="noopener" onclick="event.stopPropagation()">
-      <div class="lob-when">2026-08-24 · Finance Canada (FIN)</div>
-      <div class="lob-who">Kyndryl Canada Limited</div>
-      <div class="lob-met">Met with : Jeffrey Li — Deputy Director of Policy, Ministers Office</div>
-    </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=701092" target="_blank" rel="noopener" onclick="event.stopPropagation()">
-      <div class="lob-when">2026-08-17 · Innovation, Science and Economic Development Canada (ISED)</div>
-      <div class="lob-who">Netflix Services Canada ULC</div>
-      <div class="lob-met">Met with : Simon Wood — Senior Parlementary Affairs Advisor</div>
-    </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=701315" target="_blank" rel="noopener" onclick="event.stopPropagation()">
-      <div class="lob-when">2026-08-06 · Innovation, Science and Economic Development Canada (ISED)</div>
-      <div class="lob-who">Google Canada Corporation</div>
-      <div class="lob-met">Met with : Anushka Kurian — Director of Policy · Simon Wood — Senior Parliamentary Affairs Advisor</div>
-    </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=698174" target="_blank" rel="noopener" onclick="event.stopPropagation()">
-      <div class="lob-when">2026-07-09 · Innovation, Science and Economic Development Canada (ISED)</div>
-      <div class="lob-who">Google Canada Corporation</div>
-      <div class="lob-met">Met with : Anushka Kurian — Director of Policy · Simon Wood — Senior Parliamentary Affairs Advisor</div>
     </a>
-      <p class="lob-note">Communications reported to the Office of the Commissioner of Lobbying that name this bill. Lobbying is a lawful, publicly registered activity — this count is a fact, not a verdict. Only communications whose description names both the bill number and its title are counted, so the real total may be higher. Registry archive read on November 16, 2026; the Commissioner republishes it about monthly, and we refresh it by hand.</p>
+      <p class="lob-note">Communications reported to the Office of the Commissioner of Lobbying that name this bill. Lobbying is a lawful, publicly registered activity — this count is a fact, not a verdict. Only communications whose description names both the bill number and its title are counted, so the real total may be higher. Registry archive read on December 7, 2026; the Commissioner republishes it about monthly, and we refresh it by hand.</p>
     </div>
   </div>
       </div>

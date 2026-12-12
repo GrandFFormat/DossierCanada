@@ -3,14 +3,1267 @@
   "sourceUrl": "https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=",
   "session": "45-1",
   "sessionStart": "2025-05-26",
-  "scrapedAt": "2026-11-16T11:01:59.000Z",
-  "parsedAt": "2026-11-20T16:43:16.762Z",
-  "archiveLastModified": "Mon, 16 Nov 2026 11:01:59 GMT",
-  "billsWithLobbying": 52,
+  "scrapedAt": "2026-12-07T11:10:55.000Z",
+  "parsedAt": "2026-12-12T01:01:34.850Z",
+  "archiveLastModified": "Mon, 07 Dec 2026 11:10:55 GMT",
+  "billsWithLobbying": 54,
   "bills": {
+    "C-5": {
+      "total": 160,
+      "orgTotal": 25,
+      "orgs": [
+        {
+          "name": {
+            "en": "Canadian Association of Petroleum Producers",
+            "fr": "Association Canadienne des Producteurs Pétroliers"
+          },
+          "n": 35
+        },
+        {
+          "name": {
+            "en": "Food and Beverage Canada",
+            "fr": "Aliment et boissons Canada"
+          },
+          "n": 22
+        },
+        {
+          "name": {
+            "en": "Canadian Produce Marketing Association",
+            "fr": "Association canadienne de la distribution de fruits et légumes"
+          },
+          "n": 18
+        },
+        {
+          "name": {
+            "en": "Canadian Parks and Wilderness Society",
+            "fr": "Société pour la nature et les parcs du Canada"
+          },
+          "n": 15
+        },
+        {
+          "name": "Canada's Building Trade Unions",
+          "n": 8
+        },
+        {
+          "name": "Treaty 8 First Nations of Alberta",
+          "n": 7
+        },
+        {
+          "name": "Environmental Defence Canada",
+          "n": 7
+        },
+        {
+          "name": "Confederacy of Treaty Six First Nations",
+          "n": 6
+        },
+        {
+          "name": "Oil Sands Alliance Inc. (formerly Pathways Alliance Inc.)",
+          "n": 5
+        },
+        {
+          "name": "Kee Tas Kee Now Tribal Council",
+          "n": 5
+        },
+        {
+          "name": {
+            "en": "Quebec Environmental Law Centre",
+            "fr": "Centre québécois du droit de l'environnement"
+          },
+          "n": 4
+        },
+        {
+          "name": "Mushkegowuk Council",
+          "n": 4
+        },
+        {
+          "name": "Canadian Association of Energy Contractors",
+          "n": 4
+        },
+        {
+          "name": {
+            "en": "Canadian Women's Chamber of Commerce",
+            "fr": "Chambre de commerce des Femmes Canadiennes"
+          },
+          "n": 3
+        },
+        {
+          "name": "Chiefs of Ontario",
+          "n": 3
+        },
+        {
+          "name": "Ecojustice Canada",
+          "n": 2
+        },
+        {
+          "name": "GREENPEACE CANADA",
+          "n": 2
+        },
+        {
+          "name": "Sturgeon Lake Cree Nation",
+          "n": 2
+        },
+        {
+          "name": "Epekwitk Assembly of Councils Inc. (L'nuey)",
+          "n": 2
+        },
+        {
+          "name": {
+            "en": "NWT and Nunavut Chamber of Mines",
+            "fr": "Association miniere des Territoires du Nord-Ouest et du Nunavut"
+          },
+          "n": 1
+        },
+        {
+          "name": {
+            "en": "Food, Health & Consumer Products of Canada",
+            "fr": "Produits alimentaires, de santé et de consommation du Canada"
+          },
+          "n": 1
+        },
+        {
+          "name": {
+            "en": "Canadian Institute of Quantity Surveyors",
+            "fr": "Institut canadien des économistes en construction"
+          },
+          "n": 1
+        },
+        {
+          "name": "Ashini Consultants",
+          "n": 1
+        },
+        {
+          "name": {
+            "en": "David Suzuki Foundation",
+            "fr": "Fondation David Suzuki"
+          },
+          "n": 1
+        },
+        {
+          "name": "Association of Home Appliance Manufacturers",
+          "n": 1
+        }
+      ],
+      "recent": [
+        {
+          "comlogId": "715116",
+          "date": "2026-11-17",
+          "org": {
+            "en": "NWT and Nunavut Chamber of Mines",
+            "fr": "Association miniere des Territoires du Nord-Ouest et du Nunavut"
+          },
+          "dpoh": [
+            {
+              "name": "Pat Duncan",
+              "title": "Senator",
+              "institution": "Senate of Canada"
+            }
+          ]
+        },
+        {
+          "comlogId": "712861",
+          "date": "2026-10-22",
+          "org": "Canada's Building Trade Unions",
+          "dpoh": [
+            {
+              "name": "Miles Wu",
+              "title": "Senior Policy Advisor to the Minister of Jobs and Families",
+              "institution": "Employment and Social Development Canada (ESDC)"
+            }
+          ]
+        },
+        {
+          "comlogId": "706292",
+          "date": "2026-09-15",
+          "org": {
+            "en": "Canadian Parks and Wilderness Society",
+            "fr": "Société pour la nature et les parcs du Canada"
+          },
+          "dpoh": [
+            {
+              "name": "Julia Lisztwan",
+              "title": "Senior Policy Advisor",
+              "institution": "Prime Minister's Office (PMO)"
+            }
+          ]
+        },
+        {
+          "comlogId": "697937",
+          "date": "2026-08-12",
+          "org": "Canada's Building Trade Unions",
+          "dpoh": [
+            {
+              "name": "Keiran Gibbs",
+              "title": "Chief of Staff to the Minister",
+              "institution": "Employment and Social Development Canada (ESDC)"
+            },
+            {
+              "name": "Miles Wu",
+              "title": "Senior Policy Advisor to the Minister of Jobs and Families",
+              "institution": "Employment and Social Development Canada (ESDC)"
+            },
+            {
+              "name": "Sebastian Clarke",
+              "title": "Director",
+              "institution": "Employment and Social Development Canada (ESDC)"
+            }
+          ]
+        },
+        {
+          "comlogId": "697935",
+          "date": "2026-08-12",
+          "org": "Canada's Building Trade Unions",
+          "dpoh": [
+            {
+              "name": "Paul Moen",
+              "title": "Chief of Staff",
+              "institution": "Innovation, Science and Economic Development Canada (ISED)"
+            }
+          ]
+        },
+        {
+          "comlogId": "699077",
+          "date": "2026-08-07",
+          "org": {
+            "en": "Quebec Environmental Law Centre",
+            "fr": "Centre québécois du droit de l'environnement"
+          },
+          "dpoh": [
+            {
+              "name": "Patrick Bonin",
+              "title": "Député",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "698538",
+          "date": "2026-07-28",
+          "org": {
+            "en": "Canadian Women's Chamber of Commerce",
+            "fr": "Chambre de commerce des Femmes Canadiennes"
+          },
+          "dpoh": [
+            {
+              "name": "Alana Powell",
+              "title": "Senior Policy Advisor",
+              "institution": "Employment and Social Development Canada (ESDC)"
+            }
+          ]
+        },
+        {
+          "comlogId": "698076",
+          "date": "2026-07-22",
+          "org": "Oil Sands Alliance Inc. (formerly Pathways Alliance Inc.)",
+          "dpoh": [
+            {
+              "name": "Nasser Haidar",
+              "title": "Senior Policy Advisor",
+              "institution": "Privy Council Office (PCO)"
+            },
+            {
+              "name": "Galen Richardson",
+              "title": "Director of Stakeholder Relations",
+              "institution": "Privy Council Office (PCO)"
+            }
+          ]
+        },
+        {
+          "comlogId": "698535",
+          "date": "2026-07-08",
+          "org": {
+            "en": "Canadian Women's Chamber of Commerce",
+            "fr": "Chambre de commerce des Femmes Canadiennes"
+          },
+          "dpoh": [
+            {
+              "name": "Alana Powell",
+              "title": "Senior Policy Advisor",
+              "institution": "Employment and Social Development Canada (ESDC)"
+            }
+          ]
+        },
+        {
+          "comlogId": "695634",
+          "date": "2026-07-08",
+          "org": "Canada's Building Trade Unions",
+          "dpoh": [
+            {
+              "name": "Paul Thompson",
+              "title": "Deputy Minister",
+              "institution": "Employment and Social Development Canada (ESDC)"
+            },
+            {
+              "name": "Michael MacPhee",
+              "title": "Assistant Deputy Minister",
+              "institution": "Employment and Social Development Canada (ESDC)"
+            }
+          ]
+        }
+      ]
+    },
+    "S-233": {
+      "total": 5,
+      "orgTotal": 1,
+      "orgs": [
+        {
+          "name": "CANADIAN NURSES ASSOCIATION/ASSOCIATION DES INFIRMIERES ET INFIRMIERS DU CANADA(CNA)",
+          "n": 5
+        }
+      ],
+      "recent": [
+        {
+          "comlogId": "715041",
+          "date": "2026-11-24",
+          "org": "CANADIAN NURSES ASSOCIATION/ASSOCIATION DES INFIRMIERES ET INFIRMIERS DU CANADA(CNA)",
+          "dpoh": [
+            {
+              "name": "Matt Strauss",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "715036",
+          "date": "2026-11-24",
+          "org": "CANADIAN NURSES ASSOCIATION/ASSOCIATION DES INFIRMIERES ET INFIRMIERS DU CANADA(CNA)",
+          "dpoh": [
+            {
+              "name": "Raquel Dancho",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "694971",
+          "date": "2026-07-14",
+          "org": "CANADIAN NURSES ASSOCIATION/ASSOCIATION DES INFIRMIERES ET INFIRMIERS DU CANADA(CNA)",
+          "dpoh": [
+            {
+              "name": "Raquel Dancho",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "662485",
+          "date": "2025-12-09",
+          "org": "CANADIAN NURSES ASSOCIATION/ASSOCIATION DES INFIRMIERES ET INFIRMIERS DU CANADA(CNA)",
+          "dpoh": [
+            {
+              "name": "Roy Karam",
+              "title": "Senior Policy Advisor",
+              "institution": "Health Canada (HC)"
+            }
+          ]
+        },
+        {
+          "comlogId": "662483",
+          "date": "2025-12-09",
+          "org": "CANADIAN NURSES ASSOCIATION/ASSOCIATION DES INFIRMIERES ET INFIRMIERS DU CANADA(CNA)",
+          "dpoh": [
+            {
+              "name": "Todd Doherty",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            },
+            {
+              "name": "Dan Mazier",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        }
+      ]
+    },
+    "S-238": {
+      "total": 28,
+      "orgTotal": 3,
+      "orgs": [
+        {
+          "name": {
+            "en": "Citizens' Climate Lobby Canada",
+            "fr": "Le Lobby Climatique des Citoyens du Canada"
+          },
+          "n": 18
+        },
+        {
+          "name": "Saskatchewan Association of Rural Municipalities",
+          "n": 9
+        },
+        {
+          "name": {
+            "en": "Canadian Association of Petroleum Producers",
+            "fr": "Association Canadienne des Producteurs Pétroliers"
+          },
+          "n": 1
+        }
+      ],
+      "recent": [
+        {
+          "comlogId": "714923",
+          "date": "2026-11-25",
+          "org": {
+            "en": "Citizens' Climate Lobby Canada",
+            "fr": "Le Lobby Climatique des Citoyens du Canada"
+          },
+          "dpoh": [
+            {
+              "name": "Mary Coyle",
+              "title": "Senator",
+              "institution": "Senate of Canada"
+            },
+            {
+              "name": "Megan Trower",
+              "title": "Special Assistant to Senator Mary Coyle",
+              "institution": "Senate of Canada"
+            },
+            {
+              "name": "Sarah Thomas",
+              "title": "Director of Parliamentary Affairs for Senator Mary Coyle",
+              "institution": "Senate of Canada"
+            }
+          ]
+        },
+        {
+          "comlogId": "714922",
+          "date": "2026-11-25",
+          "org": {
+            "en": "Citizens' Climate Lobby Canada",
+            "fr": "Le Lobby Climatique des Citoyens du Canada"
+          },
+          "dpoh": [
+            {
+              "name": "Pat Duncan",
+              "title": "Senator",
+              "institution": "Senate of Canada"
+            }
+          ]
+        },
+        {
+          "comlogId": "714918",
+          "date": "2026-11-24",
+          "org": {
+            "en": "Citizens' Climate Lobby Canada",
+            "fr": "Le Lobby Climatique des Citoyens du Canada"
+          },
+          "dpoh": [
+            {
+              "name": "Christine Sentongo-Andersen",
+              "title": "Director of Parliamentary Affairs for Senator Dawn Anderson",
+              "institution": "Senate of Canada"
+            }
+          ]
+        },
+        {
+          "comlogId": "714929",
+          "date": "2026-11-04",
+          "org": {
+            "en": "Citizens' Climate Lobby Canada",
+            "fr": "Le Lobby Climatique des Citoyens du Canada"
+          },
+          "dpoh": [
+            {
+              "name": "Arielle Kayabaga",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            },
+            {
+              "name": "Peter Fragiskatos",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "709897",
+          "date": "2026-10-15",
+          "org": {
+            "en": "Citizens' Climate Lobby Canada",
+            "fr": "Le Lobby Climatique des Citoyens du Canada"
+          },
+          "dpoh": [
+            {
+              "name": "Daryl Fridhandler",
+              "title": "Senator",
+              "institution": "Senate of Canada"
+            },
+            {
+              "name": "Patti LaBoucane-Benson",
+              "title": "Senator",
+              "institution": "Senate of Canada"
+            },
+            {
+              "name": "Paula Simons",
+              "title": "Senator",
+              "institution": "Senate of Canada"
+            }
+          ]
+        },
+        {
+          "comlogId": "691368",
+          "date": "2026-06-03",
+          "org": {
+            "en": "Citizens' Climate Lobby Canada",
+            "fr": "Le Lobby Climatique des Citoyens du Canada"
+          },
+          "dpoh": [
+            {
+              "name": "David M. Wells",
+              "title": "Senator",
+              "institution": "Senate of Canada"
+            }
+          ]
+        },
+        {
+          "comlogId": "691367",
+          "date": "2026-06-03",
+          "org": {
+            "en": "Citizens' Climate Lobby Canada",
+            "fr": "Le Lobby Climatique des Citoyens du Canada"
+          },
+          "dpoh": [
+            {
+              "name": "Yuen Pau Woo",
+              "title": "Senator",
+              "institution": "Senate of Canada"
+            }
+          ]
+        },
+        {
+          "comlogId": "691359",
+          "date": "2026-06-02",
+          "org": {
+            "en": "Citizens' Climate Lobby Canada",
+            "fr": "Le Lobby Climatique des Citoyens du Canada"
+          },
+          "dpoh": [
+            {
+              "name": "Adam Van Koeverden",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            },
+            {
+              "name": "Kristina Tesser Derksen",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "691357",
+          "date": "2026-06-02",
+          "org": {
+            "en": "Citizens' Climate Lobby Canada",
+            "fr": "Le Lobby Climatique des Citoyens du Canada"
+          },
+          "dpoh": [
+            {
+              "name": "Salma Zahid",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "680697",
+          "date": "2026-04-28",
+          "org": {
+            "en": "Citizens' Climate Lobby Canada",
+            "fr": "Le Lobby Climatique des Citoyens du Canada"
+          },
+          "dpoh": [
+            {
+              "name": "Clément Gignac",
+              "title": "Senator",
+              "institution": "Senate of Canada"
+            },
+            {
+              "name": "Toni Varone",
+              "title": "Senator",
+              "institution": "Senate of Canada"
+            },
+            {
+              "name": "Pierre Dalphond",
+              "title": "Senator",
+              "institution": "Senate of Canada"
+            }
+          ]
+        }
+      ]
+    },
+    "C-12": {
+      "total": 64,
+      "orgTotal": 9,
+      "orgs": [
+        {
+          "name": "Buffalo and Fort Erie Public Bridge Authority",
+          "n": 18
+        },
+        {
+          "name": {
+            "en": "Canadian Civil Liberties Association",
+            "fr": "Association Canadienne Des Libertes Civiles"
+          },
+          "n": 14
+        },
+        {
+          "name": {
+            "en": "The Refugee Centre",
+            "fr": "Le Centre de réfugiés"
+          },
+          "n": 9
+        },
+        {
+          "name": "WoodGreen Community Services",
+          "n": 7
+        },
+        {
+          "name": {
+            "en": "Canadian Council for Refugees",
+            "fr": "Conseil canadien pour les réfugiés"
+          },
+          "n": 5
+        },
+        {
+          "name": "Canadian Gaming Association (CGA)",
+          "n": 4
+        },
+        {
+          "name": {
+            "en": "Canadian Centre for Child Protection Inc.",
+            "fr": "Centre canadien de protection de lenfance inc."
+          },
+          "n": 4
+        },
+        {
+          "name": {
+            "en": "International Civil Liberties Monitoring Group",
+            "fr": "Coalition pour la surveillance internationale des libertés civiles"
+          },
+          "n": 2
+        },
+        {
+          "name": {
+            "en": "Women's Legal Education and Action Fund",
+            "fr": "Fonds d'action et d'éducation juridiques pour les femmes (FAEJ)"
+          },
+          "n": 1
+        }
+      ],
+      "recent": [
+        {
+          "comlogId": "714647",
+          "date": "2026-11-30",
+          "org": "Buffalo and Fort Erie Public Bridge Authority",
+          "dpoh": [
+            {
+              "name": "Nina Sartor",
+              "title": "Policy Advisor",
+              "institution": "Public Safety Canada (PS)"
+            }
+          ]
+        },
+        {
+          "comlogId": "708769",
+          "date": "2026-10-27",
+          "org": {
+            "en": "Canadian Civil Liberties Association",
+            "fr": "Association Canadienne Des Libertes Civiles"
+          },
+          "dpoh": [
+            {
+              "name": "Emily Grant",
+              "title": "Director of Parliamentary Affairs",
+              "institution": "Senate of Canada"
+            },
+            {
+              "name": "Andrew Osborne",
+              "title": "Parliamentary Research Assistant",
+              "institution": "Senate of Canada"
+            }
+          ]
+        },
+        {
+          "comlogId": "712164",
+          "date": "2026-10-16",
+          "org": "Buffalo and Fort Erie Public Bridge Authority",
+          "dpoh": [
+            {
+              "name": "Galen Richardson",
+              "title": "Director of Stakeholder Relations",
+              "institution": "Privy Council Office (PCO)"
+            },
+            {
+              "name": "Miro Froehlich",
+              "title": "Director of Policy",
+              "institution": "Privy Council Office (PCO)"
+            },
+            {
+              "name": "Shannon Ablett",
+              "title": "Stakeholder Relations Manager",
+              "institution": "Privy Council Office (PCO)"
+            }
+          ]
+        },
+        {
+          "comlogId": "708768",
+          "date": "2026-10-15",
+          "org": {
+            "en": "Canadian Civil Liberties Association",
+            "fr": "Association Canadienne Des Libertes Civiles"
+          },
+          "dpoh": [
+            {
+              "name": "Amarjot Johal",
+              "title": "Parliamentary Assistant",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "708770",
+          "date": "2026-10-05",
+          "org": {
+            "en": "Canadian Civil Liberties Association",
+            "fr": "Association Canadienne Des Libertes Civiles"
+          },
+          "dpoh": [
+            {
+              "name": "Paula Simons",
+              "title": "Senator",
+              "institution": "Senate of Canada"
+            },
+            {
+              "name": "Yuen Pau Woo",
+              "title": "Senator",
+              "institution": "Senate of Canada"
+            },
+            {
+              "name": "Dina Dong",
+              "title": "Parliamentary Affairs Advisor",
+              "institution": "Senate of Canada"
+            }
+          ]
+        },
+        {
+          "comlogId": "708767",
+          "date": "2026-10-02",
+          "org": {
+            "en": "Canadian Civil Liberties Association",
+            "fr": "Association Canadienne Des Libertes Civiles"
+          },
+          "dpoh": [
+            {
+              "name": "Claudine Santos",
+              "title": "Director of Parliamentary Affairs",
+              "institution": "Senate of Canada"
+            }
+          ]
+        },
+        {
+          "comlogId": "703391",
+          "date": "2026-09-29",
+          "org": "Buffalo and Fort Erie Public Bridge Authority",
+          "dpoh": [
+            {
+              "name": "Andrew Green",
+              "title": "Regional Advisor, Ontario",
+              "institution": "Prime Minister's Office (PMO)"
+            }
+          ]
+        },
+        {
+          "comlogId": "704387",
+          "date": "2026-09-28",
+          "org": "Buffalo and Fort Erie Public Bridge Authority",
+          "dpoh": [
+            {
+              "name": "Nina Sartor",
+              "title": "Senior Policy Advisor",
+              "institution": "Public Safety Canada (PS)"
+            }
+          ]
+        },
+        {
+          "comlogId": "703715",
+          "date": "2026-09-24",
+          "org": {
+            "en": "Canadian Civil Liberties Association",
+            "fr": "Association Canadienne Des Libertes Civiles"
+          },
+          "dpoh": [
+            {
+              "name": "Claudine Santos",
+              "title": "Director of Parliamentary Affairs",
+              "institution": "Senate of Canada"
+            }
+          ]
+        },
+        {
+          "comlogId": "703912",
+          "date": "2026-09-23",
+          "org": {
+            "en": "Canadian Civil Liberties Association",
+            "fr": "Association Canadienne Des Libertes Civiles"
+          },
+          "dpoh": [
+            {
+              "name": "Dina Dong",
+              "title": "Parliamentary Affairs Advisor",
+              "institution": "Senate of Canada"
+            }
+          ]
+        }
+      ]
+    },
+    "C-34": {
+      "total": 70,
+      "orgTotal": 13,
+      "orgs": [
+        {
+          "name": "Google Canada Corporation",
+          "n": 23
+        },
+        {
+          "name": {
+            "en": "Children's Healthcare Canada",
+            "fr": "Pediatric Chairs of Canada"
+          },
+          "n": 13
+        },
+        {
+          "name": "Internet Works",
+          "n": 6
+        },
+        {
+          "name": "Canadian Gaming Association (CGA)",
+          "n": 6
+        },
+        {
+          "name": {
+            "en": "B'nai Brith National Organization of Canada",
+            "fr": "Organisation nationale de B'nai Brith Canada"
+          },
+          "n": 5
+        },
+        {
+          "name": "Canadian Gaming Association",
+          "n": 4
+        },
+        {
+          "name": "LinkedIn Technology Canada Inc.",
+          "n": 4
+        },
+        {
+          "name": "Netflix Services Canada ULC",
+          "n": 3
+        },
+        {
+          "name": {
+            "en": "Canadian Association of Physicians for the Environment",
+            "fr": "Association canadienne des médecins pour l'environnement"
+          },
+          "n": 2
+        },
+        {
+          "name": "Rumble Canada Inc.",
+          "n": 1
+        },
+        {
+          "name": {
+            "en": "Women's Legal Education and Action Fund",
+            "fr": "Fonds d'action et d'éducation juridiques pour les femmes (FAEJ)"
+          },
+          "n": 1
+        },
+        {
+          "name": {
+            "en": "Canadian Civil Liberties Association",
+            "fr": "Association Canadienne Des Libertes Civiles"
+          },
+          "n": 1
+        },
+        {
+          "name": "Actua",
+          "n": 1
+        }
+      ],
+      "recent": [
+        {
+          "comlogId": "714243",
+          "date": "2026-11-25",
+          "org": {
+            "en": "B'nai Brith National Organization of Canada",
+            "fr": "Organisation nationale de B'nai Brith Canada"
+          },
+          "dpoh": [
+            {
+              "name": "Andrew Lawton",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "713517",
+          "date": "2026-11-19",
+          "org": "Internet Works",
+          "dpoh": [
+            {
+              "name": "Fares Al Soud",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "713446",
+          "date": "2026-11-19",
+          "org": "Internet Works",
+          "dpoh": [
+            {
+              "name": "Claudia Gallant",
+              "title": "Stakeholder Relations Advisor",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "713424",
+          "date": "2026-11-18",
+          "org": "Internet Works",
+          "dpoh": [
+            {
+              "name": "Rachael Thomas",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "713333",
+          "date": "2026-11-18",
+          "org": "Internet Works",
+          "dpoh": [
+            {
+              "name": "Darren Choi",
+              "title": "Policy Advisor",
+              "institution": "Canadian Heritage (PCH)"
+            },
+            {
+              "name": "Brian MacKay",
+              "title": "Deputy Chief of Staff and Director of Policy",
+              "institution": "Canadian Heritage (PCH)"
+            }
+          ]
+        },
+        {
+          "comlogId": "713309",
+          "date": "2026-11-18",
+          "org": "Internet Works",
+          "dpoh": [
+            {
+              "name": "Marc Miller",
+              "title": "Minister of Canadian Heritage",
+              "institution": "Canadian Heritage (PCH)"
+            },
+            {
+              "name": "David Myles",
+              "title": "Parliamentary Secretary to the Minister of Heritage",
+              "institution": "Canadian Heritage (PCH)"
+            }
+          ]
+        },
+        {
+          "comlogId": "713308",
+          "date": "2026-11-18",
+          "org": "Internet Works",
+          "dpoh": [
+            {
+              "name": "Andrew Lawton",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "714165",
+          "date": "2026-11-17",
+          "org": {
+            "en": "Children's Healthcare Canada",
+            "fr": "Pediatric Chairs of Canada"
+          },
+          "dpoh": [
+            {
+              "name": "Rachel Bendayan",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "714157",
+          "date": "2026-11-17",
+          "org": {
+            "en": "Children's Healthcare Canada",
+            "fr": "Pediatric Chairs of Canada"
+          },
+          "dpoh": [
+            {
+              "name": "Katherine Hay",
+              "title": "Senator",
+              "institution": "Senate of Canada"
+            }
+          ]
+        },
+        {
+          "comlogId": "714027",
+          "date": "2026-11-17",
+          "org": {
+            "en": "Children's Healthcare Canada",
+            "fr": "Pediatric Chairs of Canada"
+          },
+          "dpoh": [
+            {
+              "name": "Billy Morin",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        }
+      ]
+    },
+    "C-22": {
+      "total": 90,
+      "orgTotal": 14,
+      "orgs": [
+        {
+          "name": "Google Canada Corporation",
+          "n": 24
+        },
+        {
+          "name": "Amazon Web Services Canada, Inc.",
+          "n": 19
+        },
+        {
+          "name": "Québecor Média inc.",
+          "n": 8
+        },
+        {
+          "name": "Internet Society",
+          "n": 8
+        },
+        {
+          "name": {
+            "en": "Canadian Civil Liberties Association",
+            "fr": "Association Canadienne Des Libertes Civiles"
+          },
+          "n": 7
+        },
+        {
+          "name": "Internet Works",
+          "n": 6
+        },
+        {
+          "name": {
+            "en": "International Civil Liberties Monitoring Group",
+            "fr": "Coalition pour la surveillance internationale des libertés civiles"
+          },
+          "n": 5
+        },
+        {
+          "name": {
+            "en": "National Police Federation",
+            "fr": "Federation de la Police Nationale"
+          },
+          "n": 5
+        },
+        {
+          "name": {
+            "en": "Canadian Centre for Child Protection Inc.",
+            "fr": "Centre canadien de protection de lenfance inc."
+          },
+          "n": 3
+        },
+        {
+          "name": "Iristel Inc.",
+          "n": 1
+        },
+        {
+          "name": "Rumble Canada Inc.",
+          "n": 1
+        },
+        {
+          "name": "Microsoft Canada Inc.",
+          "n": 1
+        },
+        {
+          "name": "The Canadian Centre to End Human Trafficking",
+          "n": 1
+        },
+        {
+          "name": {
+            "en": "Canadian Muslim Public Affairs Council",
+            "fr": "Conseil des affaires publiques des musulman canadiens"
+          },
+          "n": 1
+        }
+      ],
+      "recent": [
+        {
+          "comlogId": "713517",
+          "date": "2026-11-19",
+          "org": "Internet Works",
+          "dpoh": [
+            {
+              "name": "Fares Al Soud",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "713446",
+          "date": "2026-11-19",
+          "org": "Internet Works",
+          "dpoh": [
+            {
+              "name": "Claudia Gallant",
+              "title": "Stakeholder Relations Advisor",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "713441",
+          "date": "2026-11-19",
+          "org": "Internet Works",
+          "dpoh": [
+            {
+              "name": "Suze Youance",
+              "title": "Senator",
+              "institution": "Senate of Canada"
+            }
+          ]
+        },
+        {
+          "comlogId": "713334",
+          "date": "2026-11-19",
+          "org": "Internet Works",
+          "dpoh": [
+            {
+              "name": "Paula Simons",
+              "title": "Senator",
+              "institution": "Senate of Canada"
+            }
+          ]
+        },
+        {
+          "comlogId": "713430",
+          "date": "2026-11-18",
+          "org": "Internet Works",
+          "dpoh": [
+            {
+              "name": "Brian Peebles",
+              "title": "Senior Policy Advisor",
+              "institution": "Prime Minister's Office (PMO)"
+            }
+          ]
+        },
+        {
+          "comlogId": "713425",
+          "date": "2026-11-18",
+          "org": "Internet Works",
+          "dpoh": [
+            {
+              "name": "Baltej Dhillon",
+              "title": "Senator",
+              "institution": "Senate of Canada"
+            }
+          ]
+        },
+        {
+          "comlogId": "713703",
+          "date": "2026-11-16",
+          "org": "Iristel Inc.",
+          "dpoh": [
+            {
+              "name": "Fenton Ho",
+              "title": "Director, Intelligence Policy",
+              "institution": "Public Safety Canada (PS)"
+            }
+          ]
+        },
+        {
+          "comlogId": "709296",
+          "date": "2026-10-30",
+          "org": "Québecor Média inc.",
+          "dpoh": [
+            {
+              "name": "Ian Baggley",
+              "title": "General Director - Project Management",
+              "institution": "Privy Council Office (PCO)"
+            },
+            {
+              "name": "Cameron Mitchell",
+              "title": "Project Management",
+              "institution": "Privy Council Office (PCO)"
+            },
+            {
+              "name": "Grace Torrie",
+              "title": "Project Management",
+              "institution": "Privy Council Office (PCO)"
+            }
+          ]
+        },
+        {
+          "comlogId": "709007",
+          "date": "2026-10-28",
+          "org": {
+            "en": "International Civil Liberties Monitoring Group",
+            "fr": "Coalition pour la surveillance internationale des libertés civiles"
+          },
+          "dpoh": [
+            {
+              "name": "Paula Simons",
+              "title": "Senator",
+              "institution": "Senate of Canada"
+            },
+            {
+              "name": "Dina Dong",
+              "title": "Parliamentary Affairs Advisor",
+              "institution": "Senate of Canada"
+            },
+            {
+              "name": "Shawn Abel",
+              "title": "Director of Parliamentary Affairs",
+              "institution": "Senate of Canada"
+            }
+          ]
+        },
+        {
+          "comlogId": "708042",
+          "date": "2026-10-28",
+          "org": {
+            "en": "National Police Federation",
+            "fr": "Federation de la Police Nationale"
+          },
+          "dpoh": [
+            {
+              "name": "Geeta Tucker",
+              "title": "Senator",
+              "institution": "Senate of Canada"
+            }
+          ]
+        }
+      ]
+    },
     "C-39": {
-      "total": 99,
-      "orgTotal": 11,
+      "total": 114,
+      "orgTotal": 14,
       "orgs": [
         {
           "name": "Canadian Pacific Railway Company",
@@ -39,6 +1292,29 @@
           "n": 7
         },
         {
+          "name": "Canpotex Limited",
+          "n": 5
+        },
+        {
+          "name": "Skeena Watershed Conservation Coalition",
+          "n": 5
+        },
+        {
+          "name": "Imperial Oil Limited",
+          "n": 3
+        },
+        {
+          "name": {
+            "en": "Canadian Association of Petroleum Producers",
+            "fr": "Association Canadienne des Producteurs Pétroliers"
+          },
+          "n": 3
+        },
+        {
+          "name": "Karpowership Global FZCO",
+          "n": 2
+        },
+        {
           "name": "British Columbia Maritime Employers Association",
           "n": 2
         },
@@ -55,24 +1331,28 @@
         },
         {
           "name": {
-            "en": "Canadian Association of Petroleum Producers",
-            "fr": "Association Canadienne des Producteurs Pétroliers"
-          },
-          "n": 2
-        },
-        {
-          "name": {
             "en": "David Suzuki Foundation",
             "fr": "Fondation David Suzuki"
           },
           "n": 1
-        },
-        {
-          "name": "Skeena Watershed Conservation Coalition",
-          "n": 1
         }
       ],
       "recent": [
+        {
+          "comlogId": "712610",
+          "date": "2026-10-29",
+          "org": {
+            "en": "Canadian Association of Petroleum Producers",
+            "fr": "Association Canadienne des Producteurs Pétroliers"
+          },
+          "dpoh": [
+            {
+              "name": "Corey Hogan",
+              "title": "Parliamentary Secretary to the Minister of Energy and Natural Resources",
+              "institution": "House of Commons"
+            }
+          ]
+        },
         {
           "comlogId": "711101",
           "date": "2026-10-29",
@@ -201,14 +1481,451 @@
               "institution": "Environment and Climate Change Canada (ECCC)"
             }
           ]
+        }
+      ]
+    },
+    "C-36": {
+      "total": 15,
+      "orgTotal": 6,
+      "orgs": [
+        {
+          "name": "Google Canada Corporation",
+          "n": 9
         },
         {
-          "comlogId": "708716",
-          "date": "2026-10-29",
-          "org": "Environmental Defence Canada",
+          "name": "Internet Works",
+          "n": 2
+        },
+        {
+          "name": "LinkedIn Technology Canada Inc.",
+          "n": 1
+        },
+        {
+          "name": "Netflix Services Canada ULC",
+          "n": 1
+        },
+        {
+          "name": "Kyndryl Canada Limited",
+          "n": 1
+        },
+        {
+          "name": "Lyft Canada Inc.",
+          "n": 1
+        }
+      ],
+      "recent": [
+        {
+          "comlogId": "713517",
+          "date": "2026-11-19",
+          "org": "Internet Works",
+          "dpoh": [
+            {
+              "name": "Fares Al Soud",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "713432",
+          "date": "2026-11-19",
+          "org": "Internet Works",
+          "dpoh": [
+            {
+              "name": "Simon Wood",
+              "title": "Senior Parliamentary Affairs Advisor",
+              "institution": "Innovation, Science and Economic Development Canada (ISED)"
+            },
+            {
+              "name": "Benjamin Ebadi",
+              "title": "Regional Advisor (West and North)",
+              "institution": "Innovation, Science and Economic Development Canada (ISED)"
+            }
+          ]
+        },
+        {
+          "comlogId": "712712",
+          "date": "2026-10-23",
+          "org": "Google Canada Corporation",
+          "dpoh": [
+            {
+              "name": "Anushka Kurian",
+              "title": "Director of Policy",
+              "institution": "Innovation, Science and Economic Development Canada (ISED)"
+            }
+          ]
+        },
+        {
+          "comlogId": "712709",
+          "date": "2026-10-21",
+          "org": "Google Canada Corporation",
+          "dpoh": [
+            {
+              "name": "Adam Chambers",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "712706",
+          "date": "2026-10-20",
+          "org": "Google Canada Corporation",
+          "dpoh": [
+            {
+              "name": "Chris Bittle",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "712696",
+          "date": "2026-10-20",
+          "org": "Google Canada Corporation",
+          "dpoh": [
+            {
+              "name": "Alexandra Dostal",
+              "title": "Senior Assistant Deputy Minister",
+              "institution": "Innovation, Science and Economic Development Canada (ISED)"
+            },
+            {
+              "name": "Etienne-Rene Massie",
+              "title": "Assistant Deputy Minister",
+              "institution": "Innovation, Science and Economic Development Canada (ISED)"
+            }
+          ]
+        },
+        {
+          "comlogId": "712694",
+          "date": "2026-10-20",
+          "org": "Google Canada Corporation",
+          "dpoh": [
+            {
+              "name": "Dave Epp",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "712687",
+          "date": "2026-10-20",
+          "org": "Google Canada Corporation",
+          "dpoh": [
+            {
+              "name": "Terry Dowdall",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "702122",
+          "date": "2026-09-23",
+          "org": "LinkedIn Technology Canada Inc.",
+          "dpoh": [
+            {
+              "name": "Anushka Kurian",
+              "title": "Director of Policy",
+              "institution": "Innovation, Science and Economic Development Canada (ISED)"
+            },
+            {
+              "name": "Simon Wood",
+              "title": "Senior Parliamentary Affairs Advisor",
+              "institution": "Innovation, Science and Economic Development Canada (ISED)"
+            }
+          ]
+        },
+        {
+          "comlogId": "700215",
+          "date": "2026-09-02",
+          "org": "Lyft Canada Inc.",
+          "dpoh": [
+            {
+              "name": "Simon Wood",
+              "title": "Senior Parlementary Affairs Advisor",
+              "institution": "Innovation, Science and Economic Development Canada (ISED)"
+            }
+          ]
+        }
+      ]
+    },
+    "C-259": {
+      "total": 71,
+      "orgTotal": 1,
+      "orgs": [
+        {
+          "name": {
+            "en": "Canadian Labour Congress",
+            "fr": "Congrès du travail du Canada"
+          },
+          "n": 71
+        }
+      ],
+      "recent": [
+        {
+          "comlogId": "713516",
+          "date": "2026-11-17",
+          "org": {
+            "en": "Canadian Labour Congress",
+            "fr": "Congrès du travail du Canada"
+          },
+          "dpoh": [
+            {
+              "name": "Michael DelMastro",
+              "title": "Member's Assistant",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "713515",
+          "date": "2026-11-17",
+          "org": {
+            "en": "Canadian Labour Congress",
+            "fr": "Congrès du travail du Canada"
+          },
+          "dpoh": [
+            {
+              "name": "Gurbux Saini",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "713514",
+          "date": "2026-11-17",
+          "org": {
+            "en": "Canadian Labour Congress",
+            "fr": "Congrès du travail du Canada"
+          },
+          "dpoh": [
+            {
+              "name": "Heather McPherson",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "713513",
+          "date": "2026-11-17",
+          "org": {
+            "en": "Canadian Labour Congress",
+            "fr": "Congrès du travail du Canada"
+          },
+          "dpoh": [
+            {
+              "name": "Brad Redekopp",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "713511",
+          "date": "2026-11-17",
+          "org": {
+            "en": "Canadian Labour Congress",
+            "fr": "Congrès du travail du Canada"
+          },
+          "dpoh": [
+            {
+              "name": "Jason Smedvik",
+              "title": "Special Assistant",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "713510",
+          "date": "2026-11-17",
+          "org": {
+            "en": "Canadian Labour Congress",
+            "fr": "Congrès du travail du Canada"
+          },
           "dpoh": [
             {
               "name": "Leah Gazan",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "713508",
+          "date": "2026-11-17",
+          "org": {
+            "en": "Canadian Labour Congress",
+            "fr": "Congrès du travail du Canada"
+          },
+          "dpoh": [
+            {
+              "name": "Terry Duguid",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "713506",
+          "date": "2026-11-17",
+          "org": {
+            "en": "Canadian Labour Congress",
+            "fr": "Congrès du travail du Canada"
+          },
+          "dpoh": [
+            {
+              "name": "Colin Reynolds",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "713504",
+          "date": "2026-11-17",
+          "org": {
+            "en": "Canadian Labour Congress",
+            "fr": "Congrès du travail du Canada"
+          },
+          "dpoh": [
+            {
+              "name": "Chi Nguyen",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "713501",
+          "date": "2026-11-17",
+          "org": {
+            "en": "Canadian Labour Congress",
+            "fr": "Congrès du travail du Canada"
+          },
+          "dpoh": [
+            {
+              "name": "Yasir Naqvi",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        }
+      ]
+    },
+    "S-212": {
+      "total": 3,
+      "orgTotal": 2,
+      "orgs": [
+        {
+          "name": {
+            "en": "Family Service Toronto",
+            "fr": "Services à la famille de Toronto"
+          },
+          "n": 2
+        },
+        {
+          "name": "First Call Child and Youth Advocacy Society",
+          "n": 1
+        }
+      ],
+      "recent": [
+        {
+          "comlogId": "708888",
+          "date": "2026-10-23",
+          "org": {
+            "en": "Family Service Toronto",
+            "fr": "Services à la famille de Toronto"
+          },
+          "dpoh": [
+            {
+              "name": "Hawa Mire",
+              "title": "Chief of Staff",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "713111",
+          "date": "2026-09-22",
+          "org": "First Call Child and Youth Advocacy Society",
+          "dpoh": [
+            {
+              "name": "Anna Gainey",
+              "title": "Secretary of State for Children and Youth",
+              "institution": "Employment and Social Development Canada (ESDC)"
+            }
+          ]
+        },
+        {
+          "comlogId": "699614",
+          "date": "2026-08-18",
+          "org": {
+            "en": "Family Service Toronto",
+            "fr": "Services à la famille de Toronto"
+          },
+          "dpoh": [
+            {
+              "name": "Rosemary Moodie",
+              "title": "Senator",
+              "institution": "Senate of Canada"
+            },
+            {
+              "name": "Hallie Stacey-Sullivan",
+              "title": "Director of Parliamentary Affairs",
+              "institution": "Senate of Canada"
+            }
+          ]
+        }
+      ]
+    },
+    "S-251": {
+      "total": 2,
+      "orgTotal": 1,
+      "orgs": [
+        {
+          "name": "Ecotrust Canada",
+          "n": 2
+        }
+      ],
+      "recent": [
+        {
+          "comlogId": "713093",
+          "date": "2026-10-08",
+          "org": "Ecotrust Canada",
+          "dpoh": [
+            {
+              "name": "Rosalie Thibault",
+              "title": "Parliamentary Assistant",
+              "institution": "House of Commons"
+            },
+            {
+              "name": "Ariane Francoeur",
+              "title": "Parliamentary Assistant",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "713091",
+          "date": "2026-10-08",
+          "org": "Ecotrust Canada",
+          "dpoh": [
+            {
+              "name": "Vince Gasparro",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            },
+            {
+              "name": "Patrick Weiler",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            },
+            {
+              "name": "Will Greaves",
               "title": "Member of Parliament",
               "institution": "House of Commons"
             }
@@ -217,12 +1934,12 @@
       ]
     },
     "C-267": {
-      "total": 41,
+      "total": 43,
       "orgTotal": 5,
       "orgs": [
         {
           "name": "Association of Home Appliance Manufacturers",
-          "n": 22
+          "n": 24
         },
         {
           "name": {
@@ -394,12 +2111,12 @@
       ]
     },
     "S-4": {
-      "total": 36,
+      "total": 37,
       "orgTotal": 4,
       "orgs": [
         {
           "name": "Association of Home Appliance Manufacturers",
-          "n": 25
+          "n": 26
         },
         {
           "name": "Whirlpool Canada LP",
@@ -425,6 +2142,18 @@
           "dpoh": [
             {
               "name": "Kathy Borrelli",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "712203",
+          "date": "2026-10-07",
+          "org": "Association of Home Appliance Manufacturers",
+          "dpoh": [
+            {
+              "name": "Scot Davidson",
               "title": "Member of Parliament",
               "institution": "House of Commons"
             }
@@ -525,253 +2254,222 @@
               "institution": "House of Commons"
             }
           ]
-        },
-        {
-          "comlogId": "703809",
-          "date": "2026-10-07",
-          "org": "Association of Home Appliance Manufacturers",
-          "dpoh": [
-            {
-              "name": "Branden Leslie",
-              "title": "Member of Parliament",
-              "institution": "House of Commons"
-            }
-          ]
         }
       ]
     },
-    "C-34": {
-      "total": 41,
+    "C-8": {
+      "total": 33,
       "orgTotal": 10,
       "orgs": [
         {
-          "name": "Google Canada Corporation",
-          "n": 15
-        },
-        {
-          "name": "Canadian Gaming Association (CGA)",
+          "name": "Qorsa Corp.",
           "n": 6
         },
         {
-          "name": "Canadian Gaming Association",
-          "n": 4
+          "name": {
+            "en": "Canadian Union of Public Employees",
+            "fr": "Syndicat canadien de la fonction publique"
+          },
+          "n": 6
         },
         {
           "name": {
-            "en": "B'nai Brith National Organization of Canada",
-            "fr": "Organisation nationale de B'nai Brith Canada"
+            "en": "ELECTRICITY CANADA",
+            "fr": "ÉLECTRICITÉ CANADA"
           },
+          "n": 5
+        },
+        {
+          "name": "Kyndryl Canada Limited",
+          "n": 5
+        },
+        {
+          "name": "International Information System Security Certification Consortium, Inc. (ISC2)",
           "n": 4
         },
         {
-          "name": "LinkedIn Technology Canada Inc.",
-          "n": 4
-        },
-        {
-          "name": "Netflix Services Canada ULC",
-          "n": 3
-        },
-        {
-          "name": {
-            "en": "Children's Healthcare Canada",
-            "fr": "Pediatric Chairs of Canada"
-          },
+          "name": "Amazon Web Services Canada, Inc.",
           "n": 2
         },
         {
-          "name": {
-            "en": "Women's Legal Education and Action Fund",
-            "fr": "Fonds d'action et d'éducation juridiques pour les femmes (FAEJ)"
-          },
+          "name": "Cisco Systems Canada Co.",
+          "n": 2
+        },
+        {
+          "name": "United States Chamber of Commerce",
+          "n": 1
+        },
+        {
+          "name": "Google Canada Corporation",
           "n": 1
         },
         {
           "name": {
-            "en": "Canadian Civil Liberties Association",
-            "fr": "Association Canadienne Des Libertes Civiles"
+            "en": "Canadian Internet Registration Authority (CIRA)",
+            "fr": "LAutorité canadienne pour les enregistrements (ACEI)"
           },
-          "n": 1
-        },
-        {
-          "name": "Actua",
           "n": 1
         }
       ],
       "recent": [
         {
-          "comlogId": "708199",
-          "date": "2026-11-03",
+          "comlogId": "708953",
+          "date": "2026-10-14",
           "org": {
-            "en": "B'nai Brith National Organization of Canada",
-            "fr": "Organisation nationale de B'nai Brith Canada"
+            "en": "ELECTRICITY CANADA",
+            "fr": "ÉLECTRICITÉ CANADA"
           },
           "dpoh": [
             {
-              "name": "Marilyn Gladu",
-              "title": "Member of Parliament",
-              "institution": "House of Commons"
+              "name": "Robert Sample",
+              "title": "Acting Associate Assistant Deputy Minister",
+              "institution": "Finance Canada (FIN)"
+            },
+            {
+              "name": "Frank Lofranco",
+              "title": "Deputy Commissioner",
+              "institution": "Financial Consumer Agency of Canada (FCAC)"
+            },
+            {
+              "name": "Rajiv Gupta",
+              "title": "Associate Head",
+              "institution": "Communications Security Establishment Canada (CSEC)"
             }
           ]
         },
         {
-          "comlogId": "707860",
-          "date": "2026-10-30",
-          "org": {
-            "en": "B'nai Brith National Organization of Canada",
-            "fr": "Organisation nationale de B'nai Brith Canada"
-          },
+          "comlogId": "711992",
+          "date": "2026-10-12",
+          "org": "United States Chamber of Commerce",
           "dpoh": [
             {
-              "name": "Vince Gasparro",
-              "title": "Member of Parliament",
-              "institution": "House of Commons"
+              "name": "Rajiv Gupta",
+              "title": "Head, Canadian Centre for Cyber Security",
+              "institution": "Communications Security Establishment Canada (CSEC)"
             }
           ]
         },
         {
-          "comlogId": "707172",
-          "date": "2026-10-26",
+          "comlogId": "704437",
+          "date": "2026-09-29",
+          "org": "Amazon Web Services Canada, Inc.",
+          "dpoh": [
+            {
+              "name": "Mark Schaan",
+              "title": "Associate Deputy Minister",
+              "institution": "Innovation, Science and Economic Development Canada (ISED)"
+            }
+          ]
+        },
+        {
+          "comlogId": "705154",
+          "date": "2026-09-16",
           "org": {
-            "en": "Children's Healthcare Canada",
-            "fr": "Pediatric Chairs of Canada"
+            "en": "ELECTRICITY CANADA",
+            "fr": "ÉLECTRICITÉ CANADA"
           },
           "dpoh": [
             {
-              "name": "Darren Choi",
+              "name": "Bridget Walshe",
+              "title": "Associate Head of the Canadian Centre for Cyber Security",
+              "institution": "Communications Security Establishment Canada (CSEC)"
+            }
+          ]
+        },
+        {
+          "comlogId": "683683",
+          "date": "2026-05-13",
+          "org": "International Information System Security Certification Consortium, Inc. (ISC2)",
+          "dpoh": [
+            {
+              "name": "Tim Logan",
               "title": "Senior Policy Advisor",
-              "institution": "Canadian Heritage (PCH)"
+              "institution": "Innovation, Science and Economic Development Canada (ISED)"
             }
           ]
         },
         {
-          "comlogId": "706823",
-          "date": "2026-10-22",
-          "org": {
-            "en": "B'nai Brith National Organization of Canada",
-            "fr": "Organisation nationale de B'nai Brith Canada"
-          },
+          "comlogId": "683681",
+          "date": "2026-05-12",
+          "org": "International Information System Security Certification Consortium, Inc. (ISC2)",
           "dpoh": [
             {
-              "name": "Rachael Thomas",
-              "title": "Member of Parliament",
-              "institution": "House of Commons"
+              "name": "Simon Wood",
+              "title": "Senior Parliamentary Affairs Advisor",
+              "institution": "Innovation, Science and Economic Development Canada (ISED)"
             }
           ]
         },
         {
-          "comlogId": "711443",
-          "date": "2026-10-20",
-          "org": "Canadian Gaming Association",
+          "comlogId": "683678",
+          "date": "2026-05-12",
+          "org": "International Information System Security Certification Consortium, Inc. (ISC2)",
           "dpoh": [
             {
-              "name": "Ned Kuruc",
-              "title": "Member of Parliament",
-              "institution": "House of Commons"
-            },
-            {
-              "name": "Stefan Kapuran",
-              "title": "Director Of Parliamentary Affairs",
-              "institution": "House of Commons"
-            },
-            {
-              "name": "jensen Schmidt",
-              "title": "Parliamentary Assistant",
-              "institution": "House of Commons"
+              "name": "Zachary Torok",
+              "title": "Policy Advisor",
+              "institution": "Public Safety Canada (PS)"
             }
           ]
         },
         {
-          "comlogId": "711442",
-          "date": "2026-10-20",
-          "org": "Canadian Gaming Association",
+          "comlogId": "683676",
+          "date": "2026-05-12",
+          "org": "International Information System Security Certification Consortium, Inc. (ISC2)",
           "dpoh": [
             {
-              "name": "Martin Champoux",
-              "title": "Member of Parliament",
-              "institution": "House of Commons"
+              "name": "Richard LaRose",
+              "title": "Cyber Principal",
+              "institution": "Communications Security Establishment Canada (CSEC)"
             },
             {
-              "name": "Flavie Malette",
-              "title": "Parliamentary Assistant",
-              "institution": "Senate of Canada"
+              "name": "Daniel Couillard",
+              "title": "Director General",
+              "institution": "Communications Security Establishment Canada (CSEC)"
+            },
+            {
+              "name": "Jeff Rix",
+              "title": "Senior Policy Advisor",
+              "institution": "Public Safety Canada (PS)"
             }
           ]
         },
         {
-          "comlogId": "711245",
-          "date": "2026-10-20",
-          "org": "Canadian Gaming Association (CGA)",
+          "comlogId": "683747",
+          "date": "2026-04-08",
+          "org": "Qorsa Corp.",
           "dpoh": [
             {
-              "name": "Ned Kuruc",
-              "title": "Member of Parliament",
-              "institution": "House of Commons"
+              "name": "Dr. Joel Martin",
+              "title": "Chief Digital Research Officer and Vice President",
+              "institution": "National Research Council (NRC)"
             },
             {
-              "name": "Jensen Schmidt",
-              "title": "Parliamentary Assistant",
-              "institution": "House of Commons"
+              "name": "Dr. Sevgui Erman",
+              "title": "Director General",
+              "institution": "National Research Council (NRC)"
             },
             {
-              "name": "Stefan Kapuran",
-              "title": "Director of Parliamentary Affairs",
-              "institution": "House of Commons"
+              "name": "Dr. Koray Karabina",
+              "title": "Program Director",
+              "institution": "National Research Council (NRC)"
             }
           ]
         },
         {
-          "comlogId": "711242",
-          "date": "2026-10-20",
-          "org": "Canadian Gaming Association (CGA)",
+          "comlogId": "683743",
+          "date": "2026-04-07",
+          "org": "Qorsa Corp.",
           "dpoh": [
             {
-              "name": "Martin Champoux",
-              "title": "Member of Parliament",
-              "institution": "House of Commons"
+              "name": "Salam Samara",
+              "title": "Ontario Regional Advisor",
+              "institution": "Federal Economic Development Agency for Southern Ontario (FedDev)"
             },
             {
-              "name": "Flavie Malette",
-              "title": "Parliamentary Assistant",
-              "institution": "House of Commons"
-            }
-          ]
-        },
-        {
-          "comlogId": "706459",
-          "date": "2026-10-20",
-          "org": "Canadian Gaming Association (CGA)",
-          "dpoh": [
-            {
-              "name": "Ned Kuruc",
-              "title": "Member of Parliament",
-              "institution": "House of Commons"
-            },
-            {
-              "name": "Jensen Schmidt",
-              "title": "Parliamentary Assistant",
-              "institution": "House of Commons"
-            },
-            {
-              "name": "Stefan Kapuran",
-              "title": "Director of Parliamentary Affairs",
-              "institution": "House of Commons"
-            }
-          ]
-        },
-        {
-          "comlogId": "706452",
-          "date": "2026-10-20",
-          "org": "Canadian Gaming Association (CGA)",
-          "dpoh": [
-            {
-              "name": "Martin Champoux",
-              "title": "Member of Parliament",
-              "institution": "House of Commons"
-            },
-            {
-              "name": "Flavie Malette",
-              "title": "Parliamentary Assistant",
-              "institution": "House of Commons"
+              "name": "Tanveerkaur Tur",
+              "title": "Senior Advisor, Operations and Stakeholder Engagement",
+              "institution": "Federal Economic Development Agency for Southern Ontario (FedDev)"
             }
           ]
         }
@@ -1360,261 +3058,6 @@
         }
       ]
     },
-    "C-22": {
-      "total": 79,
-      "orgTotal": 11,
-      "orgs": [
-        {
-          "name": "Google Canada Corporation",
-          "n": 23
-        },
-        {
-          "name": "Amazon Web Services Canada, Inc.",
-          "n": 17
-        },
-        {
-          "name": "Québecor Média inc.",
-          "n": 8
-        },
-        {
-          "name": "Internet Society",
-          "n": 8
-        },
-        {
-          "name": {
-            "en": "Canadian Civil Liberties Association",
-            "fr": "Association Canadienne Des Libertes Civiles"
-          },
-          "n": 7
-        },
-        {
-          "name": {
-            "en": "International Civil Liberties Monitoring Group",
-            "fr": "Coalition pour la surveillance internationale des libertés civiles"
-          },
-          "n": 5
-        },
-        {
-          "name": {
-            "en": "National Police Federation",
-            "fr": "Federation de la Police Nationale"
-          },
-          "n": 5
-        },
-        {
-          "name": {
-            "en": "Canadian Centre for Child Protection Inc.",
-            "fr": "Centre canadien de protection de lenfance inc."
-          },
-          "n": 3
-        },
-        {
-          "name": "Microsoft Canada Inc.",
-          "n": 1
-        },
-        {
-          "name": "The Canadian Centre to End Human Trafficking",
-          "n": 1
-        },
-        {
-          "name": {
-            "en": "Canadian Muslim Public Affairs Council",
-            "fr": "Conseil des affaires publiques des musulman canadiens"
-          },
-          "n": 1
-        }
-      ],
-      "recent": [
-        {
-          "comlogId": "709296",
-          "date": "2026-10-30",
-          "org": "Québecor Média inc.",
-          "dpoh": [
-            {
-              "name": "Ian Baggley",
-              "title": "General Director - Project Management",
-              "institution": "Privy Council Office (PCO)"
-            },
-            {
-              "name": "Cameron Mitchell",
-              "title": "Project Management",
-              "institution": "Privy Council Office (PCO)"
-            },
-            {
-              "name": "Grace Torrie",
-              "title": "Project Management",
-              "institution": "Privy Council Office (PCO)"
-            }
-          ]
-        },
-        {
-          "comlogId": "709007",
-          "date": "2026-10-28",
-          "org": {
-            "en": "International Civil Liberties Monitoring Group",
-            "fr": "Coalition pour la surveillance internationale des libertés civiles"
-          },
-          "dpoh": [
-            {
-              "name": "Paula Simons",
-              "title": "Senator",
-              "institution": "Senate of Canada"
-            },
-            {
-              "name": "Dina Dong",
-              "title": "Parliamentary Affairs Advisor",
-              "institution": "Senate of Canada"
-            },
-            {
-              "name": "Shawn Abel",
-              "title": "Director of Parliamentary Affairs",
-              "institution": "Senate of Canada"
-            }
-          ]
-        },
-        {
-          "comlogId": "708042",
-          "date": "2026-10-28",
-          "org": {
-            "en": "National Police Federation",
-            "fr": "Federation de la Police Nationale"
-          },
-          "dpoh": [
-            {
-              "name": "Geeta Tucker",
-              "title": "Senator",
-              "institution": "Senate of Canada"
-            }
-          ]
-        },
-        {
-          "comlogId": "708769",
-          "date": "2026-10-27",
-          "org": {
-            "en": "Canadian Civil Liberties Association",
-            "fr": "Association Canadienne Des Libertes Civiles"
-          },
-          "dpoh": [
-            {
-              "name": "Emily Grant",
-              "title": "Director of Parliamentary Affairs",
-              "institution": "Senate of Canada"
-            },
-            {
-              "name": "Andrew Osborne",
-              "title": "Parliamentary Research Assistant",
-              "institution": "Senate of Canada"
-            }
-          ]
-        },
-        {
-          "comlogId": "708046",
-          "date": "2026-10-21",
-          "org": {
-            "en": "National Police Federation",
-            "fr": "Federation de la Police Nationale"
-          },
-          "dpoh": [
-            {
-              "name": "Hassan Yussuff",
-              "title": "Senator",
-              "institution": "Senate of Canada"
-            },
-            {
-              "name": "Ceanray Harris-Read",
-              "title": "Director of Parliamentary Affairs",
-              "institution": "House of Commons"
-            }
-          ]
-        },
-        {
-          "comlogId": "709286",
-          "date": "2026-10-20",
-          "org": "Québecor Média inc.",
-          "dpoh": [
-            {
-              "name": "Paul Moen",
-              "title": "Chief of Staff",
-              "institution": "Innovation, Science and Economic Development Canada (ISED)"
-            },
-            {
-              "name": "David McFarlane",
-              "title": "Director of Policy",
-              "institution": "Innovation, Science and Economic Development Canada (ISED)"
-            }
-          ]
-        },
-        {
-          "comlogId": "709265",
-          "date": "2026-10-20",
-          "org": "Québecor Média inc.",
-          "dpoh": [
-            {
-              "name": "Cathy Hawara",
-              "title": "Assistant Secretary to the Cabinet (Machinery of Government and Democratic Institutions)",
-              "institution": "Privy Council Office (PCO)"
-            }
-          ]
-        },
-        {
-          "comlogId": "709258",
-          "date": "2026-10-20",
-          "org": "Québecor Média inc.",
-          "dpoh": [
-            {
-              "name": "André Arbour",
-              "title": "Directeur général des opérations de la gestion du spectre",
-              "institution": "Innovation, Science and Economic Development Canada (ISED)"
-            }
-          ]
-        },
-        {
-          "comlogId": "707678",
-          "date": "2026-10-20",
-          "org": {
-            "en": "Canadian Centre for Child Protection Inc.",
-            "fr": "Centre canadien de protection de lenfance inc."
-          },
-          "dpoh": [
-            {
-              "name": "Brian Peebles",
-              "title": "Senior Policy Advisor",
-              "institution": "Prime Minister's Office (PMO)"
-            },
-            {
-              "name": "Julie Harb",
-              "title": "Policy Advisor",
-              "institution": "Prime Minister's Office (PMO)"
-            }
-          ]
-        },
-        {
-          "comlogId": "707676",
-          "date": "2026-10-20",
-          "org": {
-            "en": "Canadian Centre for Child Protection Inc.",
-            "fr": "Centre canadien de protection de lenfance inc."
-          },
-          "dpoh": [
-            {
-              "name": "David Myles",
-              "title": "Member of Parliament",
-              "institution": "House of Commons"
-            },
-            {
-              "name": "Darren Choi",
-              "title": "Senior Policy Advisor",
-              "institution": "Canadian Heritage (PCH)"
-            },
-            {
-              "name": "Anika Riopel",
-              "title": "Parliamentary Secretary Assistant",
-              "institution": "Canadian Heritage (PCH)"
-            }
-          ]
-        }
-      ]
-    },
     "S-5": {
       "total": 60,
       "orgTotal": 4,
@@ -1682,14 +3125,14 @@
           },
           "dpoh": [
             {
-              "name": "Marjorie Michel",
-              "title": "Minister of Health",
-              "institution": "Health Canada (HC)"
-            },
-            {
               "name": "Maggie Chi",
               "title": "Member of Parliament",
               "institution": "House of Commons"
+            },
+            {
+              "name": "Marjorie Michel",
+              "title": "Minister of Health",
+              "institution": "Health Canada (HC)"
             }
           ]
         },
@@ -1757,14 +3200,14 @@
           },
           "dpoh": [
             {
-              "name": "Marjorie Michel",
-              "title": "Minister of Health",
-              "institution": "Health Canada (HC)"
-            },
-            {
               "name": "Maggie Chi",
               "title": "Member of Parliament",
               "institution": "House of Commons"
+            },
+            {
+              "name": "Marjorie Michel",
+              "title": "Minister of Health",
+              "institution": "Health Canada (HC)"
             }
           ]
         },
@@ -1826,12 +3269,12 @@
       ]
     },
     "C-223": {
-      "total": 21,
+      "total": 29,
       "orgTotal": 3,
       "orgs": [
         {
           "name": "NATIONAL ASSOCIATION OF WOMEN AND THE LAW",
-          "n": 16
+          "n": 24
         },
         {
           "name": {
@@ -1850,6 +3293,18 @@
       ],
       "recent": [
         {
+          "comlogId": "709013",
+          "date": "2026-10-29",
+          "org": "NATIONAL ASSOCIATION OF WOMEN AND THE LAW",
+          "dpoh": [
+            {
+              "name": "Marie-Gabrielle Ménard",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
           "comlogId": "710205",
           "date": "2026-10-26",
           "org": {
@@ -1865,8 +3320,32 @@
           ]
         },
         {
-          "comlogId": "703968",
-          "date": "2026-09-30",
+          "comlogId": "709011",
+          "date": "2026-10-26",
+          "org": "NATIONAL ASSOCIATION OF WOMEN AND THE LAW",
+          "dpoh": [
+            {
+              "name": "Lisa Hepfner",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
+            }
+          ]
+        },
+        {
+          "comlogId": "709009",
+          "date": "2026-10-26",
+          "org": "NATIONAL ASSOCIATION OF WOMEN AND THE LAW",
+          "dpoh": [
+            {
+              "name": "Brian Peebles",
+              "title": "Policy Advisor",
+              "institution": "Justice Canada (JC)"
+            }
+          ]
+        },
+        {
+          "comlogId": "709008",
+          "date": "2026-10-22",
           "org": "NATIONAL ASSOCIATION OF WOMEN AND THE LAW",
           "dpoh": [
             {
@@ -1877,20 +3356,8 @@
           ]
         },
         {
-          "comlogId": "703965",
-          "date": "2026-09-30",
-          "org": "NATIONAL ASSOCIATION OF WOMEN AND THE LAW",
-          "dpoh": [
-            {
-              "name": "Karina Gould",
-              "title": "Member of Parliament",
-              "institution": "House of Commons"
-            }
-          ]
-        },
-        {
-          "comlogId": "703963",
-          "date": "2026-09-29",
+          "comlogId": "709006",
+          "date": "2026-10-22",
           "org": "NATIONAL ASSOCIATION OF WOMEN AND THE LAW",
           "dpoh": [
             {
@@ -1901,20 +3368,8 @@
           ]
         },
         {
-          "comlogId": "703961",
-          "date": "2026-09-23",
-          "org": "NATIONAL ASSOCIATION OF WOMEN AND THE LAW",
-          "dpoh": [
-            {
-              "name": "Lisa Hepfner",
-              "title": "Member of Parliament",
-              "institution": "House of Commons"
-            }
-          ]
-        },
-        {
-          "comlogId": "703959",
-          "date": "2026-09-23",
+          "comlogId": "708996",
+          "date": "2026-10-20",
           "org": "NATIONAL ASSOCIATION OF WOMEN AND THE LAW",
           "dpoh": [
             {
@@ -1925,20 +3380,20 @@
           ]
         },
         {
-          "comlogId": "703956",
-          "date": "2026-09-08",
+          "comlogId": "708987",
+          "date": "2026-10-09",
           "org": "NATIONAL ASSOCIATION OF WOMEN AND THE LAW",
           "dpoh": [
             {
-              "name": "Alicia Cooke",
-              "title": "Policy advisor",
-              "institution": "Justice Canada (JC)"
+              "name": "Karina Gould",
+              "title": "Member of Parliament",
+              "institution": "House of Commons"
             }
           ]
         },
         {
-          "comlogId": "697335",
-          "date": "2026-08-11",
+          "comlogId": "708985",
+          "date": "2026-10-02",
           "org": "NATIONAL ASSOCIATION OF WOMEN AND THE LAW",
           "dpoh": [
             {
@@ -1949,213 +3404,12 @@
           ]
         },
         {
-          "comlogId": "697332",
-          "date": "2026-07-23",
+          "comlogId": "703968",
+          "date": "2026-09-30",
           "org": "NATIONAL ASSOCIATION OF WOMEN AND THE LAW",
           "dpoh": [
             {
-              "name": "Doly Begum",
-              "title": "Member of Parliament",
-              "institution": "House of Commons"
-            }
-          ]
-        },
-        {
-          "comlogId": "694291",
-          "date": "2026-05-28",
-          "org": "NATIONAL ASSOCIATION OF WOMEN AND THE LAW",
-          "dpoh": [
-            {
-              "name": "Alicia Cooke",
-              "title": "Policy advisor",
-              "institution": "Justice Canada (JC)"
-            }
-          ]
-        }
-      ]
-    },
-    "S-238": {
-      "total": 24,
-      "orgTotal": 3,
-      "orgs": [
-        {
-          "name": {
-            "en": "Citizens' Climate Lobby Canada",
-            "fr": "Le Lobby Climatique des Citoyens du Canada"
-          },
-          "n": 14
-        },
-        {
-          "name": "Saskatchewan Association of Rural Municipalities",
-          "n": 9
-        },
-        {
-          "name": {
-            "en": "Canadian Association of Petroleum Producers",
-            "fr": "Association Canadienne des Producteurs Pétroliers"
-          },
-          "n": 1
-        }
-      ],
-      "recent": [
-        {
-          "comlogId": "709897",
-          "date": "2026-10-15",
-          "org": {
-            "en": "Citizens' Climate Lobby Canada",
-            "fr": "Le Lobby Climatique des Citoyens du Canada"
-          },
-          "dpoh": [
-            {
-              "name": "Daryl Fridhandler",
-              "title": "Senator",
-              "institution": "Senate of Canada"
-            },
-            {
-              "name": "Patti LaBoucane-Benson",
-              "title": "Senator",
-              "institution": "Senate of Canada"
-            },
-            {
-              "name": "Paula Simons",
-              "title": "Senator",
-              "institution": "Senate of Canada"
-            }
-          ]
-        },
-        {
-          "comlogId": "691368",
-          "date": "2026-06-03",
-          "org": {
-            "en": "Citizens' Climate Lobby Canada",
-            "fr": "Le Lobby Climatique des Citoyens du Canada"
-          },
-          "dpoh": [
-            {
-              "name": "David M. Wells",
-              "title": "Senator",
-              "institution": "Senate of Canada"
-            }
-          ]
-        },
-        {
-          "comlogId": "691367",
-          "date": "2026-06-03",
-          "org": {
-            "en": "Citizens' Climate Lobby Canada",
-            "fr": "Le Lobby Climatique des Citoyens du Canada"
-          },
-          "dpoh": [
-            {
-              "name": "Yuen Pau Woo",
-              "title": "Senator",
-              "institution": "Senate of Canada"
-            }
-          ]
-        },
-        {
-          "comlogId": "691359",
-          "date": "2026-06-02",
-          "org": {
-            "en": "Citizens' Climate Lobby Canada",
-            "fr": "Le Lobby Climatique des Citoyens du Canada"
-          },
-          "dpoh": [
-            {
-              "name": "Adam Van Koeverden",
-              "title": "Member of Parliament",
-              "institution": "House of Commons"
-            },
-            {
-              "name": "Kristina Tesser Derksen",
-              "title": "Member of Parliament",
-              "institution": "House of Commons"
-            }
-          ]
-        },
-        {
-          "comlogId": "691357",
-          "date": "2026-06-02",
-          "org": {
-            "en": "Citizens' Climate Lobby Canada",
-            "fr": "Le Lobby Climatique des Citoyens du Canada"
-          },
-          "dpoh": [
-            {
-              "name": "Salma Zahid",
-              "title": "Member of Parliament",
-              "institution": "House of Commons"
-            }
-          ]
-        },
-        {
-          "comlogId": "680697",
-          "date": "2026-04-28",
-          "org": {
-            "en": "Citizens' Climate Lobby Canada",
-            "fr": "Le Lobby Climatique des Citoyens du Canada"
-          },
-          "dpoh": [
-            {
-              "name": "Clément Gignac",
-              "title": "Senator",
-              "institution": "Senate of Canada"
-            },
-            {
-              "name": "Toni Varone",
-              "title": "Senator",
-              "institution": "Senate of Canada"
-            },
-            {
-              "name": "Pierre Dalphond",
-              "title": "Senator",
-              "institution": "Senate of Canada"
-            }
-          ]
-        },
-        {
-          "comlogId": "681825",
-          "date": "2026-04-21",
-          "org": "Saskatchewan Association of Rural Municipalities",
-          "dpoh": [
-            {
-              "name": "John Barlow",
-              "title": "Member of Parliament",
-              "institution": "House of Commons"
-            }
-          ]
-        },
-        {
-          "comlogId": "681824",
-          "date": "2026-04-21",
-          "org": "Saskatchewan Association of Rural Municipalities",
-          "dpoh": [
-            {
-              "name": "John Barlow",
-              "title": "Member of Parliament",
-              "institution": "House of Commons"
-            }
-          ]
-        },
-        {
-          "comlogId": "681822",
-          "date": "2026-04-21",
-          "org": "Saskatchewan Association of Rural Municipalities",
-          "dpoh": [
-            {
-              "name": "John Barlow",
-              "title": "Member of Parliament",
-              "institution": "House of Commons"
-            }
-          ]
-        },
-        {
-          "comlogId": "681818",
-          "date": "2026-04-21",
-          "org": "Saskatchewan Association of Rural Municipalities",
-          "dpoh": [
-            {
-              "name": "John Barlow",
+              "name": "Marie-Gabrielle Ménard",
               "title": "Member of Parliament",
               "institution": "House of Commons"
             }
@@ -2761,270 +4015,6 @@
         }
       ]
     },
-    "C-8": {
-      "total": 32,
-      "orgTotal": 9,
-      "orgs": [
-        {
-          "name": "Qorsa Corp.",
-          "n": 6
-        },
-        {
-          "name": {
-            "en": "Canadian Union of Public Employees",
-            "fr": "Syndicat canadien de la fonction publique"
-          },
-          "n": 6
-        },
-        {
-          "name": {
-            "en": "ELECTRICITY CANADA",
-            "fr": "ÉLECTRICITÉ CANADA"
-          },
-          "n": 5
-        },
-        {
-          "name": "Kyndryl Canada Limited",
-          "n": 5
-        },
-        {
-          "name": "International Information System Security Certification Consortium, Inc. (ISC2)",
-          "n": 4
-        },
-        {
-          "name": "Amazon Web Services Canada, Inc.",
-          "n": 2
-        },
-        {
-          "name": "Cisco Systems Canada Co.",
-          "n": 2
-        },
-        {
-          "name": "Google Canada Corporation",
-          "n": 1
-        },
-        {
-          "name": {
-            "en": "Canadian Internet Registration Authority (CIRA)",
-            "fr": "LAutorité canadienne pour les enregistrements (ACEI)"
-          },
-          "n": 1
-        }
-      ],
-      "recent": [
-        {
-          "comlogId": "708953",
-          "date": "2026-10-14",
-          "org": {
-            "en": "ELECTRICITY CANADA",
-            "fr": "ÉLECTRICITÉ CANADA"
-          },
-          "dpoh": [
-            {
-              "name": "Robert Sample",
-              "title": "Acting Associate Assistant Deputy Minister",
-              "institution": "Finance Canada (FIN)"
-            },
-            {
-              "name": "Frank Lofranco",
-              "title": "Deputy Commissioner",
-              "institution": "Financial Consumer Agency of Canada (FCAC)"
-            },
-            {
-              "name": "Rajiv Gupta",
-              "title": "Associate Head",
-              "institution": "Communications Security Establishment Canada (CSEC)"
-            }
-          ]
-        },
-        {
-          "comlogId": "704437",
-          "date": "2026-09-29",
-          "org": "Amazon Web Services Canada, Inc.",
-          "dpoh": [
-            {
-              "name": "Mark Schaan",
-              "title": "Associate Deputy Minister",
-              "institution": "Innovation, Science and Economic Development Canada (ISED)"
-            }
-          ]
-        },
-        {
-          "comlogId": "705154",
-          "date": "2026-09-16",
-          "org": {
-            "en": "ELECTRICITY CANADA",
-            "fr": "ÉLECTRICITÉ CANADA"
-          },
-          "dpoh": [
-            {
-              "name": "Bridget Walshe",
-              "title": "Associate Head of the Canadian Centre for Cyber Security",
-              "institution": "Communications Security Establishment Canada (CSEC)"
-            }
-          ]
-        },
-        {
-          "comlogId": "683683",
-          "date": "2026-05-13",
-          "org": "International Information System Security Certification Consortium, Inc. (ISC2)",
-          "dpoh": [
-            {
-              "name": "Tim Logan",
-              "title": "Senior Policy Advisor",
-              "institution": "Innovation, Science and Economic Development Canada (ISED)"
-            }
-          ]
-        },
-        {
-          "comlogId": "683681",
-          "date": "2026-05-12",
-          "org": "International Information System Security Certification Consortium, Inc. (ISC2)",
-          "dpoh": [
-            {
-              "name": "Simon Wood",
-              "title": "Senior Parliamentary Affairs Advisor",
-              "institution": "Innovation, Science and Economic Development Canada (ISED)"
-            }
-          ]
-        },
-        {
-          "comlogId": "683678",
-          "date": "2026-05-12",
-          "org": "International Information System Security Certification Consortium, Inc. (ISC2)",
-          "dpoh": [
-            {
-              "name": "Zachary Torok",
-              "title": "Policy Advisor",
-              "institution": "Public Safety Canada (PS)"
-            }
-          ]
-        },
-        {
-          "comlogId": "683676",
-          "date": "2026-05-12",
-          "org": "International Information System Security Certification Consortium, Inc. (ISC2)",
-          "dpoh": [
-            {
-              "name": "Richard LaRose",
-              "title": "Cyber Principal",
-              "institution": "Communications Security Establishment Canada (CSEC)"
-            },
-            {
-              "name": "Daniel Couillard",
-              "title": "Director General",
-              "institution": "Communications Security Establishment Canada (CSEC)"
-            },
-            {
-              "name": "Jeff Rix",
-              "title": "Senior Policy Advisor",
-              "institution": "Public Safety Canada (PS)"
-            }
-          ]
-        },
-        {
-          "comlogId": "683747",
-          "date": "2026-04-08",
-          "org": "Qorsa Corp.",
-          "dpoh": [
-            {
-              "name": "Dr. Joel Martin",
-              "title": "Chief Digital Research Officer and Vice President",
-              "institution": "National Research Council (NRC)"
-            },
-            {
-              "name": "Dr. Sevgui Erman",
-              "title": "Director General",
-              "institution": "National Research Council (NRC)"
-            },
-            {
-              "name": "Dr. Koray Karabina",
-              "title": "Program Director",
-              "institution": "National Research Council (NRC)"
-            }
-          ]
-        },
-        {
-          "comlogId": "683743",
-          "date": "2026-04-07",
-          "org": "Qorsa Corp.",
-          "dpoh": [
-            {
-              "name": "Salam Samara",
-              "title": "Ontario Regional Advisor",
-              "institution": "Federal Economic Development Agency for Southern Ontario (FedDev)"
-            },
-            {
-              "name": "Tanveerkaur Tur",
-              "title": "Senior Advisor, Operations and Stakeholder Engagement",
-              "institution": "Federal Economic Development Agency for Southern Ontario (FedDev)"
-            }
-          ]
-        },
-        {
-          "comlogId": "679090",
-          "date": "2026-03-03",
-          "org": "Qorsa Corp.",
-          "dpoh": [
-            {
-              "name": "Sami Khoury",
-              "title": "Senior Official, Communications Security Establishment",
-              "institution": "Communications Security Establishment Canada (CSEC)"
-            }
-          ]
-        }
-      ]
-    },
-    "S-212": {
-      "total": 2,
-      "orgTotal": 1,
-      "orgs": [
-        {
-          "name": {
-            "en": "Family Service Toronto",
-            "fr": "Services à la famille de Toronto"
-          },
-          "n": 2
-        }
-      ],
-      "recent": [
-        {
-          "comlogId": "708888",
-          "date": "2026-10-23",
-          "org": {
-            "en": "Family Service Toronto",
-            "fr": "Services à la famille de Toronto"
-          },
-          "dpoh": [
-            {
-              "name": "Hawa Mire",
-              "title": "Chief of Staff",
-              "institution": "House of Commons"
-            }
-          ]
-        },
-        {
-          "comlogId": "699614",
-          "date": "2026-08-18",
-          "org": {
-            "en": "Family Service Toronto",
-            "fr": "Services à la famille de Toronto"
-          },
-          "dpoh": [
-            {
-              "name": "Rosemary Moodie",
-              "title": "Senator",
-              "institution": "Senate of Canada"
-            },
-            {
-              "name": "Hallie Stacey-Sullivan",
-              "title": "Director of Parliamentary Affairs",
-              "institution": "Senate of Canada"
-            }
-          ]
-        }
-      ]
-    },
     "C-265": {
       "total": 6,
       "orgTotal": 2,
@@ -3335,226 +4325,6 @@
               "name": "Larry Brock",
               "title": "Member of Parliament",
               "institution": "House of Commons"
-            }
-          ]
-        }
-      ]
-    },
-    "C-12": {
-      "total": 62,
-      "orgTotal": 9,
-      "orgs": [
-        {
-          "name": "Buffalo and Fort Erie Public Bridge Authority",
-          "n": 16
-        },
-        {
-          "name": {
-            "en": "Canadian Civil Liberties Association",
-            "fr": "Association Canadienne Des Libertes Civiles"
-          },
-          "n": 14
-        },
-        {
-          "name": {
-            "en": "The Refugee Centre",
-            "fr": "Le Centre de réfugiés"
-          },
-          "n": 9
-        },
-        {
-          "name": "WoodGreen Community Services",
-          "n": 7
-        },
-        {
-          "name": {
-            "en": "Canadian Council for Refugees",
-            "fr": "Conseil canadien pour les réfugiés"
-          },
-          "n": 5
-        },
-        {
-          "name": "Canadian Gaming Association (CGA)",
-          "n": 4
-        },
-        {
-          "name": {
-            "en": "Canadian Centre for Child Protection Inc.",
-            "fr": "Centre canadien de protection de lenfance inc."
-          },
-          "n": 4
-        },
-        {
-          "name": {
-            "en": "International Civil Liberties Monitoring Group",
-            "fr": "Coalition pour la surveillance internationale des libertés civiles"
-          },
-          "n": 2
-        },
-        {
-          "name": {
-            "en": "Women's Legal Education and Action Fund",
-            "fr": "Fonds d'action et d'éducation juridiques pour les femmes (FAEJ)"
-          },
-          "n": 1
-        }
-      ],
-      "recent": [
-        {
-          "comlogId": "708769",
-          "date": "2026-10-27",
-          "org": {
-            "en": "Canadian Civil Liberties Association",
-            "fr": "Association Canadienne Des Libertes Civiles"
-          },
-          "dpoh": [
-            {
-              "name": "Emily Grant",
-              "title": "Director of Parliamentary Affairs",
-              "institution": "Senate of Canada"
-            },
-            {
-              "name": "Andrew Osborne",
-              "title": "Parliamentary Research Assistant",
-              "institution": "Senate of Canada"
-            }
-          ]
-        },
-        {
-          "comlogId": "708768",
-          "date": "2026-10-15",
-          "org": {
-            "en": "Canadian Civil Liberties Association",
-            "fr": "Association Canadienne Des Libertes Civiles"
-          },
-          "dpoh": [
-            {
-              "name": "Amarjot Johal",
-              "title": "Parliamentary Assistant",
-              "institution": "House of Commons"
-            }
-          ]
-        },
-        {
-          "comlogId": "708770",
-          "date": "2026-10-05",
-          "org": {
-            "en": "Canadian Civil Liberties Association",
-            "fr": "Association Canadienne Des Libertes Civiles"
-          },
-          "dpoh": [
-            {
-              "name": "Paula Simons",
-              "title": "Senator",
-              "institution": "Senate of Canada"
-            },
-            {
-              "name": "Yuen Pau Woo",
-              "title": "Senator",
-              "institution": "Senate of Canada"
-            },
-            {
-              "name": "Dina Dong",
-              "title": "Parliamentary Affairs Advisor",
-              "institution": "Senate of Canada"
-            }
-          ]
-        },
-        {
-          "comlogId": "708767",
-          "date": "2026-10-02",
-          "org": {
-            "en": "Canadian Civil Liberties Association",
-            "fr": "Association Canadienne Des Libertes Civiles"
-          },
-          "dpoh": [
-            {
-              "name": "Claudine Santos",
-              "title": "Director of Parliamentary Affairs",
-              "institution": "Senate of Canada"
-            }
-          ]
-        },
-        {
-          "comlogId": "703391",
-          "date": "2026-09-29",
-          "org": "Buffalo and Fort Erie Public Bridge Authority",
-          "dpoh": [
-            {
-              "name": "Andrew Green",
-              "title": "Regional Advisor, Ontario",
-              "institution": "Prime Minister's Office (PMO)"
-            }
-          ]
-        },
-        {
-          "comlogId": "704387",
-          "date": "2026-09-28",
-          "org": "Buffalo and Fort Erie Public Bridge Authority",
-          "dpoh": [
-            {
-              "name": "Nina Sartor",
-              "title": "Senior Policy Advisor",
-              "institution": "Public Safety Canada (PS)"
-            }
-          ]
-        },
-        {
-          "comlogId": "703715",
-          "date": "2026-09-24",
-          "org": {
-            "en": "Canadian Civil Liberties Association",
-            "fr": "Association Canadienne Des Libertes Civiles"
-          },
-          "dpoh": [
-            {
-              "name": "Claudine Santos",
-              "title": "Director of Parliamentary Affairs",
-              "institution": "Senate of Canada"
-            }
-          ]
-        },
-        {
-          "comlogId": "703912",
-          "date": "2026-09-23",
-          "org": {
-            "en": "Canadian Civil Liberties Association",
-            "fr": "Association Canadienne Des Libertes Civiles"
-          },
-          "dpoh": [
-            {
-              "name": "Dina Dong",
-              "title": "Parliamentary Affairs Advisor",
-              "institution": "Senate of Canada"
-            }
-          ]
-        },
-        {
-          "comlogId": "705444",
-          "date": "2026-09-17",
-          "org": "Buffalo and Fort Erie Public Bridge Authority",
-          "dpoh": [
-            {
-              "name": "Charles Chenard",
-              "title": "Director General",
-              "institution": "Canada Border Services Agency (CBSA)"
-            },
-            {
-              "name": "Marie-Eve Pelchat",
-              "title": "Executive Director",
-              "institution": "Canada Border Services Agency (CBSA)"
-            }
-          ]
-        },
-        {
-          "comlogId": "704352",
-          "date": "2026-09-11",
-          "org": "Buffalo and Fort Erie Public Bridge Authority",
-          "dpoh": [
-            {
-              "name": "Nina Sartor",
-              "title": "Senior Policy Advisor",
-              "institution": "Public Safety Canada (PS)"
             }
           ]
         }
@@ -4189,300 +4959,6 @@
         }
       ]
     },
-    "C-5": {
-      "total": 158,
-      "orgTotal": 24,
-      "orgs": [
-        {
-          "name": {
-            "en": "Canadian Association of Petroleum Producers",
-            "fr": "Association Canadienne des Producteurs Pétroliers"
-          },
-          "n": 35
-        },
-        {
-          "name": {
-            "en": "Food and Beverage Canada",
-            "fr": "Aliment et boissons Canada"
-          },
-          "n": 22
-        },
-        {
-          "name": {
-            "en": "Canadian Produce Marketing Association",
-            "fr": "Association canadienne de la distribution de fruits et légumes"
-          },
-          "n": 18
-        },
-        {
-          "name": {
-            "en": "Canadian Parks and Wilderness Society",
-            "fr": "Société pour la nature et les parcs du Canada"
-          },
-          "n": 15
-        },
-        {
-          "name": "Canada's Building Trade Unions",
-          "n": 7
-        },
-        {
-          "name": "Treaty 8 First Nations of Alberta",
-          "n": 7
-        },
-        {
-          "name": "Environmental Defence Canada",
-          "n": 7
-        },
-        {
-          "name": "Confederacy of Treaty Six First Nations",
-          "n": 6
-        },
-        {
-          "name": "Oil Sands Alliance Inc. (formerly Pathways Alliance Inc.)",
-          "n": 5
-        },
-        {
-          "name": "Kee Tas Kee Now Tribal Council",
-          "n": 5
-        },
-        {
-          "name": {
-            "en": "Quebec Environmental Law Centre",
-            "fr": "Centre québécois du droit de l'environnement"
-          },
-          "n": 4
-        },
-        {
-          "name": "Mushkegowuk Council",
-          "n": 4
-        },
-        {
-          "name": "Canadian Association of Energy Contractors",
-          "n": 4
-        },
-        {
-          "name": {
-            "en": "Canadian Women's Chamber of Commerce",
-            "fr": "Chambre de commerce des Femmes Canadiennes"
-          },
-          "n": 3
-        },
-        {
-          "name": "Chiefs of Ontario",
-          "n": 3
-        },
-        {
-          "name": "Ecojustice Canada",
-          "n": 2
-        },
-        {
-          "name": "GREENPEACE CANADA",
-          "n": 2
-        },
-        {
-          "name": "Sturgeon Lake Cree Nation",
-          "n": 2
-        },
-        {
-          "name": "Epekwitk Assembly of Councils Inc. (L'nuey)",
-          "n": 2
-        },
-        {
-          "name": {
-            "en": "Food, Health & Consumer Products of Canada",
-            "fr": "Produits alimentaires, de santé et de consommation du Canada"
-          },
-          "n": 1
-        },
-        {
-          "name": {
-            "en": "Canadian Institute of Quantity Surveyors",
-            "fr": "Institut canadien des économistes en construction"
-          },
-          "n": 1
-        },
-        {
-          "name": "Ashini Consultants",
-          "n": 1
-        },
-        {
-          "name": {
-            "en": "David Suzuki Foundation",
-            "fr": "Fondation David Suzuki"
-          },
-          "n": 1
-        },
-        {
-          "name": "Association of Home Appliance Manufacturers",
-          "n": 1
-        }
-      ],
-      "recent": [
-        {
-          "comlogId": "706292",
-          "date": "2026-09-15",
-          "org": {
-            "en": "Canadian Parks and Wilderness Society",
-            "fr": "Société pour la nature et les parcs du Canada"
-          },
-          "dpoh": [
-            {
-              "name": "Julia Lisztwan",
-              "title": "Senior Policy Advisor",
-              "institution": "Prime Minister's Office (PMO)"
-            }
-          ]
-        },
-        {
-          "comlogId": "697937",
-          "date": "2026-08-12",
-          "org": "Canada's Building Trade Unions",
-          "dpoh": [
-            {
-              "name": "Keiran Gibbs",
-              "title": "Chief of Staff to the Minister",
-              "institution": "Employment and Social Development Canada (ESDC)"
-            },
-            {
-              "name": "Miles Wu",
-              "title": "Senior Policy Advisor to the Minister of Jobs and Families",
-              "institution": "Employment and Social Development Canada (ESDC)"
-            },
-            {
-              "name": "Sebastian Clarke",
-              "title": "Director",
-              "institution": "Employment and Social Development Canada (ESDC)"
-            }
-          ]
-        },
-        {
-          "comlogId": "697935",
-          "date": "2026-08-12",
-          "org": "Canada's Building Trade Unions",
-          "dpoh": [
-            {
-              "name": "Paul Moen",
-              "title": "Chief of Staff",
-              "institution": "Innovation, Science and Economic Development Canada (ISED)"
-            }
-          ]
-        },
-        {
-          "comlogId": "699077",
-          "date": "2026-08-07",
-          "org": {
-            "en": "Quebec Environmental Law Centre",
-            "fr": "Centre québécois du droit de l'environnement"
-          },
-          "dpoh": [
-            {
-              "name": "Patrick Bonin",
-              "title": "Député",
-              "institution": "House of Commons"
-            }
-          ]
-        },
-        {
-          "comlogId": "698538",
-          "date": "2026-07-28",
-          "org": {
-            "en": "Canadian Women's Chamber of Commerce",
-            "fr": "Chambre de commerce des Femmes Canadiennes"
-          },
-          "dpoh": [
-            {
-              "name": "Alana Powell",
-              "title": "Senior Policy Advisor",
-              "institution": "Employment and Social Development Canada (ESDC)"
-            }
-          ]
-        },
-        {
-          "comlogId": "698076",
-          "date": "2026-07-22",
-          "org": "Oil Sands Alliance Inc. (formerly Pathways Alliance Inc.)",
-          "dpoh": [
-            {
-              "name": "Nasser Haidar",
-              "title": "Senior Policy Advisor",
-              "institution": "Privy Council Office (PCO)"
-            },
-            {
-              "name": "Galen Richardson",
-              "title": "Director of Stakeholder Relations",
-              "institution": "Privy Council Office (PCO)"
-            }
-          ]
-        },
-        {
-          "comlogId": "698535",
-          "date": "2026-07-08",
-          "org": {
-            "en": "Canadian Women's Chamber of Commerce",
-            "fr": "Chambre de commerce des Femmes Canadiennes"
-          },
-          "dpoh": [
-            {
-              "name": "Alana Powell",
-              "title": "Senior Policy Advisor",
-              "institution": "Employment and Social Development Canada (ESDC)"
-            }
-          ]
-        },
-        {
-          "comlogId": "695634",
-          "date": "2026-07-08",
-          "org": "Canada's Building Trade Unions",
-          "dpoh": [
-            {
-              "name": "Paul Thompson",
-              "title": "Deputy Minister",
-              "institution": "Employment and Social Development Canada (ESDC)"
-            },
-            {
-              "name": "Michael MacPhee",
-              "title": "Assistant Deputy Minister",
-              "institution": "Employment and Social Development Canada (ESDC)"
-            }
-          ]
-        },
-        {
-          "comlogId": "692165",
-          "date": "2026-07-06",
-          "org": {
-            "en": "Food, Health & Consumer Products of Canada",
-            "fr": "Produits alimentaires, de santé et de consommation du Canada"
-          },
-          "dpoh": [
-            {
-              "name": "Gelen Richardson",
-              "title": "Director of Stakeholder Relations",
-              "institution": "Privy Council Office (PCO)"
-            },
-            {
-              "name": "Elysee Atangana",
-              "title": "Policy Advisor",
-              "institution": "Privy Council Office (PCO)"
-            }
-          ]
-        },
-        {
-          "comlogId": "698534",
-          "date": "2026-06-30",
-          "org": {
-            "en": "Canadian Women's Chamber of Commerce",
-            "fr": "Chambre de commerce des Femmes Canadiennes"
-          },
-          "dpoh": [
-            {
-              "name": "Yasir Naqvi",
-              "title": "Member of Parliament",
-              "institution": "House of Commons"
-            }
-          ]
-        }
-      ]
-    },
     "C-10": {
       "total": 23,
       "orgTotal": 3,
@@ -4898,138 +5374,6 @@
               "name": "Lisa Jorgensen",
               "title": "Director of Global Affairs",
               "institution": "Prime Minister's Office (PMO)"
-            }
-          ]
-        }
-      ]
-    },
-    "C-36": {
-      "total": 7,
-      "orgTotal": 5,
-      "orgs": [
-        {
-          "name": "Google Canada Corporation",
-          "n": 3
-        },
-        {
-          "name": "LinkedIn Technology Canada Inc.",
-          "n": 1
-        },
-        {
-          "name": "Netflix Services Canada ULC",
-          "n": 1
-        },
-        {
-          "name": "Kyndryl Canada Limited",
-          "n": 1
-        },
-        {
-          "name": "Lyft Canada Inc.",
-          "n": 1
-        }
-      ],
-      "recent": [
-        {
-          "comlogId": "702122",
-          "date": "2026-09-23",
-          "org": "LinkedIn Technology Canada Inc.",
-          "dpoh": [
-            {
-              "name": "Anushka Kurian",
-              "title": "Director of Policy",
-              "institution": "Innovation, Science and Economic Development Canada (ISED)"
-            },
-            {
-              "name": "Simon Wood",
-              "title": "Senior Parliamentary Affairs Advisor",
-              "institution": "Innovation, Science and Economic Development Canada (ISED)"
-            }
-          ]
-        },
-        {
-          "comlogId": "700215",
-          "date": "2026-09-02",
-          "org": "Lyft Canada Inc.",
-          "dpoh": [
-            {
-              "name": "Simon Wood",
-              "title": "Senior Parlementary Affairs Advisor",
-              "institution": "Innovation, Science and Economic Development Canada (ISED)"
-            }
-          ]
-        },
-        {
-          "comlogId": "701348",
-          "date": "2026-08-25",
-          "org": "Google Canada Corporation",
-          "dpoh": [
-            {
-              "name": "Anushka Kurian",
-              "title": "Director of Policy",
-              "institution": "Innovation, Science and Economic Development Canada (ISED)"
-            },
-            {
-              "name": "Simon Wood",
-              "title": "Senior Parliamentary Affairs Advisor",
-              "institution": "Innovation, Science and Economic Development Canada (ISED)"
-            }
-          ]
-        },
-        {
-          "comlogId": "700882",
-          "date": "2026-08-24",
-          "org": "Kyndryl Canada Limited",
-          "dpoh": [
-            {
-              "name": "Jeffrey Li",
-              "title": "Deputy Director of Policy, Ministers Office",
-              "institution": "Finance Canada (FIN)"
-            }
-          ]
-        },
-        {
-          "comlogId": "701092",
-          "date": "2026-08-17",
-          "org": "Netflix Services Canada ULC",
-          "dpoh": [
-            {
-              "name": "Simon Wood",
-              "title": "Senior Parlementary Affairs Advisor",
-              "institution": "Innovation, Science and Economic Development Canada (ISED)"
-            }
-          ]
-        },
-        {
-          "comlogId": "701315",
-          "date": "2026-08-06",
-          "org": "Google Canada Corporation",
-          "dpoh": [
-            {
-              "name": "Anushka Kurian",
-              "title": "Director of Policy",
-              "institution": "Innovation, Science and Economic Development Canada (ISED)"
-            },
-            {
-              "name": "Simon Wood",
-              "title": "Senior Parliamentary Affairs Advisor",
-              "institution": "Innovation, Science and Economic Development Canada (ISED)"
-            }
-          ]
-        },
-        {
-          "comlogId": "698174",
-          "date": "2026-07-09",
-          "org": "Google Canada Corporation",
-          "dpoh": [
-            {
-              "name": "Anushka Kurian",
-              "title": "Director of Policy",
-              "institution": "Innovation, Science and Economic Development Canada (ISED)"
-            },
-            {
-              "name": "Simon Wood",
-              "title": "Senior Parliamentary Affairs Advisor",
-              "institution": "Innovation, Science and Economic Development Canada (ISED)"
             }
           ]
         }
@@ -5939,59 +6283,6 @@
               "name": "Kim Pate",
               "title": "Canadian Senator",
               "institution": "Senate of Canada"
-            }
-          ]
-        }
-      ]
-    },
-    "S-233": {
-      "total": 3,
-      "orgTotal": 1,
-      "orgs": [
-        {
-          "name": "CANADIAN NURSES ASSOCIATION/ASSOCIATION DES INFIRMIERES ET INFIRMIERS DU CANADA(CNA)",
-          "n": 3
-        }
-      ],
-      "recent": [
-        {
-          "comlogId": "694971",
-          "date": "2026-07-14",
-          "org": "CANADIAN NURSES ASSOCIATION/ASSOCIATION DES INFIRMIERES ET INFIRMIERS DU CANADA(CNA)",
-          "dpoh": [
-            {
-              "name": "Raquel Dancho",
-              "title": "Member of Parliament",
-              "institution": "House of Commons"
-            }
-          ]
-        },
-        {
-          "comlogId": "662485",
-          "date": "2025-12-09",
-          "org": "CANADIAN NURSES ASSOCIATION/ASSOCIATION DES INFIRMIERES ET INFIRMIERS DU CANADA(CNA)",
-          "dpoh": [
-            {
-              "name": "Roy Karam",
-              "title": "Senior Policy Advisor",
-              "institution": "Health Canada (HC)"
-            }
-          ]
-        },
-        {
-          "comlogId": "662483",
-          "date": "2025-12-09",
-          "org": "CANADIAN NURSES ASSOCIATION/ASSOCIATION DES INFIRMIERES ET INFIRMIERS DU CANADA(CNA)",
-          "dpoh": [
-            {
-              "name": "Todd Doherty",
-              "title": "Member of Parliament",
-              "institution": "House of Commons"
-            },
-            {
-              "name": "Dan Mazier",
-              "title": "Member of Parliament",
-              "institution": "House of Commons"
             }
           ]
         }

@@ -248,7 +248,7 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
       </div>
       <div class="filter-group">
         <button class="filter-hamburger" id="stepFilterBtn" onclick="toggleFilterPanel('step')" aria-expanded="false">☰ <span data-i18n="filter.etapes">Chambre</span></button>
-        <div class="step-filters" id="stepFilters"><!--ssr--><span class="step-chip " onclick="setBillsStepFilter('commons')">Chambre des communes</span><span class="step-chip " onclick="setBillsStepFilter('senate')">Sénat</span><span class="step-chip lob-chip " onclick="setBillsLobbyFilter()" title="Projets avec des communications déclarées au Commissariat au lobbying">Lobbying <b>52</b></span><span class="step-chip om-chip " onclick="setBillsOmnibusFilter()" title="Projets qui modifient plusieurs lois différentes à la fois, une par partie">Omnibus <b>17</b></span><span class="step-chip pop-chip " onclick="toggleBillsPopular()" title="Classés selon le nombre de demandes d’explication des citoyens">🚀 Les plus populaires</span><!--/ssr--></div>
+        <div class="step-filters" id="stepFilters"><!--ssr--><span class="step-chip " onclick="setBillsStepFilter('commons')">Chambre des communes</span><span class="step-chip " onclick="setBillsStepFilter('senate')">Sénat</span><span class="step-chip lob-chip " onclick="setBillsLobbyFilter()" title="Projets avec des communications déclarées au Commissariat au lobbying">Lobbying <b>54</b></span><span class="step-chip om-chip " onclick="setBillsOmnibusFilter()" title="Projets qui modifient plusieurs lois différentes à la fois, une par partie">Omnibus <b>17</b></span><span class="step-chip pop-chip " onclick="toggleBillsPopular()" title="Classés selon le nombre de demandes d’explication des citoyens">🚀 Les plus populaires</span><!--/ssr--></div>
       </div>
     </div>
     <p class="tous-votes" id="lienTousVotes"><a data-view="votes" href="/votes" data-i18n="projets.tousvotes">Tous les votes nominaux, motions comprises →</a></p>
@@ -259,7 +259,7 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
       <span class="ab-title">Loi concernant certaines mesures visant à renforcer l'économie</span>
       
       <button type="button" class="ab-omni" onclick="event.stopPropagation(); setBillsOmnibusFilter(true)" title="Projet omnibus — 3 parties, 8 sections : il modifie plusieurs lois différentes. Cliquer pour ne voir que les omnibus">Omnibus · 3 parties</button>
-      <span class="ab-lob" title="99 communications de lobbying déclarées">99</span>
+      <span class="ab-lob" title="114 communications de lobbying déclarées">114</span>
       <span class="depute-party" style="background:#D71920; color:#fff">LPC</span>
       <span class="status-pill status-encours">En cours</span>
       <span class="ab-caret">▾</span>
@@ -299,14 +299,18 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
         <div class="lob" id="lob-14223396" onclick="toggleLobbying(this, event)">
     <div class="lob-head">
       <span class="lob-title">Lobbying déclaré</span>
-      <span class="lob-count">99 communications · 11 organisations</span>
-      <span class="lob-asof">au 16 nov. 2026</span>
+      <span class="lob-count">114 communications · 14 organisations</span>
+      <span class="lob-asof">au 7 déc. 2026</span>
       <span class="lob-toggle">les 10 plus récentes +</span>
     </div>
     <div class="lob-orgs"><span class="lob-org">Canadian Pacific Railway Company<b>22</b></span><span class="lob-org">Saskatchewan Association of Rural Municipalities<b>22</b></span><span class="lob-org">ÉLECTRICITÉ CANADA<b>20</b></span><span class="lob-org">Environmental Defence Canada<b>18</b></span><span class="lob-org">Société pour la nature et les parcs du Canada<b>7</b></span></div>
     <div class="lob-body">
-      <div class="lob-orgs" style="margin:0 0 10px;"><span class="lob-org">British Columbia Maritime Employers Association<b>2</b></span><span class="lob-org">L'Association Internationale Des Hydrogéologues - Section Nationale Canadienne Inc.<b>2</b></span><span class="lob-org">Ontario Federation of Anglers and Hunters Membership<b>2</b></span><span class="lob-org">Association Canadienne des Producteurs Pétroliers<b>2</b></span><span class="lob-org">Fondation David Suzuki<b>1</b></span><span class="lob-org">Skeena Watershed Conservation Coalition<b>1</b></span></div>
-      <a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=711101" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+      <div class="lob-orgs" style="margin:0 0 10px;"><span class="lob-org">Canpotex Limited<b>5</b></span><span class="lob-org">Skeena Watershed Conservation Coalition<b>5</b></span><span class="lob-org">Imperial Oil Limited<b>3</b></span><span class="lob-org">Association Canadienne des Producteurs Pétroliers<b>3</b></span><span class="lob-org">Karpowership Global FZCO<b>2</b></span><span class="lob-org">British Columbia Maritime Employers Association<b>2</b></span><span class="lob-org">L'Association Internationale Des Hydrogéologues - Section Nationale Canadienne Inc.<b>2</b></span><span class="lob-org">Ontario Federation of Anglers and Hunters Membership<b>2</b></span><span class="lob-org">Fondation David Suzuki<b>1</b></span></div>
+      <a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=712610" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+      <div class="lob-when">2026-10-29 · House of Commons</div>
+      <div class="lob-who">Association Canadienne des Producteurs Pétroliers</div>
+      <div class="lob-met">A rencontré : Corey Hogan — Parliamentary Secretary to the Minister of Energy and Natural Resources</div>
+    </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=711101" target="_blank" rel="noopener" onclick="event.stopPropagation()">
       <div class="lob-when">2026-10-29 · House of Commons</div>
       <div class="lob-who">Société pour la nature et les parcs du Canada</div>
       <div class="lob-met">A rencontré : Leah Gazan — Member of the House of Commons</div>
@@ -342,12 +346,8 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
       <div class="lob-when">2026-10-29 · Environment and Climate Change Canada (ECCC)</div>
       <div class="lob-who">Environmental Defence Canada</div>
       <div class="lob-met">A rencontré : Mollie Johnson — Deputy Minister ECCC</div>
-    </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=708716" target="_blank" rel="noopener" onclick="event.stopPropagation()">
-      <div class="lob-when">2026-10-29 · House of Commons</div>
-      <div class="lob-who">Environmental Defence Canada</div>
-      <div class="lob-met">A rencontré : Leah Gazan — Member of Parliament</div>
     </a>
-      <p class="lob-note">Communications déclarées au Commissariat au lobbying du Canada qui nomment ce projet de loi. Le lobbying est une activité légale et publiquement enregistrée — ce décompte est un fait, pas un verdict. On ne compte que les communications dont la description nomme le numéro <em>et</em> le titre du projet : le total réel peut être plus élevé. Archive du registre lue le 16 novembre 2026 ; le Commissariat la republie environ tous les mois, et on la rafraîchit à la main.</p>
+      <p class="lob-note">Communications déclarées au Commissariat au lobbying du Canada qui nomment ce projet de loi. Le lobbying est une activité légale et publiquement enregistrée — ce décompte est un fait, pas un verdict. On ne compte que les communications dont la description nomme le numéro <em>et</em> le titre du projet : le total réel peut être plus élevé. Archive du registre lue le 7 décembre 2026 ; le Commissariat la republie environ tous les mois, et on la rafraîchit à la main.</p>
     </div>
   </div>
       </div>

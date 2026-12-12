@@ -248,7 +248,7 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
       </div>
       <div class="filter-group">
         <button class="filter-hamburger" id="stepFilterBtn" onclick="toggleFilterPanel('step')" aria-expanded="false">☰ <span data-i18n="filter.etapes">Chambre</span></button>
-        <div class="step-filters" id="stepFilters"><!--ssr--><span class="step-chip " onclick="setBillsStepFilter('commons')">Chambre des communes</span><span class="step-chip " onclick="setBillsStepFilter('senate')">Sénat</span><span class="step-chip lob-chip " onclick="setBillsLobbyFilter()" title="Projets avec des communications déclarées au Commissariat au lobbying">Lobbying <b>52</b></span><span class="step-chip om-chip " onclick="setBillsOmnibusFilter()" title="Projets qui modifient plusieurs lois différentes à la fois, une par partie">Omnibus <b>17</b></span><span class="step-chip pop-chip " onclick="toggleBillsPopular()" title="Classés selon le nombre de demandes d’explication des citoyens">🚀 Les plus populaires</span><!--/ssr--></div>
+        <div class="step-filters" id="stepFilters"><!--ssr--><span class="step-chip " onclick="setBillsStepFilter('commons')">Chambre des communes</span><span class="step-chip " onclick="setBillsStepFilter('senate')">Sénat</span><span class="step-chip lob-chip " onclick="setBillsLobbyFilter()" title="Projets avec des communications déclarées au Commissariat au lobbying">Lobbying <b>54</b></span><span class="step-chip om-chip " onclick="setBillsOmnibusFilter()" title="Projets qui modifient plusieurs lois différentes à la fois, une par partie">Omnibus <b>17</b></span><span class="step-chip pop-chip " onclick="toggleBillsPopular()" title="Classés selon le nombre de demandes d’explication des citoyens">🚀 Les plus populaires</span><!--/ssr--></div>
       </div>
     </div>
     <p class="tous-votes" id="lienTousVotes"><a data-view="votes" href="/votes" data-i18n="projets.tousvotes">Tous les votes nominaux, motions comprises →</a></p>
@@ -259,7 +259,7 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
       <span class="ab-title">Loi édictant la Loi sur le libre-échange et la mobilité de la main-d'œuvre au Canada et la Loi visant à bâtir le Canada</span>
       
       <button type="button" class="ab-omni" onclick="event.stopPropagation(); setBillsOmnibusFilter(true)" title="Projet omnibus — 2 parties : il modifie plusieurs lois différentes. Cliquer pour ne voir que les omnibus">Omnibus · 2 parties</button>
-      <span class="ab-lob" title="158 communications de lobbying déclarées">158</span>
+      <span class="ab-lob" title="160 communications de lobbying déclarées">160</span>
       <span class="depute-party" style="background:#D71920; color:#fff">LPC</span>
       <span class="status-pill status-sanctionne">Sanctionnée</span>
       <span class="ab-caret">▾</span>
@@ -299,14 +299,22 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
         <div class="lob" id="lob-13547622" onclick="toggleLobbying(this, event)">
     <div class="lob-head">
       <span class="lob-title">Lobbying déclaré</span>
-      <span class="lob-count">158 communications · 24 organisations</span>
-      <span class="lob-asof">au 16 nov. 2026</span>
+      <span class="lob-count">160 communications · 25 organisations</span>
+      <span class="lob-asof">au 7 déc. 2026</span>
       <span class="lob-toggle">les 10 plus récentes +</span>
     </div>
-    <div class="lob-orgs"><span class="lob-org">Association Canadienne des Producteurs Pétroliers<b>35</b></span><span class="lob-org">Aliment et boissons Canada<b>22</b></span><span class="lob-org">Association canadienne de la distribution de fruits et légumes<b>18</b></span><span class="lob-org">Société pour la nature et les parcs du Canada<b>15</b></span><span class="lob-org">Canada's Building Trade Unions<b>7</b></span></div>
+    <div class="lob-orgs"><span class="lob-org">Association Canadienne des Producteurs Pétroliers<b>35</b></span><span class="lob-org">Aliment et boissons Canada<b>22</b></span><span class="lob-org">Association canadienne de la distribution de fruits et légumes<b>18</b></span><span class="lob-org">Société pour la nature et les parcs du Canada<b>15</b></span><span class="lob-org">Canada's Building Trade Unions<b>8</b></span></div>
     <div class="lob-body">
-      <div class="lob-orgs" style="margin:0 0 10px;"><span class="lob-org">Treaty 8 First Nations of Alberta<b>7</b></span><span class="lob-org">Environmental Defence Canada<b>7</b></span><span class="lob-org">Confederacy of Treaty Six First Nations<b>6</b></span><span class="lob-org">Oil Sands Alliance Inc. (formerly Pathways Alliance Inc.)<b>5</b></span><span class="lob-org">Kee Tas Kee Now Tribal Council<b>5</b></span><span class="lob-org">Centre québécois du droit de l'environnement<b>4</b></span><span class="lob-org">Mushkegowuk Council<b>4</b></span><span class="lob-org">Canadian Association of Energy Contractors<b>4</b></span><span class="lob-org">Chambre de commerce des Femmes Canadiennes<b>3</b></span><span class="lob-org">Chiefs of Ontario<b>3</b></span><span class="lob-org">Ecojustice Canada<b>2</b></span><span class="lob-org">GREENPEACE CANADA<b>2</b></span><span class="lob-org">Sturgeon Lake Cree Nation<b>2</b></span><span class="lob-org">Epekwitk Assembly of Councils Inc. (L'nuey)<b>2</b></span><span class="lob-org">Produits alimentaires, de santé et de consommation du Canada<b>1</b></span><span class="lob-org">Institut canadien des économistes en construction<b>1</b></span><span class="lob-org">Ashini Consultants<b>1</b></span><span class="lob-org">Fondation David Suzuki<b>1</b></span><span class="lob-org">Association of Home Appliance Manufacturers<b>1</b></span></div>
-      <a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=706292" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+      <div class="lob-orgs" style="margin:0 0 10px;"><span class="lob-org">Treaty 8 First Nations of Alberta<b>7</b></span><span class="lob-org">Environmental Defence Canada<b>7</b></span><span class="lob-org">Confederacy of Treaty Six First Nations<b>6</b></span><span class="lob-org">Oil Sands Alliance Inc. (formerly Pathways Alliance Inc.)<b>5</b></span><span class="lob-org">Kee Tas Kee Now Tribal Council<b>5</b></span><span class="lob-org">Centre québécois du droit de l'environnement<b>4</b></span><span class="lob-org">Mushkegowuk Council<b>4</b></span><span class="lob-org">Canadian Association of Energy Contractors<b>4</b></span><span class="lob-org">Chambre de commerce des Femmes Canadiennes<b>3</b></span><span class="lob-org">Chiefs of Ontario<b>3</b></span><span class="lob-org">Ecojustice Canada<b>2</b></span><span class="lob-org">GREENPEACE CANADA<b>2</b></span><span class="lob-org">Sturgeon Lake Cree Nation<b>2</b></span><span class="lob-org">Epekwitk Assembly of Councils Inc. (L'nuey)<b>2</b></span><span class="lob-org">Association miniere des Territoires du Nord-Ouest et du Nunavut<b>1</b></span><span class="lob-org">Produits alimentaires, de santé et de consommation du Canada<b>1</b></span><span class="lob-org">Institut canadien des économistes en construction<b>1</b></span><span class="lob-org">Ashini Consultants<b>1</b></span><span class="lob-org">Fondation David Suzuki<b>1</b></span><span class="lob-org">Association of Home Appliance Manufacturers<b>1</b></span></div>
+      <a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=715116" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+      <div class="lob-when">2026-11-17 · Senate of Canada</div>
+      <div class="lob-who">Association miniere des Territoires du Nord-Ouest et du Nunavut</div>
+      <div class="lob-met">A rencontré : Pat Duncan — Senator</div>
+    </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=712861" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+      <div class="lob-when">2026-10-22 · Employment and Social Development Canada (ESDC)</div>
+      <div class="lob-who">Canada's Building Trade Unions</div>
+      <div class="lob-met">A rencontré : Miles Wu — Senior Policy Advisor to the Minister of Jobs and Families</div>
+    </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=706292" target="_blank" rel="noopener" onclick="event.stopPropagation()">
       <div class="lob-when">2026-09-15 · Prime Minister's Office (PMO)</div>
       <div class="lob-who">Société pour la nature et les parcs du Canada</div>
       <div class="lob-met">A rencontré : Julia Lisztwan — Senior Policy Advisor</div>
@@ -338,16 +346,8 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
       <div class="lob-when">2026-07-08 · Employment and Social Development Canada (ESDC)</div>
       <div class="lob-who">Canada's Building Trade Unions</div>
       <div class="lob-met">A rencontré : Paul Thompson — Deputy Minister · Michael MacPhee — Assistant Deputy Minister</div>
-    </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=692165" target="_blank" rel="noopener" onclick="event.stopPropagation()">
-      <div class="lob-when">2026-07-06 · Privy Council Office (PCO)</div>
-      <div class="lob-who">Produits alimentaires, de santé et de consommation du Canada</div>
-      <div class="lob-met">A rencontré : Gelen Richardson — Director of Stakeholder Relations · Elysee Atangana — Policy Advisor</div>
-    </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=698534" target="_blank" rel="noopener" onclick="event.stopPropagation()">
-      <div class="lob-when">2026-06-30 · House of Commons</div>
-      <div class="lob-who">Chambre de commerce des Femmes Canadiennes</div>
-      <div class="lob-met">A rencontré : Yasir Naqvi — Member of Parliament</div>
     </a>
-      <p class="lob-note">Communications déclarées au Commissariat au lobbying du Canada qui nomment ce projet de loi. Le lobbying est une activité légale et publiquement enregistrée — ce décompte est un fait, pas un verdict. On ne compte que les communications dont la description nomme le numéro <em>et</em> le titre du projet : le total réel peut être plus élevé. Archive du registre lue le 16 novembre 2026 ; le Commissariat la republie environ tous les mois, et on la rafraîchit à la main.</p>
+      <p class="lob-note">Communications déclarées au Commissariat au lobbying du Canada qui nomment ce projet de loi. Le lobbying est une activité légale et publiquement enregistrée — ce décompte est un fait, pas un verdict. On ne compte que les communications dont la description nomme le numéro <em>et</em> le titre du projet : le total réel peut être plus élevé. Archive du registre lue le 7 décembre 2026 ; le Commissariat la republie environ tous les mois, et on la rafraîchit à la main.</p>
     </div>
   </div>
       </div>

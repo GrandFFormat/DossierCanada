@@ -248,7 +248,7 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
       </div>
       <div class="filter-group">
         <button class="filter-hamburger" id="stepFilterBtn" onclick="toggleFilterPanel('step')" aria-expanded="false">☰ <span data-i18n="filter.etapes">Chambre</span></button>
-        <div class="step-filters" id="stepFilters"><!--ssr--><span class="step-chip " onclick="setBillsStepFilter('commons')">Chambre des communes</span><span class="step-chip " onclick="setBillsStepFilter('senate')">Sénat</span><span class="step-chip lob-chip " onclick="setBillsLobbyFilter()" title="Projets avec des communications déclarées au Commissariat au lobbying">Lobbying <b>52</b></span><span class="step-chip om-chip " onclick="setBillsOmnibusFilter()" title="Projets qui modifient plusieurs lois différentes à la fois, une par partie">Omnibus <b>17</b></span><span class="step-chip pop-chip " onclick="toggleBillsPopular()" title="Classés selon le nombre de demandes d’explication des citoyens">🚀 Les plus populaires</span><!--/ssr--></div>
+        <div class="step-filters" id="stepFilters"><!--ssr--><span class="step-chip " onclick="setBillsStepFilter('commons')">Chambre des communes</span><span class="step-chip " onclick="setBillsStepFilter('senate')">Sénat</span><span class="step-chip lob-chip " onclick="setBillsLobbyFilter()" title="Projets avec des communications déclarées au Commissariat au lobbying">Lobbying <b>54</b></span><span class="step-chip om-chip " onclick="setBillsOmnibusFilter()" title="Projets qui modifient plusieurs lois différentes à la fois, une par partie">Omnibus <b>17</b></span><span class="step-chip pop-chip " onclick="toggleBillsPopular()" title="Classés selon le nombre de demandes d’explication des citoyens">🚀 Les plus populaires</span><!--/ssr--></div>
       </div>
     </div>
     <p class="tous-votes" id="lienTousVotes"><a data-view="votes" href="/votes" data-i18n="projets.tousvotes">Tous les votes nominaux, motions comprises →</a></p>
@@ -259,7 +259,7 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
       <span class="ab-title">Loi édictant la Loi sur la finance alignée sur le climat et apportant des modifications connexes à d’autres lois</span>
       
       <button type="button" class="ab-omni" onclick="event.stopPropagation(); setBillsOmnibusFilter(true)" title="Projet omnibus — 2 parties : il modifie plusieurs lois différentes. Cliquer pour ne voir que les omnibus">Omnibus · 2 parties</button>
-      <span class="ab-lob" title="24 communications de lobbying déclarées">24</span>
+      <span class="ab-lob" title="28 communications de lobbying déclarées">28</span>
       <span class="depute-party" style="background:#6D5BA6; color:#fff">GSI</span>
       <span class="status-pill status-encours">En cours</span>
       <span class="ab-caret">▾</span>
@@ -299,14 +299,30 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
         <div class="lob" id="lob-13702272" onclick="toggleLobbying(this, event)">
     <div class="lob-head">
       <span class="lob-title">Lobbying déclaré</span>
-      <span class="lob-count">24 communications · 3 organisations</span>
-      <span class="lob-asof">au 16 nov. 2026</span>
+      <span class="lob-count">28 communications · 3 organisations</span>
+      <span class="lob-asof">au 7 déc. 2026</span>
       <span class="lob-toggle">les 10 plus récentes +</span>
     </div>
-    <div class="lob-orgs"><span class="lob-org">Le Lobby Climatique des Citoyens du Canada<b>14</b></span><span class="lob-org">Saskatchewan Association of Rural Municipalities<b>9</b></span><span class="lob-org">Association Canadienne des Producteurs Pétroliers<b>1</b></span></div>
+    <div class="lob-orgs"><span class="lob-org">Le Lobby Climatique des Citoyens du Canada<b>18</b></span><span class="lob-org">Saskatchewan Association of Rural Municipalities<b>9</b></span><span class="lob-org">Association Canadienne des Producteurs Pétroliers<b>1</b></span></div>
     <div class="lob-body">
       
-      <a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=709897" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+      <a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=714923" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+      <div class="lob-when">2026-11-25 · Senate of Canada</div>
+      <div class="lob-who">Le Lobby Climatique des Citoyens du Canada</div>
+      <div class="lob-met">A rencontré : Mary Coyle — Senator · Megan Trower — Special Assistant to Senator Mary Coyle · Sarah Thomas — Director of Parliamentary Affairs for Senator Mary Coyle</div>
+    </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=714922" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+      <div class="lob-when">2026-11-25 · Senate of Canada</div>
+      <div class="lob-who">Le Lobby Climatique des Citoyens du Canada</div>
+      <div class="lob-met">A rencontré : Pat Duncan — Senator</div>
+    </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=714918" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+      <div class="lob-when">2026-11-24 · Senate of Canada</div>
+      <div class="lob-who">Le Lobby Climatique des Citoyens du Canada</div>
+      <div class="lob-met">A rencontré : Christine Sentongo-Andersen — Director of Parliamentary Affairs for Senator Dawn Anderson</div>
+    </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=714929" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+      <div class="lob-when">2026-11-04 · House of Commons</div>
+      <div class="lob-who">Le Lobby Climatique des Citoyens du Canada</div>
+      <div class="lob-met">A rencontré : Arielle Kayabaga — Member of Parliament · Peter Fragiskatos — Member of Parliament</div>
+    </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=709897" target="_blank" rel="noopener" onclick="event.stopPropagation()">
       <div class="lob-when">2026-10-15 · Senate of Canada</div>
       <div class="lob-who">Le Lobby Climatique des Citoyens du Canada</div>
       <div class="lob-met">A rencontré : Daryl Fridhandler — Senator · Patti LaBoucane-Benson — Senator · Paula Simons — Senator</div>
@@ -330,24 +346,8 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
       <div class="lob-when">2026-04-28 · Senate of Canada</div>
       <div class="lob-who">Le Lobby Climatique des Citoyens du Canada</div>
       <div class="lob-met">A rencontré : Clément Gignac — Senator · Toni Varone — Senator · Pierre Dalphond — Senator</div>
-    </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=681825" target="_blank" rel="noopener" onclick="event.stopPropagation()">
-      <div class="lob-when">2026-04-21 · House of Commons</div>
-      <div class="lob-who">Saskatchewan Association of Rural Municipalities</div>
-      <div class="lob-met">A rencontré : John Barlow — Member of Parliament</div>
-    </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=681824" target="_blank" rel="noopener" onclick="event.stopPropagation()">
-      <div class="lob-when">2026-04-21 · House of Commons</div>
-      <div class="lob-who">Saskatchewan Association of Rural Municipalities</div>
-      <div class="lob-met">A rencontré : John Barlow — Member of Parliament</div>
-    </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=681822" target="_blank" rel="noopener" onclick="event.stopPropagation()">
-      <div class="lob-when">2026-04-21 · House of Commons</div>
-      <div class="lob-who">Saskatchewan Association of Rural Municipalities</div>
-      <div class="lob-met">A rencontré : John Barlow — Member of Parliament</div>
-    </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=681818" target="_blank" rel="noopener" onclick="event.stopPropagation()">
-      <div class="lob-when">2026-04-21 · House of Commons</div>
-      <div class="lob-who">Saskatchewan Association of Rural Municipalities</div>
-      <div class="lob-met">A rencontré : John Barlow — Member of Parliament</div>
     </a>
-      <p class="lob-note">Communications déclarées au Commissariat au lobbying du Canada qui nomment ce projet de loi. Le lobbying est une activité légale et publiquement enregistrée — ce décompte est un fait, pas un verdict. On ne compte que les communications dont la description nomme le numéro <em>et</em> le titre du projet : le total réel peut être plus élevé. Archive du registre lue le 16 novembre 2026 ; le Commissariat la republie environ tous les mois, et on la rafraîchit à la main.</p>
+      <p class="lob-note">Communications déclarées au Commissariat au lobbying du Canada qui nomment ce projet de loi. Le lobbying est une activité légale et publiquement enregistrée — ce décompte est un fait, pas un verdict. On ne compte que les communications dont la description nomme le numéro <em>et</em> le titre du projet : le total réel peut être plus élevé. Archive du registre lue le 7 décembre 2026 ; le Commissariat la republie environ tous les mois, et on la rafraîchit à la main.</p>
     </div>
   </div>
       </div>

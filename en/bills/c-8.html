@@ -248,7 +248,7 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
       </div>
       <div class="filter-group">
         <button class="filter-hamburger" id="stepFilterBtn" onclick="toggleFilterPanel('step')" aria-expanded="false">☰ <span data-i18n="filter.etapes">Chamber</span></button>
-        <div class="step-filters" id="stepFilters"><!--ssr--><span class="step-chip " onclick="setBillsStepFilter('commons')">House of Commons</span><span class="step-chip " onclick="setBillsStepFilter('senate')">Senate</span><span class="step-chip lob-chip " onclick="setBillsLobbyFilter()" title="Bills with communications reported to the Commissioner of Lobbying">Lobbying <b>52</b></span><span class="step-chip om-chip " onclick="setBillsOmnibusFilter()" title="Bills that change several different acts at once, one per part">Omnibus <b>17</b></span><span class="step-chip pop-chip " onclick="toggleBillsPopular()" title="Sorted by number of explanation requests from citizens">🚀 Most popular</span><!--/ssr--></div>
+        <div class="step-filters" id="stepFilters"><!--ssr--><span class="step-chip " onclick="setBillsStepFilter('commons')">House of Commons</span><span class="step-chip " onclick="setBillsStepFilter('senate')">Senate</span><span class="step-chip lob-chip " onclick="setBillsLobbyFilter()" title="Bills with communications reported to the Commissioner of Lobbying">Lobbying <b>54</b></span><span class="step-chip om-chip " onclick="setBillsOmnibusFilter()" title="Bills that change several different acts at once, one per part">Omnibus <b>17</b></span><span class="step-chip pop-chip " onclick="toggleBillsPopular()" title="Sorted by number of explanation requests from citizens">🚀 Most popular</span><!--/ssr--></div>
       </div>
     </div>
     <p class="tous-votes" id="lienTousVotes"><a data-view="votes" href="/en/votes" data-i18n="projets.tousvotes">All recorded votes, motions included →</a></p>
@@ -259,7 +259,7 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
       <span class="ab-title">An Act respecting cyber security, amending the Telecommunications Act and making consequential amendments to other Acts</span>
       
       <button type="button" class="ab-omni" onclick="event.stopPropagation(); setBillsOmnibusFilter(true)" title="Omnibus bill — 2 parts: it changes several different acts. Click to show only omnibus bills">Omnibus · 2 parts</button>
-      <span class="ab-lob" title="32 reported lobbying communications">32</span>
+      <span class="ab-lob" title="33 reported lobbying communications">33</span>
       <span class="depute-party" style="background:#D71920; color:#fff">LPC</span>
       <span class="status-pill status-sanctionne">Assented to</span>
       <span class="ab-caret">▾</span>
@@ -301,17 +301,21 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
         <div class="lob" id="lob-13563649" onclick="toggleLobbying(this, event)">
     <div class="lob-head">
       <span class="lob-title">Registered lobbying</span>
-      <span class="lob-count">32 communications · 9 organizations</span>
-      <span class="lob-asof">as of Nov 16, 2026</span>
+      <span class="lob-count">33 communications · 10 organizations</span>
+      <span class="lob-asof">as of Dec 7, 2026</span>
       <span class="lob-toggle">the 10 most recent +</span>
     </div>
     <div class="lob-orgs"><span class="lob-org">Qorsa Corp.<b>6</b></span><span class="lob-org">Canadian Union of Public Employees<b>6</b></span><span class="lob-org">ELECTRICITY CANADA<b>5</b></span><span class="lob-org">Kyndryl Canada Limited<b>5</b></span><span class="lob-org">International Information System Security Certification Consortium, Inc. (ISC2)<b>4</b></span></div>
     <div class="lob-body">
-      <div class="lob-orgs" style="margin:0 0 10px;"><span class="lob-org">Amazon Web Services Canada, Inc.<b>2</b></span><span class="lob-org">Cisco Systems Canada Co.<b>2</b></span><span class="lob-org">Google Canada Corporation<b>1</b></span><span class="lob-org">Canadian Internet Registration Authority (CIRA)<b>1</b></span></div>
+      <div class="lob-orgs" style="margin:0 0 10px;"><span class="lob-org">Amazon Web Services Canada, Inc.<b>2</b></span><span class="lob-org">Cisco Systems Canada Co.<b>2</b></span><span class="lob-org">United States Chamber of Commerce<b>1</b></span><span class="lob-org">Google Canada Corporation<b>1</b></span><span class="lob-org">Canadian Internet Registration Authority (CIRA)<b>1</b></span></div>
       <a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=708953" target="_blank" rel="noopener" onclick="event.stopPropagation()">
       <div class="lob-when">2026-10-14 · Finance Canada (FIN)</div>
       <div class="lob-who">ELECTRICITY CANADA</div>
       <div class="lob-met">Met with : Robert Sample — Acting Associate Assistant Deputy Minister · Frank Lofranco — Deputy Commissioner · Rajiv Gupta — Associate Head</div>
+    </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=711992" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+      <div class="lob-when">2026-10-12 · Communications Security Establishment Canada (CSEC)</div>
+      <div class="lob-who">United States Chamber of Commerce</div>
+      <div class="lob-met">Met with : Rajiv Gupta — Head, Canadian Centre for Cyber Security</div>
     </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=704437" target="_blank" rel="noopener" onclick="event.stopPropagation()">
       <div class="lob-when">2026-09-29 · Innovation, Science and Economic Development Canada (ISED)</div>
       <div class="lob-who">Amazon Web Services Canada, Inc.</div>
@@ -344,12 +348,8 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
       <div class="lob-when">2026-04-07 · Federal Economic Development Agency for Southern Ontario (FedDev)</div>
       <div class="lob-who">Qorsa Corp.</div>
       <div class="lob-met">Met with : Salam Samara — Ontario Regional Advisor · Tanveerkaur Tur — Senior Advisor, Operations and Stakeholder Engagement</div>
-    </a><a class="lob-item" href="https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/cmmLgPblcVw?comlogId=679090" target="_blank" rel="noopener" onclick="event.stopPropagation()">
-      <div class="lob-when">2026-03-03 · Communications Security Establishment Canada (CSEC)</div>
-      <div class="lob-who">Qorsa Corp.</div>
-      <div class="lob-met">Met with : Sami Khoury — Senior Official, Communications Security Establishment</div>
     </a>
-      <p class="lob-note">Communications reported to the Office of the Commissioner of Lobbying that name this bill. Lobbying is a lawful, publicly registered activity — this count is a fact, not a verdict. Only communications whose description names both the bill number and its title are counted, so the real total may be higher. Registry archive read on November 16, 2026; the Commissioner republishes it about monthly, and we refresh it by hand.</p>
+      <p class="lob-note">Communications reported to the Office of the Commissioner of Lobbying that name this bill. Lobbying is a lawful, publicly registered activity — this count is a fact, not a verdict. Only communications whose description names both the bill number and its title are counted, so the real total may be higher. Registry archive read on December 7, 2026; the Commissioner republishes it about monthly, and we refresh it by hand.</p>
     </div>
   </div>
       </div>
