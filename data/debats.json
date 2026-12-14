@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-13T17:00:58.961Z",
+ "generatedAt": "2026-12-14T17:00:49.771Z",
  "source": "https://www.ourcommons.ca/Committees/fr/Meetings",
  "modele": "claude-haiku-4-5",
  "dernierPassage": {
   "appels": 2,
-  "entree": 87557,
-  "sortie": 2514,
-  "coutUSD": 0.1001
+  "entree": 85800,
+  "sortie": 1935,
+  "coutUSD": 0.0955
  },
  "joursLus": {
   "2026-11-25": "2026-12-13",
   "2026-11-24": "2026-12-13",
-  "2026-11-23": "2026-12-13",
-  "2026-11-20": "2026-12-13",
+  "2026-11-23": "2026-12-14",
+  "2026-11-20": "2026-12-14",
   "2026-11-19": "2026-12-06",
   "2026-11-18": "2026-12-02",
   "2026-11-17": "2026-12-02",
@@ -35,17 +35,17 @@
   "2026-10-23": "2026-11-26",
   "2026-10-22": "2026-11-26",
   "2026-11-27": "2026-12-13",
-  "2026-11-26": "2026-12-13",
-  "2026-11-30": "2026-12-13",
-  "2026-12-01": "2026-12-13",
+  "2026-11-26": "2026-12-14",
+  "2026-11-30": "2026-12-14",
+  "2026-12-01": "2026-12-14",
   "2026-12-04": "2026-12-12",
-  "2026-12-03": "2026-12-13",
+  "2026-12-03": "2026-12-14",
   "2026-12-02": "2026-12-12",
-  "2026-12-07": "2026-12-13",
+  "2026-12-07": "2026-12-14",
   "2026-12-11": "2026-12-12",
   "2026-12-10": "2026-12-12",
-  "2026-12-09": "2026-12-13",
-  "2026-12-08": "2026-12-13"
+  "2026-12-09": "2026-12-14",
+  "2026-12-08": "2026-12-14"
  },
  "seances": [
   {
@@ -434,7 +434,30 @@
    "session": "45-1",
    "reunion": 56,
    "heures": "11 h - 13 h 08 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/CHPC/reunion-56/temoignages",
+   "mots": 22349,
+   "resume": {
+    "puces": [
+     " David Fraser (McInnes Cooper) a demandé de supprimer l'interdiction générale aux moins de 16 ans car elle contrevient à l'alinéa 2b) de la Charte et n'atteint pas le seuil d'atteinte minimale; il recommande plutôt des exigences de sécurité dès la conception et des mécanismes de contrôle parental. ",
+     "Michael Karanicolas (Université Dalhousie) a proposé de remplacer le blocage par défaut par un régime où la commission examine au cas par cas si une plateforme présente des risques, et a recommandé de renforcer l'indépendance de la commission et l'accès des chercheurs aux données. ",
+     "Liam McKay-Argyriou (défenseur des jeunes) a soutenu l'adoption du projet de loi C-34, affirmant que les jeunes demandent l'action du Parlement pour leur sécurité en ligne et que la loi établit une obligation de diligence exécutoire envers les jeunes. ",
+     "David Morin (Université de Sherbrooke, Chaire UNESCO) a présenté des statistiques montrant que 74 % des jeunes de 15 à 24 ans sont exposés à du contenu haineux ou violent, et que les jeunes subissent des préjudices graves documentés; il a recommandé que la Commission assume une responsabilité dans l'analyse des risques. ",
+     "Taylor Owen (Université McGill) a précisé que le projet de loi n'oblige pas le retrait des propos haineux mais l'encadrement de leur amplification; il recommande que l'exemption soit subordonnée à une norme minimale, que la commission soit plus indépendante et que les chercheurs aient accès à d'autres données. "
+    ],
+    "pucesEn": [
+     "David Fraser (McInnes Cooper) asked to remove the blanket ban on under-16s as it violates section 2(b) of the Charter and fails the minimal impairment test; he recommends safety-by-design requirements and parental control mechanisms instead. ",
+     "Michael Karanicolas (Dalhousie University) proposed replacing the default platform blocking with a regime where the commission examines case-by-case whether a platform poses risks to youth, and recommended strengthening commission independence and researcher data access. ",
+     "Liam McKay-Argyriou (youth advocate) supported Bill C-34's adoption, stating youth demand Parliament's action for online safety and the bill establishes enforceable due diligence toward young people. ",
+     "David Morin (Université de Sherbrooke, UNESCO Chair) presented statistics showing 74% of youth aged 15–24 are exposed to hate or violent content, and youth suffer documented serious harms; he recommended the Commission assume responsibility in risk analysis. ",
+     "Taylor Owen (McGill University) clarified the bill does not mandate removal of hate speech but regulates its amplification; he recommends exemptions be tied to minimum standards, the commission be more independent, and researchers have access to additional data. "
+    ],
+    "votes": [],
+    "aSuivre": null,
+    "aSuivreEn": null
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-14T17:00:48.348Z",
+   "rejets": 0
   },
   {
    "id": "HUMA-45-1-58",
@@ -493,7 +516,40 @@
    "session": "45-1",
    "reunion": 48,
    "heures": "8 h 18 - 10 h 30 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/JUST/reunion-48/temoignages",
+   "mots": 22154,
+   "resume": {
+    "puces": [
+     "Dre Ramona Coelho (médecin de famille) a demandé de retirer les demandes anticipées du projet de loi C-41, les considérant insuffisamment sûres pour les personnes atteintes de démence : seuls 13,6 % des patients avaient reçu des soins palliatifs avant d'accéder à l'aide médicale à mourir en Ontario.",
+     "L'hon. Lisa Raitt a soulevé trois préoccupations : la capacité à consentir au moment du diagnostic est douteuse en raison du choc et de la peur ; le fardeau repose sur les proches aidants pour déterminer quand administrer l'aide ; les comportements réactifs des personnes atteintes de démence compliquent l'administration sécuritaire.",
+     "Dr Obaidullah Khan (Canadian Muslim Healthcare Network) s'oppose au régime de demandes anticipées, le jugeant distinct de l'exclusion de la maladie mentale, et demande qu'on examine séparément ces deux questions, craignant l'incertitude clinique.",
+     "Dr Timothy Holland soutient que les demandes anticipées, bien étudiées depuis des années, nécessitent une évaluation rigoureuse de trois conditions à l'administration : incapacité, manifestations cliniques et souffrances intolérables actuelles éprouvées par la personne.",
+     "Dr Romayne Gallagher affirme que les personnes diagnostiquées surestiment leur future souffrance en raison de biais psychologiques ; les personnes atteintes de démence modérée évaluent leur qualité de vie meilleure que ne l'anticipent les autres."
+    ],
+    "pucesEn": [
+     "Dr. Ramona Coelho (family physician) asked to remove advance requests from Bill C-41, considering them insufficiently safe for people with dementia: only 13.6% of patients had received palliative care before accessing medical assistance in dying in Ontario.",
+     "The Hon. Lisa Raitt raised three concerns: the capacity to consent at time of diagnosis is doubtful due to shock and fear; the burden falls on caregivers to determine when to administer assistance; reactive behaviours of people with dementia complicate safe administration.",
+     "Dr. Obaidullah Khan (Canadian Muslim Healthcare Network) opposes the advance requests regime, viewing it as distinct from mental illness exclusion, and asks that these two issues be examined separately, fearing clinical uncertainty.",
+     "Dr. Timothy Holland contends that advance requests, well-studied for years, require rigorous evaluation of three conditions at administration: incapacity, clinical manifestations, and intolerable suffering presently experienced by the person.",
+     "Dr. Romayne Gallagher states that people newly diagnosed overestimate their future suffering due to psychological biases; people with moderate dementia rate their quality of life better than others anticipate."
+    ],
+    "votes": [
+     {
+      "objet": "Motion de Tamara Jansen : demander la production des documents du Bureau du coroner en chef de l'Ontario relatifs aux cas examinés par la Dre Coelho et non publiés par le Comité ontarien d'examen des décès liés à l'aide médicale à mourir.",
+      "objetEn": "Motion by Tamara Jansen: request production of documents from the Office of the Chief Coroner of Ontario relating to cases examined by Dr. Coelho and not published by the Ontario Review Committee for medically assisted deaths.",
+      "pour": 0,
+      "contre": 0,
+      "abstentions": 0,
+      "resultat": "adopte",
+      "appelNominal": false
+     }
+    ],
+    "aSuivre": "L'étude article par article du projet de loi C-41 reprendra à la prochaine réunion du Comité ; les amendements au projet de loi C-29 doivent être soumis au plus tard le 30 novembre 2026 à midi ; le ministre de la Justice Sean Fraser est invité à comparaître de nouveau (avis de motion).",
+    "aSuivreEn": "Article-by-article study of Bill C-41 to resume at next Committee meeting; amendments to Bill C-29 to be submitted by November 30, 2026 at noon; Minister of Justice Sean Fraser invited to appear again (notice of motion)."
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-14T17:00:36.418Z",
+   "rejets": 0
   },
   {
    "id": "NDDN-45-1-54",
