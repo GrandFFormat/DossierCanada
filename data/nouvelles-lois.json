@@ -31,11 +31,11 @@
    },
    "fr": {
     "titre": "Impôt fédéral : le premier taux baisse à 14 % et la TPS est remboursée sur une première maison neuve",
-    "texte": "Le taux d’impôt fédéral de la première tranche de revenu passe à 14,5 % pour 2025 et à 14 % à compter de 2026. Une personne qui achète une première habitation neuve peut récupérer la TPS jusqu’à 50 000 $ si le prix ne dépasse pas 1 000 000 $, avec un remboursement réduit entre 1 000 000 $ et 1 500 000 $. Cela vise les contrats conclus du 20 mars 2025 à la fin de 2030. La redevance fédérale sur les combustibles est abrogée et cesse de s’appliquer depuis le 1er avril 2025."
+    "texte": "Le taux d’impôt fédéral de la première tranche de revenu passe à 14,5 % pour 2025 et à 14 % à compter de 2026. Une personne qui achète une première habitation neuve peut récupérer la TPS jusqu’à 50 000 $ si le prix ne dépasse pas 1 000 000 $, avec un remboursement réduit entre 1 000 000 $ et 1 500 000 $. Cela vise les contrats conclus du 20 mars 2025 à la fin de 2030. La redevance fédérale sur les combustibles cesse de s’appliquer depuis le 1er avril 2025."
    },
    "en": {
     "titre": "Federal tax: the lowest rate drops to 14% and GST is refunded on a first new home",
-    "texte": "The federal tax rate on the first income bracket drops to 14.5% for 2025 and to 14% from 2026 on. First-time buyers of a new home can get back up to $50,000 in GST if the price is $1,000,000 or less, with a reduced rebate between $1,000,000 and $1,500,000. This covers agreements signed from March 20, 2025 to the end of 2030. The federal fuel charge is repealed and stops applying as of April 1, 2025."
+    "texte": "The federal tax rate on the first income bracket drops to 14.5% for 2025 and to 14% from 2026 on. First-time buyers of a new home can get back up to $50,000 in GST if the price is $1,000,000 or less, with a reduced rebate between $1,000,000 and $1,500,000. This covers agreements signed from March 20, 2025 to the end of 2030. The federal fuel charge stops applying as of April 1, 2025."
    },
    "etapes": [
     {
@@ -68,7 +68,7 @@
     "en": "S.C. 2026, c. 3"
    },
    "fr": {
-    "titre": "Budget 2025 : crédit pour les préposés aux bénéficiaires, fin de la taxe sur les logements sous-utilisés",
+    "titre": "Budget 2025 : crédit pour les préposés aux services de soutien à la personne, fin de la taxe sur les logements sous-utilisés",
     "texte": "Les préposés aux services de soutien à la personne reçoivent un crédit d’impôt de 5 % de leur salaire admissible, jusqu’à 1 100 $ par année, de 2026 à 2030, sauf pour le travail fait à Terre-Neuve-et-Labrador, aux Territoires du Nord-Ouest et en Colombie-Britannique. La Prestation canadienne pour les personnes handicapées n’est plus imposable. La taxe sur les logements sous-utilisés prend fin à compter de 2025 et la taxe de luxe sur les avions et les bateaux est abolie. Postes Canada fixe désormais elle-même ses tarifs postaux, depuis le 22 juin 2026."
    },
    "en": {
@@ -93,8 +93,8 @@
     },
     {
      "date": null,
-     "fr": "Autres sections en attente d’un décret, dont les fonds de chèques disponibles tout de suite et le système bancaire axé sur les consommateurs",
-     "en": "Other divisions awaiting an order, including immediate access to cheque funds and consumer-driven banking"
+     "fr": "Autres sections en attente d’un décret, dont une plus grande part des chèques déposés disponible tout de suite et le système bancaire axé sur les consommateurs",
+     "en": "Other divisions awaiting an order, including a larger share of deposited cheques available right away and consumer-driven banking"
     }
    ]
   },
@@ -106,12 +106,12 @@
     "en": "S.C. 2026, c. 4"
    },
    "fr": {
-    "titre": "Asile : une demande faite plus d’un an après l’arrivée n’est plus entendue",
-    "texte": "Une demande d’asile n’est plus renvoyée à la Commission de l’immigration et du statut de réfugié si la personne est entrée au Canada après le 24 juin 2020 et l’a faite plus d’un an après son arrivée. Même règle pour une personne entrée par la frontière terrestre avec les États-Unis ailleurs qu’à un poste frontalier et qui a dépassé le délai prévu par règlement. Ces règles visent les demandes faites depuis le 3 juin 2025. Le gouvernement peut aussi suspendre ou annuler des demandes et des documents d’immigration dans l’intérêt public. La Garde côtière relève maintenant de la Défense nationale."
+    "titre": "Asile : une demande faite plus d’un an après l’arrivée n’est plus envoyée à la CISR",
+    "texte": "Une demande d’asile n’est plus renvoyée à la Commission de l’immigration et du statut de réfugié si la personne est entrée au Canada après le 24 juin 2020 et l’a faite plus d’un an après son arrivée, sauf exceptions prévues par règlement. Même règle pour une personne entrée par la frontière terrestre avec les États-Unis ailleurs qu’à un poste frontalier et qui a dépassé le délai prévu par règlement. Ces règles visent les demandes faites depuis le 3 juin 2025. Le gouvernement peut aussi suspendre ou annuler des demandes et des documents d’immigration dans l’intérêt public. La Garde côtière relève maintenant de la Défense nationale."
    },
    "en": {
-    "titre": "Asylum: claims made more than a year after arrival are no longer heard",
-    "texte": "An asylum claim is no longer referred to the Immigration and Refugee Board if the person entered Canada after June 24, 2020 and made the claim more than one year after arriving. The same applies to someone who crossed the land border with the United States away from a port of entry and missed the time limit set by regulation. These rules apply to claims made since June 3, 2025. The government can also suspend or cancel immigration applications and documents in the public interest. The Coast Guard now falls under National Defence."
+    "titre": "Asylum: claims made more than a year after arrival are no longer sent to the IRB",
+    "texte": "An asylum claim is no longer referred to the Immigration and Refugee Board if the person entered Canada after June 24, 2020 and made the claim more than one year after arriving, except as provided by regulation. The same applies to someone who crossed the land border with the United States away from a port of entry and missed the time limit set by regulation. These rules apply to claims made since June 3, 2025. The government can also suspend or cancel immigration applications and documents in the public interest. The Coast Guard now falls under National Defence."
    },
    "etapes": [
     {
@@ -166,11 +166,11 @@
    },
    "fr": {
     "titre": "Dépenses fédérales : 86,4 milliards pour commencer 2026-2027",
-    "texte": "La loi autorise le gouvernement à dépenser jusqu’à 86 422 679 148 $ pour l’exercice qui se termine le 31 mars 2027. Il s’agit de crédits provisoires : une fraction du budget principal des dépenses, en attendant l’adoption de l’ensemble des crédits de l’année."
+    "texte": "La loi autorise le gouvernement à dépenser jusqu’à 86 422 679 148 $ pour l’exercice qui se termine le 31 mars 2027. Il s’agit de crédits provisoires : une fraction des crédits votés du budget principal des dépenses, en attendant l’adoption de l’ensemble des crédits de l’année."
    },
    "en": {
     "titre": "Federal spending: $86.4 billion to start 2026-27",
-    "texte": "The act authorizes the government to spend up to $86,422,679,148 for the fiscal year ending March 31, 2027. This is interim supply: a share of the Main Estimates, until the full year’s spending is approved."
+    "texte": "The act authorizes the government to spend up to $86,422,679,148 for the fiscal year ending March 31, 2027. This is interim supply: a share of the voted appropriations in the Main Estimates, until the full year’s spending is approved."
    },
    "etapes": [
     {
@@ -187,11 +187,11 @@
    },
    "fr": {
     "titre": "Commerce : le Royaume-Uni entre dans l’accord transpacifique avec le Canada",
-    "texte": "La loi met en œuvre l’adhésion du Royaume-Uni à l’Accord de partenariat transpacifique global et progressiste (PTPGP). Le Tarif des douanes crée un tarif propre aux produits du Royaume-Uni, avec l’élimination graduelle des droits prévue à l’accord. L’accord s’applique entre le Canada et le Royaume-Uni depuis le 1er septembre 2026."
+    "texte": "La loi met en œuvre l’adhésion du Royaume-Uni à l’Accord de partenariat transpacifique global et progressiste (PTPGP). Le Tarif des douanes crée un tarif propre aux produits du Royaume-Uni, avec l’élimination graduelle des droits prévue à l’accord. Selon le gouvernement, l’accord s’applique entre le Canada et le Royaume-Uni depuis le 1er septembre 2026."
    },
    "en": {
     "titre": "Trade: the United Kingdom joins the trans-Pacific agreement with Canada",
-    "texte": "The act implements the United Kingdom’s accession to the Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP). The Customs Tariff creates a tariff for goods from the United Kingdom, with duties phased out as set in the agreement. The agreement has applied between Canada and the United Kingdom since September 1, 2026."
+    "texte": "The act implements the United Kingdom’s accession to the Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP). The Customs Tariff creates a tariff for goods from the United Kingdom, with duties phased out as set in the agreement. According to the government, the agreement has applied between Canada and the United Kingdom since September 1, 2026."
    },
    "etapes": [
     {
@@ -232,12 +232,12 @@
     "en": "S.C. 2026, c. 10"
    },
    "fr": {
-    "titre": "Stérilisation forcée : le Code criminel la nomme comme une blessure",
-    "texte": "Le Code criminel précise qu’un acte de stérilisation est une blessure ou une mutilation au sens de l’infraction de voies de fait graves. La loi définit l’acte de stérilisation : toute intervention sur les trompes de Fallope, les ovaires ou l’utérus, ou tout autre acte qui empêche la procréation de façon définitive, même s’il est réversible par une autre opération. Son préambule rappelle que la stérilisation sans consentement touche de manière disproportionnée les Autochtones et les personnes racialisées."
+    "titre": "Stérilisation sans consentement : le Code criminel précise que ce sont des voies de fait graves",
+    "texte": "Le Code criminel précise qu’un acte de stérilisation est une blessure ou une mutilation au sens de l’infraction de voies de fait graves. La loi définit l’acte de stérilisation : le fait de sectionner, pincer, ligaturer ou cautériser, en tout ou en partie, les trompes de Fallope, les ovaires ou l’utérus, ou tout autre acte qui empêche la procréation de façon définitive, même s’il est réversible par une autre opération. Son préambule rappelle que la stérilisation sans consentement touche de manière disproportionnée les Autochtones et les personnes racialisées."
    },
    "en": {
-    "titre": "Forced sterilization: the Criminal Code names it as wounding",
-    "texte": "The Criminal Code now states that a sterilization procedure is an act that wounds or maims under the offence of aggravated assault. The act defines a sterilization procedure: any procedure on the Fallopian tubes, ovaries or uterus, or any other procedure that permanently prevents reproduction, even if it can be reversed by later surgery. Its preamble notes that sterilization without consent disproportionately affects Indigenous and racialized persons."
+    "titre": "Sterilization without consent: the Criminal Code makes clear it is aggravated assault",
+    "texte": "The Criminal Code now states that a sterilization procedure is an act that wounds or maims under the offence of aggravated assault. The act defines a sterilization procedure: cutting, clamping, tying or cauterizing all or part of the Fallopian tubes, ovaries or uterus, or any other procedure that permanently prevents reproduction, even if it can be reversed by later surgery. Its preamble notes that sterilization without consent disproportionately affects Indigenous and racialized persons."
    },
    "etapes": [
     {
@@ -254,11 +254,11 @@
    },
    "fr": {
     "titre": "Cybersécurité : Ottawa peut donner des ordres aux télécoms",
-    "texte": "Le gouvernement peut ordonner à un fournisseur de télécommunications de faire ou de cesser toute chose nécessaire pour sécuriser le réseau canadien. Une entreprise qui n’obéit pas risque une pénalité d’au plus 10 millions de dollars, 15 millions en cas de récidive. Une nouvelle loi visera aussi les banques, les systèmes de paiement, les pipelines et lignes électriques interprovinciaux, le nucléaire et les transports fédéraux. Ces exploitants devront avoir un programme de cybersécurité et signaler toute attaque dans un délai d’au plus 72 heures."
+    "texte": "Le gouvernement peut ordonner à un fournisseur de télécommunications de faire ou de cesser toute chose nécessaire pour sécuriser le réseau canadien. Une entreprise qui ne s’y conforme pas risque une pénalité d’au plus 10 millions de dollars, 15 millions en cas de récidive. Une nouvelle loi visera aussi les banques, les systèmes de compensation et de règlement, les pipelines et lignes électriques interprovinciaux, le nucléaire et les transports fédéraux. Ces exploitants devront avoir un programme de cybersécurité et signaler les incidents de cybersécurité dans un délai d’au plus 72 heures."
    },
    "en": {
     "titre": "Cyber security: Ottawa can give orders to telecom companies",
-    "texte": "The government can order a telecommunications provider to do, or stop doing, anything needed to secure Canada’s network. A company that does not comply faces a penalty of up to $10 million, or $15 million for a repeat violation. A new law will also cover banks, clearing and settlement systems, interprovincial pipelines and power lines, nuclear energy and federal transportation. These operators will need a cyber security program and must report any cyber incident within 72 hours at most."
+    "texte": "The government can order a telecommunications provider to do, or stop doing, anything needed to secure Canada’s network. A company that does not comply faces a penalty of up to $10 million, or $15 million for a repeat violation. A new law will also cover banks, clearing and settlement systems, interprovincial pipelines and power lines, nuclear energy and federal transportation. These operators will need a cyber security program and must report cyber security incidents within 72 hours at most."
    },
    "etapes": [
     {
@@ -282,7 +282,7 @@
    },
    "fr": {
     "titre": "Mise en liberté sous caution : plus de prévenus devront justifier leur libération",
-    "texte": "Une personne accusée de vol d’auto avec violence, d’extorsion avec violence, d’introduction par effraction dans une maison, de traite de personnes ou d’étranglement doit maintenant démontrer pourquoi elle devrait être libérée avant son procès. Le juge doit interdire les armes à toute personne libérée qui est accusée d’extorsion ou d’un crime lié au crime organisé. L’emprisonnement avec sursis (peine purgée dans la collectivité) est restreint pour les agressions sexuelles et les crimes sexuels contre une victime de moins de 18 ans. S’en prendre à un premier répondant ou à un employé du transport en commun devient une circonstance aggravante à la peine."
+    "texte": "Une personne accusée de vol d’auto avec violence, d’extorsion avec violence, d’introduction par effraction dans une maison, de traite de personnes ou d’étranglement doit maintenant démontrer pourquoi elle devrait être libérée avant son procès. Le juge doit interdire les armes à toute personne libérée qui est accusée d’extorsion ou d’un crime lié au crime organisé. L’emprisonnement avec sursis (peine purgée dans la collectivité) est restreint pour les agressions sexuelles et les crimes sexuels contre une victime de moins de 18 ans. S’en prendre à un premier répondant ou à un employé du transport en commun devient une circonstance aggravante à la peine."
    },
    "en": {
     "titre": "Bail: more accused people must justify their release",
@@ -314,12 +314,12 @@
     "en": "S.C. 2026, c. 13"
    },
    "fr": {
-    "titre": "Budget des dépenses 2026-2027 : 144 milliards autorisés",
-    "texte": "La loi autorise le gouvernement fédéral à dépenser jusqu’à 144 032 017 964 $ pour l’exercice qui se termine le 31 mars 2027. Cette somme correspond au Budget principal des dépenses 2026-2027, moins les crédits provisoires déjà accordés par la Loi de crédits no 1 pour 2026-2027."
+    "titre": "Budget des dépenses 2026-2027 : 144 milliards de crédits votés de plus",
+    "texte": "La loi autorise le gouvernement fédéral à dépenser jusqu’à 144 032 017 964 $ pour l’exercice qui se termine le 31 mars 2027. Cette somme est le reste des crédits votés du Budget principal des dépenses 2026-2027, moins les crédits provisoires déjà accordés par la Loi de crédits no 1 pour 2026-2027."
    },
    "en": {
-    "titre": "2026-27 spending: $144 billion approved",
-    "texte": "The Act authorizes the federal government to spend up to $144,032,017,964 for the fiscal year ending March 31, 2027. This amount is the balance of the 2026-27 Main Estimates, minus the interim supply already granted by Appropriation Act No. 1, 2026-27."
+    "titre": "2026-27 spending: $144 billion more in voted appropriations",
+    "texte": "The Act authorizes the federal government to spend up to $144,032,017,964 for the fiscal year ending March 31, 2027. This amount is the balance of the voted appropriations in the 2026-27 Main Estimates, minus the interim supply already granted by Appropriation Act No. 1, 2026-27."
    },
    "etapes": [
     {
@@ -336,7 +336,7 @@
    },
    "fr": {
     "titre": "Dépenses supplémentaires : 11,1 milliards de plus pour 2026-2027",
-    "texte": "La loi autorise le gouvernement fédéral à dépenser 11 127 236 516 $ de plus pour l’exercice qui se termine le 31 mars 2027. Cette somme correspond au Budget supplémentaire des dépenses (A) 2026-2027."
+    "texte": "La loi autorise le gouvernement fédéral à dépenser 11 127 236 516 $ de plus pour l’exercice qui se termine le 31 mars 2027. Cette somme correspond au Budget supplémentaire des dépenses (A) 2026-2027."
    },
    "en": {
     "titre": "Supplementary spending: $11.1 billion more for 2026-27",
@@ -357,11 +357,11 @@
    },
    "fr": {
     "titre": "Violence conjugale : tuer son ou sa partenaire sous contrôle coercitif devient un meurtre au premier degré",
-    "texte": "Tuer son partenaire intime après lui avoir fait subir un comportement contrôlant ou coercitif devient un meurtre au premier degré, même sans préméditation. Un crime commis avec violence contre un partenaire intime devient une infraction distincte, passible d’une peine maximale plus lourde que le crime de base, jusqu’à la perpétuité. La police peut garder les objets saisis 180 jours au lieu de trois mois. Le lendemain, la Loi visant à protéger les victimes (C-16) a repris la règle sur le meurtre dans une liste qui ajoute la violence sexuelle, la traite de personnes et la haine."
+    "texte": "Tuer son partenaire intime pendant ou après lui avoir fait subir une suite de comportements contrôlants ou coercitifs devient un meurtre au premier degré, même sans préméditation. Un crime commis avec violence contre un partenaire intime devient une infraction distincte, passible d’une peine maximale plus lourde que le crime de base, jusqu’à la perpétuité. La police peut garder les objets saisis 180 jours au lieu de trois mois. Le lendemain, la Loi visant à protéger les victimes (C-16) a repris la règle sur le meurtre dans une liste qui ajoute la violence sexuelle, la traite de personnes et la haine."
    },
    "en": {
     "titre": "Intimate partner violence: killing a partner after coercive control becomes first-degree murder",
-    "texte": "Killing an intimate partner after subjecting them to controlling or coercive behaviour becomes first-degree murder, even without planning. A crime committed with violence against an intimate partner becomes a separate offence, with a higher maximum sentence than the underlying crime, up to life. Police can keep seized items for 180 days instead of three months. The next day, the Protecting Victims Act (C-16) folded the murder rule into a list that adds sexual violence, human trafficking and hate."
+    "texte": "Killing an intimate partner while or after engaging in a pattern of coercive or controlling conduct toward them becomes first-degree murder, even without planning. A crime committed with violence against an intimate partner becomes a separate offence, with a higher maximum sentence than the underlying crime, up to life. Police can keep seized items for 180 days instead of three months. The next day, the Protecting Victims Act (C-16) folded the murder rule into a list that adds sexual violence, human trafficking and hate."
    },
    "etapes": [
     {
@@ -401,7 +401,7 @@
    },
    "fr": {
     "titre": "Haine : bloquer l’accès à un lieu de culte devient un crime",
-    "texte": "Intimider une personne pour l’empêcher d’entrer dans un lieu de culte, un cimetière ou un bâtiment surtout utilisé par un groupe identifiable (école, garderie, résidence pour aînés, centre communautaire) devient un crime passible de 10 ans de prison. Bloquer volontairement l’accès à ces lieux l’est aussi. Exposer en public une croix gammée, un nœud coulant ou le symbole d’une entité terroriste inscrite pour fomenter la haine est passible de 2 ans de prison. Tout crime motivé par la haine devient une infraction distincte, avec une peine maximale plus lourde que le crime de base."
+    "texte": "Intimider une personne pour l’empêcher d’entrer dans un lieu de culte, un cimetière ou un bâtiment surtout utilisé par un groupe identifiable (école, garderie, résidence pour aînés, centre communautaire) devient un crime passible d’au plus 10 ans de prison. Bloquer volontairement l’accès à ces lieux l’est aussi. Exposer en public une croix gammée, un nœud coulant ou le symbole d’une entité terroriste inscrite pour fomenter la haine est passible d’au plus 2 ans de prison. Tout crime motivé par la haine devient une infraction distincte, avec une peine maximale plus lourde que le crime de base."
    },
    "en": {
     "titre": "Hate: blocking access to a place of worship becomes a crime",
@@ -424,7 +424,7 @@
    },
    "fr": {
     "titre": "Armée : les crimes sexuels commis au Canada passent à la justice civile",
-    "texte": "Les Forces armées canadiennes ne peuvent plus enquêter sur les infractions sexuelles du Code criminel commises au Canada et les cours martiales ne peuvent plus les juger. Ces dossiers relèvent de la police et des tribunaux civils. Le directeur des poursuites militaires sera nommé par le gouverneur en conseil pour un seul mandat d’au plus sept ans. Une personne qui agit pour une victime pourra demander qu’un agent de liaison l’accompagne."
+    "texte": "Les Forces armées canadiennes ne peuvent plus enquêter sur les infractions sexuelles du Code criminel commises au Canada et les cours martiales ne peuvent plus les juger. Ces dossiers relèvent de la police et des tribunaux civils. Le directeur des poursuites militaires sera nommé par le gouverneur en conseil pour un seul mandat d’au plus sept ans. Une personne qui agit pour une victime pourra demander qu’un agent de liaison l’accompagne."
    },
    "en": {
     "titre": "Military: sexual offences committed in Canada move to civilian justice",
@@ -452,11 +452,11 @@
    },
    "fr": {
     "titre": "Victimes : féminicide, hypertrucages intimes et contrôle coercitif",
-    "texte": "Le meurtre commis dans un contexte de contrôle coercitif d’un partenaire intime, de violence sexuelle, de traite de personnes ou de haine devient un meurtre au premier degré, même sans préméditation. Diffuser sans consentement une fausse image sexuelle réaliste d’une personne identifiable devient un crime. Un juge peut imposer moins que la peine minimale si celle-ci serait cruelle et inusitée pour le contrevenant. Le contrôle coercitif d’un partenaire intime deviendra un crime passible de 10 ans de prison au plus tard le 18 juin 2028."
+    "texte": "Le meurtre commis dans un contexte de contrôle coercitif d’un partenaire intime, de violence sexuelle, de traite de personnes ou de haine devient un meurtre au premier degré, même sans préméditation. Diffuser sans consentement une fausse image sexuelle réaliste d’une personne identifiable devient un crime. Le juge doit imposer moins que la peine minimale si celle-ci constituait une peine cruelle et inusitée pour le contrevenant. Le contrôle coercitif d’un partenaire intime deviendra un crime passible d’au plus 10 ans de prison au plus tard le 18 juin 2028."
    },
    "en": {
     "titre": "Victims: femicide, intimate deepfakes and coercive control",
-    "texte": "Murder committed in a context of coercive control of an intimate partner, sexual violence, human trafficking or hate becomes first-degree murder, even without planning. Sharing a realistic fake sexual image of an identifiable person without consent becomes a crime. A judge may impose less than a mandatory minimum sentence if that minimum would be cruel and unusual for the offender. Coercive control of an intimate partner will become a crime punishable by up to 10 years in prison no later than June 18, 2028."
+    "texte": "Murder committed in a context of coercive control of an intimate partner, sexual violence, human trafficking or hate becomes first-degree murder, even without planning. Sharing a realistic fake sexual image of an identifiable person without consent becomes a crime. A judge must impose less than a mandatory minimum sentence if that minimum would be cruel and unusual for the offender. Coercive control of an intimate partner will become a crime punishable by up to 10 years in prison no later than June 18, 2028."
    },
    "etapes": [
     {
@@ -490,11 +490,11 @@
    },
    "fr": {
     "titre": "Maisons Canada devient une société d’État pour le logement abordable",
-    "texte": "Maisons Canada devient une société d’État chargée de favoriser l’offre de logements abordables et les méthodes de construction innovantes. Le ministre des Finances peut lui verser jusqu’à 11,5 milliards de dollars pour ses activités. Elle peut aussi emprunter jusqu’à 400 millions de dollars auprès d’autres prêteurs. Le gouvernement peut lui transférer les biens d’autres sociétés d’État."
+    "texte": "Maisons Canada devient une société d’État chargée de favoriser l’offre de logements abordables et les méthodes de construction innovantes. Le ministre des Finances peut lui verser jusqu’à 11,5 milliards de dollars pour ses activités. Elle peut aussi emprunter jusqu’à 400 millions de dollars auprès d’autres sources que le gouvernement fédéral. Le gouvernement peut lui transférer les biens d’autres sociétés d’État."
    },
    "en": {
     "titre": "Build Canada Homes becomes a Crown corporation for affordable housing",
-    "texte": "Build Canada Homes becomes a Crown corporation tasked with increasing the supply of affordable housing and promoting innovative building methods. The Minister of Finance can pay it up to $11.5 billion to fund its operations. It can also borrow up to $400 million from other lenders. The government can transfer assets from other Crown corporations to it."
+    "texte": "Build Canada Homes becomes a Crown corporation tasked with increasing the supply of affordable housing and promoting innovative building methods. The Minister of Finance can pay it up to $11.5 billion to fund its operations. It can also borrow up to $400 million from sources other than the federal government. The government can transfer assets from other Crown corporations to it."
    },
    "etapes": [
     {
@@ -523,17 +523,17 @@
    },
    "fr": {
     "titre": "Élections fédérales : dons en cryptoactifs interdits et hypertrucages visés",
-    "texte": "Les partis, les candidats et les tiers ne peuvent plus accepter de dons en cryptoactifs, en mandats ni en cartes prépayées. Créer ou diffuser pour tromper une fausse image ou une fausse voix d’un candidat, d’un chef de parti ou d’un membre du personnel électoral devient une infraction, sauf parodie ou satire évidente. L’amende administrative peut atteindre 25 000 $ pour une personne et 100 000 $ pour une entreprise. Le nom de 17 circonscriptions change, dont 7 au Québec."
+    "texte": "Les partis, les candidats et les tiers ne peuvent plus accepter de dons en cryptoactifs, en mandats ni en cartes prépayées. Créer ou diffuser pour tromper une fausse image ou une fausse voix d’un candidat, d’un chef de parti ou d’un membre du personnel électoral devient une infraction, sauf parodie ou satire évidente. La sanction administrative pécuniaire peut atteindre, en règle générale, 25 000 $ pour une personne et 100 000 $ pour une entreprise. Le nom de 17 circonscriptions change, dont 7 au Québec."
    },
    "en": {
     "titre": "Federal elections: crypto donations banned, deepfakes targeted",
-    "texte": "Parties, candidates and third parties can no longer accept donations in crypto assets, money orders or prepaid cards. Creating or sharing a fake image or voice of a candidate, party leader or election official to mislead people becomes an offence, unless it is clearly parody or satire. Administrative penalties can reach $25,000 for an individual and $100,000 for a corporation. Seventeen ridings get new names, seven of them in Quebec."
+    "texte": "Parties, candidates and third parties can no longer accept donations in crypto assets, money orders or prepaid cards. Creating or sharing a fake image or voice of a candidate, party leader or election official to mislead people becomes an offence, unless it is clearly parody or satire. Administrative monetary penalties can generally reach $25,000 for an individual and $100,000 for a corporation. Seventeen ridings get new names, seven of them in Quebec."
    },
    "etapes": [
     {
      "date": "2026-06-18",
-     "fr": "Les nouvelles règles électorales s’appliquent dès la sanction, même à une élection déclenchée dans les six mois.",
-     "en": "The new election rules apply on assent, even to an election called within six months."
+     "fr": "La plupart des nouvelles règles électorales s’appliquent dès la sanction, même à une élection déclenchée dans les six mois.",
+     "en": "Most of the new election rules apply on assent, even to an election called within six months."
     },
     {
      "date": "2026-09-16",
@@ -572,11 +572,11 @@
    },
    "fr": {
     "titre": "Mise à jour du printemps : cotisations au RPC réduites et taxe sur l’essence suspendue",
-    "texte": "La taxe d’accise fédérale sur l’essence et le diesel est ramenée à zéro du 20 avril au 7 septembre 2026. Dès le 1er janvier 2027, le taux de cotisation de base au Régime de pensions du Canada baisse de 4,95 % à 4,75 % pour les employés comme pour les employeurs. Pour les travailleurs autonomes, il passe de 9,9 % à 9,5 %. La déduction pour la mobilité des gens de métier monte à 10 000 $ par année et son seuil de distance descend à 120 km, dès l’année d’imposition 2026."
+    "texte": "La taxe d’accise fédérale sur l’essence et le diesel est ramenée à zéro du 20 avril au 7 septembre 2026. Cette suspension a ensuite été prolongée jusqu’au 31 janvier 2027 par la loi C-38. Dès le 1er janvier 2027, le taux de cotisation de base au Régime de pensions du Canada baisse de 4,95 % à 4,75 % pour les employés comme pour les employeurs, hors Québec (le Québec a son propre régime, le Régime de rentes du Québec). Pour les travailleurs autonomes, il passe de 9,9 % à 9,5 %. La déduction pour la mobilité des gens de métier monte à 10 000 $ par année et son seuil de distance descend à 120 km, dès l’année d’imposition 2026."
    },
    "en": {
-    "titre": "Spring update: lower CPP contributions and no federal gas tax",
-    "texte": "The federal excise tax on gasoline and diesel is set to zero from April 20 to September 7, 2026. Starting January 1, 2027, the base Canada Pension Plan contribution rate drops from 4.95% to 4.75% for both employees and employers. For self-employed people it drops from 9.9% to 9.5%. The labour mobility deduction for tradespeople rises to $10,000 a year and its distance threshold drops to 120 km, starting with the 2026 tax year."
+    "titre": "Spring update: lower CPP contributions and federal gas tax paused",
+    "texte": "The federal excise tax on gasoline and diesel is set to zero from April 20 to September 7, 2026. This pause was later extended to January 31, 2027 by Bill C-38. Starting January 1, 2027, the base Canada Pension Plan contribution rate drops from 4.95% to 4.75% for both employees and employers, outside Quebec (Quebec has its own plan, the Quebec Pension Plan). For self-employed people it drops from 9.9% to 9.5%. The labour mobility deduction for tradespeople rises to $10,000 a year and its distance threshold drops to 120 km, starting with the 2026 tax year."
    },
    "etapes": [
     {
@@ -625,11 +625,11 @@
    },
    "fr": {
     "titre": "Norman Wells (T.N.-O.) : un gouvernement autochtone autonome",
-    "texte": "La loi donne force de loi à l’accord définitif sur l’autonomie gouvernementale des Tłegǫ́hłı̨ Got’įnę de Norman Wells, signé le 18 septembre 2025 avec le Canada et les Territoires du Nord-Ouest. L’accord est reconnu comme un traité au sens de la Constitution. Le gouvernement des Tłegǫ́hłı̨ Got’įnę peut adopter ses propres lois selon l’accord. La Loi sur les Indiens cesse de s’appliquer à ce gouvernement et à ses citoyens."
+    "texte": "Une fois en vigueur, à une date que fixera un décret, la loi donnera force de loi à l’accord définitif sur l’autonomie gouvernementale des Tłegǫ́hłı̨ Got’įnę de Norman Wells, signé le 18 septembre 2025 avec le Canada et les Territoires du Nord-Ouest. L’accord sera reconnu comme un traité au sens de la Constitution. Le gouvernement des Tłegǫ́hłı̨ Got’įnę pourra adopter ses propres lois selon l’accord. La Loi sur les Indiens cessera alors de s’appliquer à ce gouvernement et à ses citoyens, sauf exceptions prévues à l’accord."
    },
    "en": {
     "titre": "Norman Wells (N.W.T.): an Indigenous self-government",
-    "texte": "The Act gives the force of law to the Final Self-Government Agreement for the Tłegǫ́hłı̨ Got’įnę of Norman Wells, signed on September 18, 2025 with Canada and the Northwest Territories. The agreement is recognized as a treaty under the Constitution. The Tłegǫ́hłı̨ Got’įnę Government can make its own laws under the agreement. The Indian Act stops applying to that government and its citizens."
+    "texte": "Once in force, on a date to be set by order, the Act will give the force of law to the Final Self-Government Agreement for the Tłegǫ́hłı̨ Got’įnę of Norman Wells, signed on September 18, 2025 with Canada and the Northwest Territories. The agreement will be recognized as a treaty under the Constitution. The Tłegǫ́hłı̨ Got’įnę Government will be able to make its own laws under the agreement. The Indian Act will then stop applying to that government and its citizens, except as provided in the agreement."
    },
    "etapes": [
     {
@@ -648,11 +648,11 @@
    },
    "fr": {
     "titre": "Septembre devient le Mois du patrimoine ukrainien",
-    "texte": "Chaque année, septembre est désigné Mois du patrimoine ukrainien partout au Canada. Le préambule de la loi rappelle que 1,3 million de personnes d’origine ukrainienne vivent au Canada."
+    "texte": "Chaque année, septembre est désigné Mois du patrimoine ukrainien partout au Canada. Le préambule de la loi rappelle que plus de 1,3 million de personnes d’origine ukrainienne vivent au Canada."
    },
    "en": {
     "titre": "September becomes Ukrainian Heritage Month",
-    "texte": "Every year, September is designated Ukrainian Heritage Month across Canada. The Act’s preamble notes that 1.3 million people of Ukrainian origin live in Canada."
+    "texte": "Every year, September is designated Ukrainian Heritage Month across Canada. The Act’s preamble notes that more than 1.3 million people of Ukrainian origin live in Canada."
    },
    "etapes": [
     {
@@ -697,11 +697,11 @@
    },
    "fr": {
     "titre": "Un commissaire pour surveiller l’application des traités modernes",
-    "texte": "Un commissaire à la mise en œuvre des traités modernes sera nommé pour un mandat d’au plus sept ans, après approbation du Sénat et de la Chambre des communes. Il examine et vérifie la façon dont les institutions fédérales respectent les traités modernes conclus avec des peuples autochtones depuis 1975. Ses rapports sont déposés au Parlement."
+    "texte": "Un commissaire à la mise en œuvre des traités modernes sera nommé pour un mandat d’au plus sept ans, après approbation du Sénat et de la Chambre des communes. Il examine et vérifie la façon dont les institutions fédérales respectent les traités modernes avec des peuples autochtones entrés en vigueur depuis 1975. Ses rapports sont déposés au Parlement."
    },
    "en": {
     "titre": "A commissioner to oversee how modern treaties are carried out",
-    "texte": "A Commissioner for Modern Treaty Implementation will be appointed for a term of up to seven years, with the approval of the Senate and the House of Commons. The commissioner reviews and audits how federal institutions carry out modern treaties signed with Indigenous peoples since 1975. Their reports are tabled in Parliament."
+    "texte": "A Commissioner for Modern Treaty Implementation will be appointed for a term of up to seven years, with the approval of the Senate and the House of Commons. The commissioner reviews and audits how federal institutions carry out modern treaties with Indigenous peoples that came into force since 1975. Their reports are tabled in Parliament."
    },
    "etapes": [
     {
@@ -730,8 +730,8 @@
     },
     {
      "date": null,
-     "fr": "Les critères d’admissibilité et le modèle de la médaille attendent un règlement du gouvernement.",
-     "en": "The eligibility criteria and the medal’s design await a government regulation."
+     "fr": "Les critères d’admissibilité attendent un règlement et le modèle de la médaille, une décision du gouvernement.",
+     "en": "The eligibility criteria await a regulation and the medal’s design, a government decision."
     }
    ]
   }
