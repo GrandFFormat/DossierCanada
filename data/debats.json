@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-14T17:00:49.771Z",
+ "generatedAt": "2026-12-15T17:00:55.464Z",
  "source": "https://www.ourcommons.ca/Committees/fr/Meetings",
  "modele": "claude-haiku-4-5",
  "dernierPassage": {
   "appels": 2,
-  "entree": 85800,
-  "sortie": 1935,
-  "coutUSD": 0.0955
+  "entree": 63040,
+  "sortie": 2782,
+  "coutUSD": 0.077
  },
  "joursLus": {
   "2026-11-25": "2026-12-13",
   "2026-11-24": "2026-12-13",
-  "2026-11-23": "2026-12-14",
-  "2026-11-20": "2026-12-14",
+  "2026-11-23": "2026-12-15",
+  "2026-11-20": "2026-12-15",
   "2026-11-19": "2026-12-06",
   "2026-11-18": "2026-12-02",
   "2026-11-17": "2026-12-02",
@@ -35,17 +35,18 @@
   "2026-10-23": "2026-11-26",
   "2026-10-22": "2026-11-26",
   "2026-11-27": "2026-12-13",
-  "2026-11-26": "2026-12-14",
-  "2026-11-30": "2026-12-14",
-  "2026-12-01": "2026-12-14",
+  "2026-11-26": "2026-12-15",
+  "2026-11-30": "2026-12-15",
+  "2026-12-01": "2026-12-15",
   "2026-12-04": "2026-12-12",
-  "2026-12-03": "2026-12-14",
+  "2026-12-03": "2026-12-15",
   "2026-12-02": "2026-12-12",
-  "2026-12-07": "2026-12-14",
+  "2026-12-07": "2026-12-15",
   "2026-12-11": "2026-12-12",
   "2026-12-10": "2026-12-12",
-  "2026-12-09": "2026-12-14",
-  "2026-12-08": "2026-12-14"
+  "2026-12-09": "2026-12-15",
+  "2026-12-08": "2026-12-15",
+  "2026-12-14": "2026-12-15"
  },
  "seances": [
   {
@@ -112,7 +113,28 @@
    "session": "45-1",
    "reunion": 52,
    "heures": "15 h 40 - 17 h 35 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/INAN/reunion-52/temoignages",
+   "mots": 12871,
+   "resume": {
+    "puces": [
+     "Experts du ministère des Services aux Autochtones ont présenté des arguments sur le libellé « faire de son mieux » : Nelson Barbosa a expliqué que cette expression impose une norme juridique exigeante, tandis que « veille » serait un impératif absolu sans circonstances atténuantes.",
+     "Amendement NDP-9 (Leah Gazan) proposait de remplacer « faire de son mieux » par « veille » pour le délai de consultation de 90 jours ; rejeté 6 voix contre 5. Débat centré sur le caractère contraignant du libellé et la responsabilité du ministre envers les Premières Nations.",
+     "Amendements BQ-5, BQ-6, BQ-7, BQ-8, BQ-9 (Marilène Gill) tous rejetés ou sans vote nominal ; demandaient l'inclusion des compétences provinciales et territoriales par souci d'harmonisation.",
+     "Amendement NDP-10 (Leah Gazan) proposait d'ajouter « et en collaboration avec les Premières Nations » à l'article 19 pour affirmer l'obligation de collaboration dans l'élaboration de la réglementation ; rejeté 6 voix contre 5.",
+     "Amendement NDP-11 (Leah Gazan) proposait d'ajouter « en conformité avec les principes de propriété, de contrôle, d'accès et de possession » pour l'assurance des infrastructures ; rejeté 6 voix contre 5."
+    ],
+    "pucesEn": [
+     "Experts from Indigenous Services Canada presented arguments on the wording \"best efforts\": Nelson Barbosa explained this phrase imposes a demanding legal standard, while \"shall ensure\" would be an absolute imperative with no mitigating circumstances.",
+     "NDP Amendment 9 (Leah Gazan) proposed replacing \"best efforts\" with \"shall ensure\" for the 90-day consultation deadline; rejected 6 to 5. Debate focused on the binding nature of the wording and ministerial accountability to First Nations.",
+     "Amendments BQ-5, BQ-6, BQ-7, BQ-8, BQ-9 (Marilène Gill) all rejected or without recorded vote; sought inclusion of provincial and territorial jurisdiction for consistency purposes.",
+     "Amendment NDP-10 (Leah Gazan) proposed adding \"and in collaboration with First Nations\" to section 19 to affirm the obligation to collaborate in developing regulations; rejected 6 to 5.",
+     "Amendment NDP-11 (Leah Gazan) proposed adding \"in accordance with the principles of ownership, control, access and possession\" for infrastructure insurance; rejected 6 to 5."
+    ],
+    "votes": []
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-15T17:00:41.358Z",
+   "rejets": 0
   },
   {
    "id": "TRAN-45-1-35",
@@ -720,7 +742,30 @@
    "session": "45-1",
    "reunion": 33,
    "heures": "11 h 02 - 13 h 04 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/TRAN/reunion-33/temoignages",
+   "mots": 19134,
+   "resume": {
+    "puces": [
+     "Adam Trumpour (Launch Canada Rocketry Association) a témoigné que le projet de loi C-28 doit être adopté, mais son succès dépendra de règlements proportionnés au risque, clairs et tenant compte des technologies nouvelles, et que Launch Canada a permis à plus de 2 000 étudiants de 30 établissements d'accès à des lancements expérimentaux.",
+     "Volodymyr Prystaiko (NordSpace Corporation) a demandé qu'une précision soit apportée au projet de loi pour assujettir explicitement les essais au sol au cadre législatif établi par le projet de loi C-28, et a recommandé l'adoption rapide du projet de loi avec des règlements axés sur le rendement.",
+     "Brian Gallant (Espace Canada) a exhorté le gouvernement à agir de façon réfléchie pour que l'économie spatiale canadienne atteigne 40 milliards de dollars d'ici 2040, à investir davantage dans la commercialisation et à consacrer 5 % de l'enveloppe de défense au renforcement des capacités de défense spatiale.",
+     "Andrea Harrington (Institut de droit aérien et spatial, Université McGill) a recommandé que le projet de loi mentionne expressément le Traité sur l'espace extra-atmosphérique, précise que les véhicules de lancement ne sont assimilés à des aéronefs que pour la réglementation canadienne, étende les enquêtes indépendantes aux véhicules de lancement et permette qu'un aéroport soit également une zone de lancement certifiée.",
+     "Salomé Paradis (doctorante en droit, Université Laval et Toulouse Capitole) a souligné que le projet de loi laisse trop de questions fondamentales à la réglementation, contrairement aux lois étrangères, notamment sur la délimitation du champ d'application, l'encadrement de la responsabilité financière des opérateurs et l'articulation avec les autres régimes spatiaux canadiens."
+    ],
+    "pucesEn": [
+     "Adam Trumpour (Launch Canada Rocketry Association) testified that Bill C-28 must be adopted, but its success depends on regulations proportionate to risk, clear, and accounting for new technologies, and that Launch Canada has enabled over 2,000 students from 30 institutions to access experimental launches.",
+     "Volodymyr Prystaiko (NordSpace Corporation) requested that the bill be clarified to expressly subject ground testing to the legislative framework established by Bill C-28, and recommended rapid adoption with performance-based regulations.",
+     "Brian Gallant (Space Canada) urged the government to act thoughtfully so that Canada's space economy reaches 40 billion dollars by 2040, to invest more in commercialization, and to dedicate 5% of the defence budget to strengthening space defence capabilities.",
+     "Andrea Harrington (Institute of Air and Space Law, McGill University) recommended that the bill expressly mention the Outer Space Treaty, clarify that launch vehicles are treated as aircraft only for Canadian regulation, extend independent investigations to launch vehicles, and permit an airport to also be a certified launch zone.",
+     "Salomé Paradis (doctoral candidate in law, Université Laval and Toulouse Capitole) emphasized that the bill leaves too many fundamental questions to regulation, contrary to foreign laws, notably on the scope, the regulation of operator financial responsibility and coordination with other Canadian space regimes."
+    ],
+    "votes": [],
+    "aSuivre": "La réunion de suivi sera l'étude article par article du projet de loi C-28.",
+    "aSuivreEn": "The follow-up meeting will be the clause-by-clause study of Bill C-28."
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-15T17:00:54.277Z",
+   "rejets": 0
   },
   {
    "id": "HESA-45-1-46",
