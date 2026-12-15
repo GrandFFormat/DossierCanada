@@ -23,6 +23,8 @@ export const VIEWS = [
   { view: 'cabinet',   slug: 'ministres',       en: 'ministers' },
   { view: 'projets',   slug: 'projets-de-loi',  en: 'bills' },
   { view: 'votes',     slug: 'votes',           en: 'votes' },
+  // Loi + : les lois fédérales sanctionnées depuis janvier 2026, mois par mois (14 déc. 2026).
+  { view: 'lois',      slug: 'nouvelles-lois',  en: 'new-laws' },
   // Législatures terminées : leurs projets de loi et leurs votes, figés (data/archives/<n>/).
   { view: 'archives',  slug: 'archives',        en: 'archives' },
   { view: 'lexique',   slug: 'lexique',         en: 'glossary' },
@@ -63,6 +65,7 @@ export const SSR = {
   cabinet:   { regions: ['ministresGrid', 'ministresCount2'], h1: 'cabinetTitle', title: 'cabinetTitle' },
   projets:   { regions: ['sortToggle', 'statusFilters', 'stepFilters', 'billsList'], h1: 'projetsCountTitle', title: 'projetsCountTitle' },
   votes:     { regions: ['petitionsToggle', 'votesList'], h1: 'votesCountTitle', title: 'votesCountTitle' },
+  lois:      { regions: ['nlListe'], h1: 'loisTitle', title: null },
   archives:  { regions: [], h1: 'archivesTitle', title: null },
   lexique:   { regions: ['accountBox', 'lexiqueList'], h1: 'lexiqueCountTitle', title: 'lexiqueCountTitle' },
   promesses: { regions: ['promThemeFilters', 'promisesList'], h1: 'promessesCountTitle', title: 'promessesCountTitle' },

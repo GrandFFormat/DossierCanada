@@ -3,7 +3,7 @@ const translations = {
   fr: {
     'nav.close':"Fermer",'nav.apercu':"Aperçu",'nav.ministres':"Députés",'nav.cabinet':"Ministres",'h.cabinet':"Le Cabinet fédéral",'cabinet.sub':"Qui décide quoi, depuis quand, et comment iel vote.",'nav.projets':"Projets de loi",
     'nav.votes':"Votes",'projets.tousvotes':"Tous les votes nominaux, motions comprises →",'nav.quoideneuf':"Quoi de neuf",'nav.compte':"Compte & à propos",'nav.trouve':"Trouvez votre député",
-    'nav.promesses':"Promesses",'filter.sujets':"Sujets",'prom.bandsub':"Ce qui a été promis en 2025, et ce que la législature en a fait. Sans verdict.",'prom.h':"Pourquoi aucun verdict ?",'prom.p1':"Parce qu'une mesure écrite dans une loi sanctionnée n'est pas forcément appliquée, ni financée comme promis — et parce que trancher « tenue » ou « brisée » à votre place, avec les seules données d'un site de veille, serait malhonnête.",'prom.p2':"Vous avez donc les deux côtés, chacun sourcé : <b>à gauche</b>, la promesse citée mot pour mot dans la plateforme du parti, avec le lien vers le document. <b>À droite</b>, les projets de loi qui la mettent en œuvre, avec la phrase du sommaire officiel qui le prouve. Le jugement vous revient.",'h.promesses':"Promesses électorales",'prom.lex':"Les engagements du parti au pouvoir à l'élection du 28 avril 2025, cités mot pour mot dans sa plateforme, en regard des lois qui ont suivi. Sans verdict.",'prom.lex.cta':"Voir les promesses →",'footer.promesses':"Promesses",'droits.h':"Qui défend vos droits devant les tribunaux",'droits.intro':"Des organismes de bienfaisance qui contestent des lois et des décisions gouvernementales devant les tribunaux. Ils ne défendent pas les mêmes positions — c'est voulu. DossierCanada n'est lié à aucun d'eux et n'en recommande aucun ; ils sont classés par ordre alphabétique.",'droits.ccla.n':"Association canadienne des libertés civiles (CCLA)",'droits.ccla.d':"défend les droits de la personne et les libertés civiles, notamment en matière de sécurité nationale, de vie privée, de police et de justice pénale.",'droits.ccf.d':"se consacre à la défense des droits et libertés constitutionnels, et conteste en cour les actions gouvernementales qu'elle juge inconstitutionnelles.",'droits.jccf.d':"défend les droits et libertés constitutionnels des Canadiens par des recours devant les tribunaux et de l'éducation.",'droits.leaf.d':"utilise les recours judiciaires, la réforme du droit et l'éducation juridique pour faire avancer l'égalité des genres, depuis 1985.",'footer.droits':"Vos droits",'nav.lexique':"Lexique",'nav.rtv':"Représentez votre ville",'nav.villes':"Villes",'nav.archives':"Archives",'arch.h1':"Archives du Parlement",'arch.sub':"Les projets de loi et les votes des législatures terminées",'nav.personnes':"Qui gravite autour",'nav.lobby':"Registre des lobbyistes",'nav.petitions':"Pétitions",'nav.apropos':"D'où viennent ces données",
+    'nav.promesses':"Promesses",'filter.sujets':"Sujets",'prom.bandsub':"Ce qui a été promis en 2025, et ce que la législature en a fait. Sans verdict.",'prom.h':"Pourquoi aucun verdict ?",'prom.p1':"Parce qu'une mesure écrite dans une loi sanctionnée n'est pas forcément appliquée, ni financée comme promis — et parce que trancher « tenue » ou « brisée » à votre place, avec les seules données d'un site de veille, serait malhonnête.",'prom.p2':"Vous avez donc les deux côtés, chacun sourcé : <b>à gauche</b>, la promesse citée mot pour mot dans la plateforme du parti, avec le lien vers le document. <b>À droite</b>, les projets de loi qui la mettent en œuvre, avec la phrase du sommaire officiel qui le prouve. Le jugement vous revient.",'h.promesses':"Promesses électorales",'prom.lex':"Les engagements du parti au pouvoir à l'élection du 28 avril 2025, cités mot pour mot dans sa plateforme, en regard des lois qui ont suivi. Sans verdict.",'prom.lex.cta':"Voir les promesses →",'footer.promesses':"Promesses",'droits.h':"Qui défend vos droits devant les tribunaux",'droits.intro':"Des organismes de bienfaisance qui contestent des lois et des décisions gouvernementales devant les tribunaux. Ils ne défendent pas les mêmes positions — c'est voulu. DossierCanada n'est lié à aucun d'eux et n'en recommande aucun ; ils sont classés par ordre alphabétique.",'droits.ccla.n':"Association canadienne des libertés civiles (CCLA)",'droits.ccla.d':"défend les droits de la personne et les libertés civiles, notamment en matière de sécurité nationale, de vie privée, de police et de justice pénale.",'droits.ccf.d':"se consacre à la défense des droits et libertés constitutionnels, et conteste en cour les actions gouvernementales qu'elle juge inconstitutionnelles.",'droits.jccf.d':"défend les droits et libertés constitutionnels des Canadiens par des recours devant les tribunaux et de l'éducation.",'droits.leaf.d':"utilise les recours judiciaires, la réforme du droit et l'éducation juridique pour faire avancer l'égalité des genres, depuis 1985.",'footer.droits':"Vos droits",'nav.lexique':"Lexique",'nav.rtv':"Représentez votre ville",'nav.villes':"Villes",'nav.archives':"Archives",'arch.h1':"Archives du Parlement",'nav.lois':"Loi +",'lois.h1':"Les nouvelles lois fédérales",'lois.sub':"Ce qui a changé, mois par mois. Chaque loi fédérale sanctionnée depuis janvier 2026, en quelques phrases.",'arch.sub':"Les projets de loi et les votes des législatures terminées",'nav.personnes':"Qui gravite autour",'nav.lobby':"Registre des lobbyistes",'nav.petitions':"Pétitions",'nav.apropos':"D'où viennent ces données",
     'stat.ministres':"Députés",'stat.projets':"Projets de loi",'stat.votes':"Votes enregistrés",
     'h.composition':"Composition de la Chambre des communes",
     'h.billsrecent':"Projets de loi récemment actifs",
@@ -115,7 +115,7 @@ const translations = {
   en: {
     'nav.close':"Close",'nav.apercu':"Overview",'nav.ministres':"MPs",'nav.cabinet':"Ministers",'h.cabinet':"The federal Cabinet",'cabinet.sub':"Who decides what, since when, and how they vote.",'nav.projets':"Bills",
     'nav.votes':"Votes",'projets.tousvotes':"All recorded votes, motions included →",'nav.quoideneuf':"What's new",'nav.compte':"Account & about",'nav.trouve':"Find your MP",
-    'nav.promesses':"Promises",'filter.sujets':"Topics",'prom.bandsub':"What was promised in 2025, and what Parliament did with it. No verdict.",'prom.h':"Why no verdict?",'prom.p1':"Because a measure written into an assented law is not necessarily applied, or funded as promised — and because calling it “kept” or “broken” on your behalf, using only what a monitoring site can read, would be dishonest.",'prom.p2':"So you get both sides, each sourced: <b>on the left</b>, the promise quoted word for word from the party's own platform, with a link to the document. <b>On the right</b>, the bills that implement it, with the sentence from the official summary that proves it. The judgment is yours.",'h.promesses':"Election promises",'prom.lex':"The governing party's commitments in the April 28, 2025 election, quoted word for word from its platform, beside the laws that followed. No verdict.",'prom.lex.cta':"See the promises →",'footer.promesses':"Promises",'droits.h':"Who defends your rights in court",'droits.intro':"Charities that challenge laws and government decisions in court. They do not hold the same positions — on purpose. DossierCanada is not affiliated with any of them and recommends none; they are listed alphabetically.",'droits.ccla.n':"Canadian Civil Liberties Association (CCLA)",'droits.ccla.d':"defends human rights and civil liberties, including on national security, privacy, policing and criminal justice.",'droits.ccf.d':"is dedicated to defending constitutional rights and freedoms, and challenges in court government action it considers unconstitutional.",'droits.jccf.d':"defends Canadians' constitutional rights and freedoms through litigation and education.",'droits.leaf.d':"uses litigation, law reform and public legal education to advance gender equality, since 1985.",'footer.droits':"Your rights",'nav.lexique':"Glossary",'nav.rtv':"Represent your city",'nav.villes':"Cities",'nav.archives':"Archives",'arch.h1':"Parliament archives",'arch.sub':"Bills and votes from Parliaments that have ended",'nav.personnes':"Who's involved",'nav.lobby':"Lobbyist registry",'nav.petitions':"Petitions",'nav.apropos':"Where this data comes from",
+    'nav.promesses':"Promises",'filter.sujets':"Topics",'prom.bandsub':"What was promised in 2025, and what Parliament did with it. No verdict.",'prom.h':"Why no verdict?",'prom.p1':"Because a measure written into an assented law is not necessarily applied, or funded as promised — and because calling it “kept” or “broken” on your behalf, using only what a monitoring site can read, would be dishonest.",'prom.p2':"So you get both sides, each sourced: <b>on the left</b>, the promise quoted word for word from the party's own platform, with a link to the document. <b>On the right</b>, the bills that implement it, with the sentence from the official summary that proves it. The judgment is yours.",'h.promesses':"Election promises",'prom.lex':"The governing party's commitments in the April 28, 2025 election, quoted word for word from its platform, beside the laws that followed. No verdict.",'prom.lex.cta':"See the promises →",'footer.promesses':"Promises",'droits.h':"Who defends your rights in court",'droits.intro':"Charities that challenge laws and government decisions in court. They do not hold the same positions — on purpose. DossierCanada is not affiliated with any of them and recommends none; they are listed alphabetically.",'droits.ccla.n':"Canadian Civil Liberties Association (CCLA)",'droits.ccla.d':"defends human rights and civil liberties, including on national security, privacy, policing and criminal justice.",'droits.ccf.d':"is dedicated to defending constitutional rights and freedoms, and challenges in court government action it considers unconstitutional.",'droits.jccf.d':"defends Canadians' constitutional rights and freedoms through litigation and education.",'droits.leaf.d':"uses litigation, law reform and public legal education to advance gender equality, since 1985.",'footer.droits':"Your rights",'nav.lexique':"Glossary",'nav.rtv':"Represent your city",'nav.villes':"Cities",'nav.archives':"Archives",'arch.h1':"Parliament archives",'nav.lois':"Law +",'lois.h1':"New federal laws",'lois.sub':"What changed, month by month. Every federal law given royal assent since January 2026, in a few sentences.",'arch.sub':"Bills and votes from Parliaments that have ended",'nav.personnes':"Who's involved",'nav.lobby':"Lobbyist registry",'nav.petitions':"Petitions",'nav.apropos':"Where this data comes from",
     'stat.ministres':"MPs",'stat.projets':"Bills",'stat.votes':"Votes recorded",
     'h.composition':"Composition of the House of Commons",
     'h.billsrecent':"Recently active bills",
@@ -515,7 +515,7 @@ function rouvrirTemoins(){
 const DATA_FILES = { bills: '/data/d-bills.js', people: '/data/d-people.js', votes: '/data/d-votes.js', promesses: '/data/d-promises.js' };
 const VIEW_DATA = {
   apercu: ['bills'], projets: ['bills'], ministres: ['people'],
-  cabinet: ['people', 'bills'], votes: ['votes'], archives: [], lexique: [], bd: [], regles: [],
+  cabinet: ['people', 'bills'], votes: ['votes'], archives: [], lois: [], lexique: [], bd: [], regles: [],
   // Promesses : le texte de l'engagement vient de d-promises.js, mais l'étape du
   // projet de loi qui le met en oeuvre vient du jeu « bills ». D'où les deux.
   promesses: ['promesses', 'bills'],
@@ -3339,6 +3339,59 @@ function renderArchivesNote(){
 }
 // La page /archives : une carte par législature terminée, la plus récente d'abord. Avant la
 // première, une ligne dit quand la législature en cours y entrera.
+/* LOI + — les lois fédérales sanctionnées depuis janvier 2026, mois par mois (14 déc. 2026, copie de
+   « Loi + » de DossierQuébec). data/nouvelles-lois.json est tenu À LA MAIN à partir du texte sanctionné
+   (parl.ca) et des décrets de la Gazette du Canada. Une loi sanctionnée n'est pas toujours en vigueur :
+   chaque loi porte ses `etapes`, une date par morceau ; `date: null` attend un décret. Le statut se
+   calcule ici, à la date du jour : une étape du 1er janvier devient vraie toute seule le 1er janvier. */
+let nouvellesLois = null, nouvellesLoisEnCours = false;
+function renderNouvellesLois(){
+  const zone = document.getElementById('nlListe');
+  if(!zone) return;
+  if(!nouvellesLois){
+    if(!nouvellesLoisEnCours){
+      nouvellesLoisEnCours = true;
+      fetch('/data/nouvelles-lois.json').then(r => r.ok ? r.json() : Promise.reject(r.status))
+        .then(j => { nouvellesLois = j.lois || []; renderNouvellesLois(); })
+        .catch(e => console.error('nouvelles lois non chargées :', e));
+    }
+    return;
+  }
+  const isEn = currentLang === 'en', L = isEn ? 'en' : 'fr';
+  const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
+    .replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0').replace(/ (?=[:;»$?!%])/g, '\u00a0');
+  const MOIS = isEn ? ['January','February','March','April','May','June','July','August','September','October','November','December']
+    : ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
+  const date = iso => { const [a, m, j] = iso.split('-').map(Number); return isEn ? `${MOIS[m - 1]} ${j}, ${a}` : `${j === 1 ? '1er' : j} ${MOIS[m - 1]} ${a}`; };
+  const jour = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Toronto' }).format(new Date());
+  const STATUTS = { vert: isEn ? 'In force' : 'En vigueur', jaune: isEn ? 'Partly in force' : 'En vigueur en partie', gris: isEn ? 'Not yet in force' : 'Pas encore en vigueur' };
+  const statut = l => { const f = l.etapes.filter(e => e.date && e.date <= jour).length; return f === l.etapes.length ? 'vert' : f ? 'jaune' : 'gris'; };
+  const quand = e => {
+    const d = e.date && date(e.date);
+    const debut = !e.date ? (isEn ? 'No date set' : 'Aucune date fixée') : e.date <= jour ? (isEn ? `Since ${d}` : `Depuis le ${d}`) : (isEn ? `On ${d}` : `Le ${d}`);
+    return `<li class="${e.date && e.date <= jour ? 'nl-fait' : 'nl-avenir'}"><b>${debut}</b>${e[L] ? `${isEn ? '' : '\u00a0'}: ${esc(e[L])}` : ''}</li>`;
+  };
+  const fiche = n => (isEn ? '/en/bills/' : '/projets-de-loi/') + n.toLowerCase();
+  const legis = n => `https://www.parl.ca/legisinfo/${isEn ? 'en/bill' : 'fr/projet-de-loi'}/45-1/${n.toLowerCase()}`;
+  const carte = l => { const s = statut(l); return `<article class="nl-carte nl-${s}" id="${l.num.toLowerCase()}">
+      <p class="nl-meta"><span class="nl-statut">${STATUTS[s]}</span></p>
+      <h3>${esc(l[L].titre)}</h3>
+      <p>${esc(l[L].texte)}</p>
+      <ul class="nl-quand">${l.etapes.map(quand).join('')}</ul>
+      <p class="nl-liens"><a class="nl-fiche" href="${fiche(l.num)}">${isEn ? 'Bill' : 'Projet de loi'} ${l.num} →</a><a href="${legis(l.num)}" target="_blank" rel="noopener">LEGISinfo ↗</a></p>
+      <p class="nl-sanction">${isEn ? `Royal assent on ${date(l.sanction)}` : `Sanctionnée le ${date(l.sanction)}`}${l.chapitre ? ` · ${esc(l.chapitre[L] || l.chapitre)}` : ''}</p>
+    </article>`; };
+  const triees = nouvellesLois.slice().sort((a, b) => b.sanction.localeCompare(a.sanction) || a.num.localeCompare(b.num, 'fr', { numeric: true }));
+  const mois = [...new Set(triees.map(l => l.sanction.slice(0, 7)))];
+  const nomMois = m => { const x = MOIS[Number(m.slice(5)) - 1]; return `${x[0].toUpperCase()}${x.slice(1)} ${m.slice(0, 4)}`; };
+  const compte = { vert: 0, jaune: 0, gris: 0 };
+  triees.forEach(l => compte[statut(l)]++);
+  zone.innerHTML = `<p class="nl-intro">${isEn ? 'A law that has received royal assent is not always in force: each box says what already applies and what is still to come.' : 'Une loi sanctionnée n’est pas toujours en vigueur : chaque boîte dit ce qui s’applique déjà et ce qui s’en vient.'}</p>
+    <p class="nl-compte">${Object.entries(compte).filter(([, n]) => n).map(([s, n]) => `<span class="nl-${s}"><b>${n}</b> ${STATUTS[s].toLowerCase()}</span>`).join('')}</p>
+    <nav class="nl-mois" aria-label="${isEn ? 'Months' : 'Mois'}">${mois.map(m => `<a href="#nl-${m}">${nomMois(m)} <small>${triees.filter(l => l.sanction.startsWith(m)).length}</small></a>`).join('')}</nav>
+    ${mois.map(m => `<h3 class="nl-titre" id="nl-${m}">${nomMois(m)}</h3><div class="nl-liste">${triees.filter(l => l.sanction.startsWith(m)).map(carte).join('')}</div>`).join('')}
+    <p class="nl-source">${isEn ? 'Sources: the text of each Act as assented to (parl.ca) and the orders fixing coming-into-force dates (Canada Gazette). Summaries are written by an AI. The official text always prevails.' : 'Sources : le texte sanctionné de chaque loi (parl.ca) et les décrets qui fixent l’entrée en vigueur (Gazette du Canada). Les résumés sont rédigés par une IA. Le texte officiel fait toujours foi.'}</p>`;
+}
 function renderArchives(){
   const liste = document.getElementById('archivesListe');
   if(!liste) return;
@@ -3368,6 +3421,7 @@ function renderPageBandCounts(){
   const set = (id, txt) => { const e = document.getElementById(id); if(e) e.textContent = txt; };
   renderArchivesNote();
   renderArchives();
+  renderNouvellesLois();
   // Titres de bande = le H1 de chaque page : toujours ancrés au fédéral (Communes,
   // Parlement…) pour ne pas se confondre avec DossierQuébec dans les résultats.
   // Sur la page d'un projet, le grand titre nomme le projet — c'est le sujet de
@@ -4523,12 +4577,12 @@ document.getElementById('journalPlus')?.addEventListener('click', () => { journa
    anglais. Une page anglaise sous une adresse française se lit mal, et Google
    associe les mots de l'adresse à la langue de la page. Doit rester identique
    à VIEWS dans scripts/seo-pages.js, qui génère les fichiers et le sitemap. */
-const VIEW_SLUGS = { apercu:'/', ministres:'/deputes', cabinet:'/ministres', projets:'/projets-de-loi', votes:'/votes', archives:'/archives', lexique:'/lexique', promesses:'/promesses', bd:'/mises-a-jour', regles:'/regles' };
-const VIEW_SLUGS_EN = { apercu:'/', ministres:'/mps', cabinet:'/ministers', projets:'/bills', votes:'/votes', archives:'/archives', lexique:'/glossary', promesses:'/promises', bd:'/updates', regles:'/rules' };
-const SLUG_VIEWS = { '':'apercu', 'deputes':'ministres', 'ministres':'cabinet', 'projets-de-loi':'projets', 'votes':'votes', 'archives':'archives', 'lexique':'lexique', 'promesses':'promesses', 'mises-a-jour':'bd', 'regles':'regles' };
+const VIEW_SLUGS = { apercu:'/', ministres:'/deputes', cabinet:'/ministres', projets:'/projets-de-loi', votes:'/votes', lois:'/nouvelles-lois', archives:'/archives', lexique:'/lexique', promesses:'/promesses', bd:'/mises-a-jour', regles:'/regles' };
+const VIEW_SLUGS_EN = { apercu:'/', ministres:'/mps', cabinet:'/ministers', projets:'/bills', votes:'/votes', lois:'/new-laws', archives:'/archives', lexique:'/glossary', promesses:'/promises', bd:'/updates', regles:'/rules' };
+const SLUG_VIEWS = { '':'apercu', 'deputes':'ministres', 'ministres':'cabinet', 'projets-de-loi':'projets', 'votes':'votes', 'nouvelles-lois':'lois', 'archives':'archives', 'lexique':'lexique', 'promesses':'promesses', 'mises-a-jour':'bd', 'regles':'regles' };
 // L'ancienne adresse anglaise (/en/deputes) reste comprise : Vercel la redirige,
 // mais un lien partagé avant le changement doit aussi s'ouvrir sans recharger.
-const SLUG_VIEWS_EN = { '':'apercu', 'mps':'ministres', 'ministers':'cabinet', 'bills':'projets', 'votes':'votes', 'archives':'archives', 'glossary':'lexique', 'promises':'promesses', 'updates':'bd', 'rules':'regles', ...SLUG_VIEWS };
+const SLUG_VIEWS_EN = { '':'apercu', 'mps':'ministres', 'ministers':'cabinet', 'bills':'projets', 'votes':'votes', 'new-laws':'lois', 'archives':'archives', 'glossary':'lexique', 'promises':'promesses', 'updates':'bd', 'rules':'regles', ...SLUG_VIEWS };
 // Hôte canonique : l'apex dossiercanada.ca renvoie un 308 vers www, donc
 // canonical, hreflang, og:url et sitemap pointent sur www (jamais sur une redirection).
 const SITE_ORIGIN = 'https://www.dossiercanada.ca';
@@ -4558,6 +4612,10 @@ const PAGE_META = {
                en:"Recorded votes in Canada's House of Commons — DossierCanada",
                dfr:"Chaque vote par appel nominal de la Chambre des communes du Canada : résultat, marge et vote de chaque député·e, regroupé par parti. Source : noscommunes.ca.",
                den:"Every recorded division in Canada's House of Commons: which MPs voted yea, nay or were paired, and by what margin. The official record, as published." },
+  lois:      { fr:"Nouvelles lois fédérales, mois par mois — DossierCanada",
+               en:"New federal laws in Canada, month by month — DossierCanada",
+               dfr:"Chaque loi fédérale sanctionnée depuis janvier 2026, en quelques phrases claires : ce qui change, ce qui est déjà en vigueur et ce qui s'en vient.",
+               den:"Every federal law given royal assent since January 2026, in a few plain sentences: what changes, what is already in force and what is still to come." },
   archives:  { fr:"Archives du Parlement du Canada, par législature — DossierCanada",
                en:"Canada's Parliament archives, by Parliament — DossierCanada",
                dfr:"Les projets de loi fédéraux et les votes aux Communes des législatures terminées du Parlement du Canada, figés tels qu'à la fin de chaque législature.",
