@@ -1310,11 +1310,14 @@ let newsShown = 2;
 // Réseau « Dossier » : 10 provinces d'ouest en est, 5 de chaque côté du logo.
 // url = null tant que le site n'existe pas — la pastille reste éteinte et inerte
 // (on n'annonce jamais un site qui n'est pas en ligne).
+// Le Manitoba est mauve crocus (sa fleur emblème) et non vert : son vert franco-manitobain se
+// confondait avec le vert de la Saskatchewan dans la rangée. Le rouge de son Red Ensign est pris
+// par l'Ontario.
 const provinceNetwork = [
   { code: 'BC', name: 'DossierBC', url: 'https://dossierbc.ca/', color: 'linear-gradient(#e3b528 0 50%,#fff 50% 56%,#1f4f8a 56% 66%,#fff 66% 72%,#1f4f8a 72% 82%,#fff 82% 88%,#1f4f8a 88% 100%)' },
   { code: 'AB', name: 'DossierAlberta', url: 'https://dossieralberta.ca/', color: '#0B3D91' },
   { code: 'SK', name: 'DossierSaskatchewan', url: 'https://dossiersaskatchewan.ca/', color: '#00843D' },
-  { code: 'MB', name: 'DossierManitoba', url: 'https://dossiermanitoba.ca/', color: '#06622f' },
+  { code: 'MB', name: 'DossierManitoba', url: 'https://dossiermanitoba.ca/', color: '#6B4C9A' },
   { code: 'ON', name: 'DossierOntario', url: 'https://www.dossierontario.ca/', color: '#C8102E' },
   { code: 'QC', name: 'DossierQuébec', url: 'https://dossierquebec.ca/', color: '#C9DEF2' },
   { code: 'NB', name: 'DossierNouveauBrunswick', url: 'https://dossiernbrunswick.ca/', color: 'linear-gradient(#D52B1E 0 50%,#FCD116 50% 100%)' },
