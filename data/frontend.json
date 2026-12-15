@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T23:21:11.436Z",
+  "generatedAt": "2026-12-15T04:12:47.585Z",
   "session": "45-1",
   "meta": {
     "counts": {
@@ -11,6 +11,255 @@
     "formerMembersInVotes": 13
   },
   "bills": [
+    {
+      "id": 14415752,
+      "num": "C-44",
+      "session": "45-1",
+      "parliament": 45,
+      "sessionNumber": 1,
+      "chamber": "commons",
+      "type": {
+        "en": "House Government Bill",
+        "fr": "Projet de loi émanant du gouvernement (Cdc)"
+      },
+      "isGovernment": true,
+      "title": {
+        "en": "An Act for granting to His Majesty certain sums of money for the federal public administration for the fiscal year ending March 31, 2027",
+        "fr": "Loi portant octroi à Sa Majesté de crédits pour l'administration publique fédérale pendant l'exercice se terminant le 31 mars 2027"
+      },
+      "shortTitle": {
+        "en": "Appropriation Act No. 4, 2026-27",
+        "fr": "Loi de crédits no 4 pour 2026-2027"
+      },
+      "sponsor": {
+        "en": "Hon. Shafqat Ali",
+        "fr": "L’hon. Shafqat Ali"
+      },
+      "status": {
+        "en": "Awaiting royal assent",
+        "fr": "En attente de la sanction royale"
+      },
+      "state": "encours",
+      "milestones": [
+        {
+          "stage": "commons_first_reading",
+          "chamber": "commons",
+          "reading": 1,
+          "date": "2026-12-08"
+        },
+        {
+          "stage": "commons_second_reading",
+          "chamber": "commons",
+          "reading": 2,
+          "date": "2026-12-08"
+        },
+        {
+          "stage": "commons_third_reading",
+          "chamber": "commons",
+          "reading": 3,
+          "date": "2026-12-08"
+        },
+        {
+          "stage": "senate_first_reading",
+          "chamber": "senate",
+          "reading": 1,
+          "date": "2026-12-08"
+        },
+        {
+          "stage": "senate_second_reading",
+          "chamber": "senate",
+          "reading": 2,
+          "date": "2026-12-10"
+        },
+        {
+          "stage": "senate_third_reading",
+          "chamber": "senate",
+          "reading": 3,
+          "date": "2026-12-14"
+        }
+      ],
+      "royalAssent": null,
+      "reinstated": false,
+      "latestActivity": {
+        "en": "Awaiting royal assent",
+        "fr": "En attente de la sanction royale",
+        "date": "2026-12-14"
+      },
+      "lastActivity": "2026-12-14",
+      "url": {
+        "en": "https://www.parl.ca/legisinfo/en/bill/45-1/c-44",
+        "fr": "https://www.parl.ca/legisinfo/fr/projet-de-loi/45-1/c-44"
+      },
+      "sponsorPersonId": 110339,
+      "sponsorName": {
+        "first": "Shafqat",
+        "last": "Ali"
+      },
+      "fullSummaryAvailable": false,
+      "summary": {
+        "en": null,
+        "fr": null
+      },
+      "summarySource": null,
+      "divisions": [
+        {
+          "number": 250,
+          "date": "2026-12-08",
+          "description": {
+            "en": "3rd reading and adoption of Bill C-44, An Act for granting to His Majesty certain sums of money for the federal public administration for the fiscal year ending March 31, 2027",
+            "fr": "3e lecture et adoption du projet de loi C-44, Loi portant octroi à Sa Majesté de crédits pour l'administration publique fédérale pendant l'exercice se terminant le 31 mars 2027"
+          },
+          "result": {
+            "en": "Agreed To",
+            "fr": "Adoptée"
+          },
+          "passed": true,
+          "totals": {
+            "yea": 168,
+            "nay": 151,
+            "paired": 8
+          }
+        },
+        {
+          "number": 249,
+          "date": "2026-12-08",
+          "description": {
+            "en": "Concurrence at report stage of Bill C-44, An Act for granting to His Majesty certain sums of money for the federal public administration for the fiscal year ending March 31, 2027",
+            "fr": "Adoption à l’étape du rapport du projet de loi C-44, Loi portant octroi à Sa Majesté de crédits pour l'administration publique fédérale pendant l'exercice se terminant le 31 mars 2027"
+          },
+          "result": {
+            "en": "Agreed To",
+            "fr": "Adoptée"
+          },
+          "passed": true,
+          "totals": {
+            "yea": 168,
+            "nay": 151,
+            "paired": 8
+          }
+        },
+        {
+          "number": 248,
+          "date": "2026-12-08",
+          "description": {
+            "en": "2nd reading of Bill C-44, An Act for granting to His Majesty certain sums of money for the federal public administration for the fiscal year ending March 31, 2027",
+            "fr": "2e lecture du projet de loi C-44, Loi portant octroi à Sa Majesté de crédits pour l'administration publique fédérale pendant l'exercice se terminant le 31 mars 2027"
+          },
+          "result": {
+            "en": "Agreed To",
+            "fr": "Adoptée"
+          },
+          "passed": true,
+          "totals": {
+            "yea": 168,
+            "nay": 151,
+            "paired": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": 13585237,
+      "num": "C-221",
+      "session": "45-1",
+      "parliament": 45,
+      "sessionNumber": 1,
+      "chamber": "commons",
+      "type": {
+        "en": "Private Member’s Bill",
+        "fr": "Projet de loi émanant d'un député"
+      },
+      "isGovernment": false,
+      "title": {
+        "en": "An Act to amend the Corrections and Conditional Release Act (disclosure of information to victims)",
+        "fr": "Loi modifiant la Loi sur le système correctionnel et la mise en liberté sous condition (communication de renseignements à la victime)"
+      },
+      "shortTitle": null,
+      "sponsor": {
+        "en": "Mel Arnold",
+        "fr": "Mel Arnold"
+      },
+      "status": {
+        "en": "At consideration in committee in the Senate",
+        "fr": "À l'examen en comité au Sénat"
+      },
+      "state": "encours",
+      "milestones": [
+        {
+          "stage": "commons_first_reading",
+          "chamber": "commons",
+          "reading": 1,
+          "date": "2025-09-17"
+        },
+        {
+          "stage": "commons_second_reading",
+          "chamber": "commons",
+          "reading": 2,
+          "date": "2026-02-27"
+        },
+        {
+          "stage": "commons_third_reading",
+          "chamber": "commons",
+          "reading": 3,
+          "date": "2026-11-25"
+        },
+        {
+          "stage": "senate_first_reading",
+          "chamber": "senate",
+          "reading": 1,
+          "date": "2026-11-26"
+        },
+        {
+          "stage": "senate_second_reading",
+          "chamber": "senate",
+          "reading": 2,
+          "date": "2026-12-14"
+        }
+      ],
+      "royalAssent": null,
+      "reinstated": false,
+      "latestActivity": {
+        "en": "At consideration in committee in the Senate",
+        "fr": "À l'examen en comité au Sénat",
+        "date": "2026-12-14"
+      },
+      "lastActivity": "2026-12-14",
+      "url": {
+        "en": "https://www.parl.ca/legisinfo/en/bill/45-1/c-221",
+        "fr": "https://www.parl.ca/legisinfo/fr/projet-de-loi/45-1/c-221"
+      },
+      "sponsorPersonId": 89294,
+      "sponsorName": {
+        "first": "Mel",
+        "last": "Arnold"
+      },
+      "fullSummaryAvailable": false,
+      "summary": {
+        "en": "This enactment amends the Corrections and Conditional Release Act to provide that information that is disclosed to the victim of an offence regarding eligibility dates and review dates applicable to the offender in respect of temporary absences, releases or parole must include an explanation of how the dates were determined.",
+        "fr": "Le texte modifie la Loi sur le système correctionnel et la mise en liberté sous condition afin de prévoir que les renseignements communiqués à la victime d’une infraction concernant les dates d’admissibilité et d’examen applicables au délinquant relativement aux permissions de sortir, aux placements à l’extérieur, aux libérations conditionnelles ou aux libérations d’office comprennent une explication sur la manière dont ces dates ont été déterminées."
+      },
+      "summarySource": "bill",
+      "divisions": [
+        {
+          "number": 206,
+          "date": "2026-11-25",
+          "description": {
+            "en": "3rd reading and adoption of Bill C-221, An Act to amend the Corrections and Conditional Release Act (disclosure of information to victims)",
+            "fr": "3e lecture et adoption du projet de loi C-221, Loi modifiant la Loi sur le système correctionnel et la mise en liberté sous condition (communication de renseignements à la victime)"
+          },
+          "result": {
+            "en": "Agreed To",
+            "fr": "Adoptée"
+          },
+          "passed": true,
+          "totals": {
+            "yea": 329,
+            "nay": 0,
+            "paired": 4
+          }
+        }
+      ]
+    },
     {
       "id": 14223396,
       "num": "C-39",
@@ -595,147 +844,6 @@
             "yea": 169,
             "nay": 154,
             "paired": 6
-          }
-        }
-      ]
-    },
-    {
-      "id": 14415752,
-      "num": "C-44",
-      "session": "45-1",
-      "parliament": 45,
-      "sessionNumber": 1,
-      "chamber": "commons",
-      "type": {
-        "en": "House Government Bill",
-        "fr": "Projet de loi émanant du gouvernement (Cdc)"
-      },
-      "isGovernment": true,
-      "title": {
-        "en": "An Act for granting to His Majesty certain sums of money for the federal public administration for the fiscal year ending March 31, 2027",
-        "fr": "Loi portant octroi à Sa Majesté de crédits pour l'administration publique fédérale pendant l'exercice se terminant le 31 mars 2027"
-      },
-      "shortTitle": {
-        "en": "Appropriation Act No. 4, 2026-27",
-        "fr": "Loi de crédits no 4 pour 2026-2027"
-      },
-      "sponsor": {
-        "en": "Hon. Shafqat Ali",
-        "fr": "L’hon. Shafqat Ali"
-      },
-      "status": {
-        "en": "At third reading in the Senate",
-        "fr": "À la troisième lecture au Sénat"
-      },
-      "state": "encours",
-      "milestones": [
-        {
-          "stage": "commons_first_reading",
-          "chamber": "commons",
-          "reading": 1,
-          "date": "2026-12-08"
-        },
-        {
-          "stage": "commons_second_reading",
-          "chamber": "commons",
-          "reading": 2,
-          "date": "2026-12-08"
-        },
-        {
-          "stage": "commons_third_reading",
-          "chamber": "commons",
-          "reading": 3,
-          "date": "2026-12-08"
-        },
-        {
-          "stage": "senate_first_reading",
-          "chamber": "senate",
-          "reading": 1,
-          "date": "2026-12-08"
-        },
-        {
-          "stage": "senate_second_reading",
-          "chamber": "senate",
-          "reading": 2,
-          "date": "2026-12-10"
-        }
-      ],
-      "royalAssent": null,
-      "reinstated": false,
-      "latestActivity": {
-        "en": "At third reading in the Senate",
-        "fr": "À la troisième lecture au Sénat",
-        "date": "2026-12-10"
-      },
-      "lastActivity": "2026-12-10",
-      "url": {
-        "en": "https://www.parl.ca/legisinfo/en/bill/45-1/c-44",
-        "fr": "https://www.parl.ca/legisinfo/fr/projet-de-loi/45-1/c-44"
-      },
-      "sponsorPersonId": 110339,
-      "sponsorName": {
-        "first": "Shafqat",
-        "last": "Ali"
-      },
-      "fullSummaryAvailable": false,
-      "summary": {
-        "en": null,
-        "fr": null
-      },
-      "summarySource": null,
-      "divisions": [
-        {
-          "number": 250,
-          "date": "2026-12-08",
-          "description": {
-            "en": "3rd reading and adoption of Bill C-44, An Act for granting to His Majesty certain sums of money for the federal public administration for the fiscal year ending March 31, 2027",
-            "fr": "3e lecture et adoption du projet de loi C-44, Loi portant octroi à Sa Majesté de crédits pour l'administration publique fédérale pendant l'exercice se terminant le 31 mars 2027"
-          },
-          "result": {
-            "en": "Agreed To",
-            "fr": "Adoptée"
-          },
-          "passed": true,
-          "totals": {
-            "yea": 168,
-            "nay": 151,
-            "paired": 8
-          }
-        },
-        {
-          "number": 249,
-          "date": "2026-12-08",
-          "description": {
-            "en": "Concurrence at report stage of Bill C-44, An Act for granting to His Majesty certain sums of money for the federal public administration for the fiscal year ending March 31, 2027",
-            "fr": "Adoption à l’étape du rapport du projet de loi C-44, Loi portant octroi à Sa Majesté de crédits pour l'administration publique fédérale pendant l'exercice se terminant le 31 mars 2027"
-          },
-          "result": {
-            "en": "Agreed To",
-            "fr": "Adoptée"
-          },
-          "passed": true,
-          "totals": {
-            "yea": 168,
-            "nay": 151,
-            "paired": 8
-          }
-        },
-        {
-          "number": 248,
-          "date": "2026-12-08",
-          "description": {
-            "en": "2nd reading of Bill C-44, An Act for granting to His Majesty certain sums of money for the federal public administration for the fiscal year ending March 31, 2027",
-            "fr": "2e lecture du projet de loi C-44, Loi portant octroi à Sa Majesté de crédits pour l'administration publique fédérale pendant l'exercice se terminant le 31 mars 2027"
-          },
-          "result": {
-            "en": "Agreed To",
-            "fr": "Adoptée"
-          },
-          "passed": true,
-          "totals": {
-            "yea": 168,
-            "nay": 151,
-            "paired": 8
           }
         }
       ]
@@ -2398,8 +2506,8 @@
         "fr": "L’hon. Gary Anandasangaree"
       },
       "status": {
-        "en": "At consideration in the Senate of amendments made by the House of Commons",
-        "fr": "À l'étude au Sénat des amendements apportés par la Chambre des communes"
+        "en": "Awaiting royal assent",
+        "fr": "En attente de la sanction royale"
       },
       "state": "encours",
       "milestones": [
@@ -2443,8 +2551,8 @@
       "royalAssent": null,
       "reinstated": false,
       "latestActivity": {
-        "en": "At consideration in the Senate of amendments made by the House of Commons",
-        "fr": "À l'étude au Sénat des amendements apportés par la Chambre des communes",
+        "en": "Awaiting royal assent",
+        "fr": "En attente de la sanction royale",
         "date": "2026-12-03"
       },
       "lastActivity": "2026-12-03",
@@ -3334,102 +3442,6 @@
       ]
     },
     {
-      "id": 13585237,
-      "num": "C-221",
-      "session": "45-1",
-      "parliament": 45,
-      "sessionNumber": 1,
-      "chamber": "commons",
-      "type": {
-        "en": "Private Member’s Bill",
-        "fr": "Projet de loi émanant d'un député"
-      },
-      "isGovernment": false,
-      "title": {
-        "en": "An Act to amend the Corrections and Conditional Release Act (disclosure of information to victims)",
-        "fr": "Loi modifiant la Loi sur le système correctionnel et la mise en liberté sous condition (communication de renseignements à la victime)"
-      },
-      "shortTitle": null,
-      "sponsor": {
-        "en": "Mel Arnold",
-        "fr": "Mel Arnold"
-      },
-      "status": {
-        "en": "At second reading in the Senate",
-        "fr": "À la deuxième lecture au Sénat"
-      },
-      "state": "encours",
-      "milestones": [
-        {
-          "stage": "commons_first_reading",
-          "chamber": "commons",
-          "reading": 1,
-          "date": "2025-09-17"
-        },
-        {
-          "stage": "commons_second_reading",
-          "chamber": "commons",
-          "reading": 2,
-          "date": "2026-02-27"
-        },
-        {
-          "stage": "commons_third_reading",
-          "chamber": "commons",
-          "reading": 3,
-          "date": "2026-11-25"
-        },
-        {
-          "stage": "senate_first_reading",
-          "chamber": "senate",
-          "reading": 1,
-          "date": "2026-11-26"
-        }
-      ],
-      "royalAssent": null,
-      "reinstated": false,
-      "latestActivity": {
-        "en": "At second reading in the Senate",
-        "fr": "À la deuxième lecture au Sénat",
-        "date": "2026-11-26"
-      },
-      "lastActivity": "2026-11-26",
-      "url": {
-        "en": "https://www.parl.ca/legisinfo/en/bill/45-1/c-221",
-        "fr": "https://www.parl.ca/legisinfo/fr/projet-de-loi/45-1/c-221"
-      },
-      "sponsorPersonId": 89294,
-      "sponsorName": {
-        "first": "Mel",
-        "last": "Arnold"
-      },
-      "fullSummaryAvailable": false,
-      "summary": {
-        "en": "This enactment amends the Corrections and Conditional Release Act to provide that information that is disclosed to the victim of an offence regarding eligibility dates and review dates applicable to the offender in respect of temporary absences, releases or parole must include an explanation of how the dates were determined.",
-        "fr": "Le texte modifie la Loi sur le système correctionnel et la mise en liberté sous condition afin de prévoir que les renseignements communiqués à la victime d’une infraction concernant les dates d’admissibilité et d’examen applicables au délinquant relativement aux permissions de sortir, aux placements à l’extérieur, aux libérations conditionnelles ou aux libérations d’office comprennent une explication sur la manière dont ces dates ont été déterminées."
-      },
-      "summarySource": "bill",
-      "divisions": [
-        {
-          "number": 206,
-          "date": "2026-11-25",
-          "description": {
-            "en": "3rd reading and adoption of Bill C-221, An Act to amend the Corrections and Conditional Release Act (disclosure of information to victims)",
-            "fr": "3e lecture et adoption du projet de loi C-221, Loi modifiant la Loi sur le système correctionnel et la mise en liberté sous condition (communication de renseignements à la victime)"
-          },
-          "result": {
-            "en": "Agreed To",
-            "fr": "Adoptée"
-          },
-          "passed": true,
-          "totals": {
-            "yea": 329,
-            "nay": 0,
-            "paired": 4
-          }
-        }
-      ]
-    },
-    {
       "id": 13583642,
       "num": "C-219",
       "session": "45-1",
@@ -4162,8 +4174,8 @@
         "fr": "L'hon. Pierre Moreau"
       },
       "status": {
-        "en": "At report stage in the Senate",
-        "fr": "À l'étape du rapport au Sénat"
+        "en": "At third reading in the Senate",
+        "fr": "À la troisième lecture au Sénat"
       },
       "state": "encours",
       "milestones": [
@@ -4183,8 +4195,8 @@
       "royalAssent": null,
       "reinstated": false,
       "latestActivity": {
-        "en": "At report stage in the Senate",
-        "fr": "À l'étape du rapport au Sénat",
+        "en": "At third reading in the Senate",
+        "fr": "À la troisième lecture au Sénat",
         "date": "2026-11-18"
       },
       "lastActivity": "2026-11-18",

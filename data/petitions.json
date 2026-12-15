@@ -1,6 +1,6 @@
 {
   "source": "https://www.ourcommons.ca/petitions/",
-  "scrapedAt": "2026-12-13T23:21:04.179Z",
+  "scrapedAt": "2026-12-15T04:12:42.478Z",
   "count": 20,
   "petitions": [
     {
@@ -18,7 +18,7 @@
         "fr": "Ouverte pour signature jusqu'au 3 avril 2027 à 14 h 49 (HAE)"
       },
       "sponsor": "Elizabeth May",
-      "signatures": 4381,
+      "signatures": 4510,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8004",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8004"
@@ -39,10 +39,31 @@
         "fr": "Ouverte pour signature jusqu'au 25 février 2027 à 11 h 56 (HAE)"
       },
       "sponsor": "Adam Chambers",
-      "signatures": 2823,
+      "signatures": 2891,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8013",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8013"
+      }
+    },
+    {
+      "code": "e-8061",
+      "topic": {
+        "en": "Animals",
+        "fr": "Animaux"
+      },
+      "keywords": {
+        "en": "Advisory bodies Criminal Code Cruelty to animals Sentencing",
+        "fr": "Code criminel Cruauté envers les animaux Organismes consultatifs Sentences pénales"
+      },
+      "status": {
+        "en": "Open for signature until April 9, 2027, at 1:07 p.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 9 avril 2027 à 13 h 07 (HAE)"
+      },
+      "sponsor": "Chris Bittle",
+      "signatures": 1276,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8061",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8061"
       }
     },
     {
@@ -60,7 +81,7 @@
         "fr": "Ouverte pour signature jusqu'au 31 mars 2027 à 13 h 52 (HAE)"
       },
       "sponsor": "Madeleine Chenette",
-      "signatures": 1206,
+      "signatures": 1216,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7834",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7834"
@@ -81,31 +102,10 @@
         "fr": "Ouverte pour signature jusqu'au 27 mars 2027 à 11 h 54 (HAE)"
       },
       "sponsor": "Mona Fortier",
-      "signatures": 970,
+      "signatures": 975,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7824",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7824"
-      }
-    },
-    {
-      "code": "e-8061",
-      "topic": {
-        "en": "Animals",
-        "fr": "Animaux"
-      },
-      "keywords": {
-        "en": "Advisory bodies Criminal Code Cruelty to animals Sentencing",
-        "fr": "Code criminel Cruauté envers les animaux Organismes consultatifs Sentences pénales"
-      },
-      "status": {
-        "en": "Open for signature until April 9, 2027, at 1:07 p.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 9 avril 2027 à 13 h 07 (HAE)"
-      },
-      "sponsor": "Chris Bittle",
-      "signatures": 948,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8061",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8061"
       }
     },
     {
@@ -123,7 +123,7 @@
         "fr": "Ouverte pour signature jusqu'au 6 avril 2027 à 14 h 31 (HAE)"
       },
       "sponsor": "Jenny Kwan",
-      "signatures": 547,
+      "signatures": 558,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8024",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8024"
@@ -144,7 +144,7 @@
         "fr": "Ouverte pour signature jusqu'au 3 janvier 2027 à 15 h 55 (HAE)"
       },
       "sponsor": "Helena Konanz",
-      "signatures": 530,
+      "signatures": 545,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8037",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8037"
@@ -165,31 +165,10 @@
         "fr": "Ouverte pour signature jusqu'au 3 avril 2027 à 11 h 03 (HAE)"
       },
       "sponsor": "Shelby Kramp-Neuman",
-      "signatures": 495,
+      "signatures": 513,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8043",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8043"
-      }
-    },
-    {
-      "code": "e-7928",
-      "topic": {
-        "en": "Public safety",
-        "fr": "Sécurité publique"
-      },
-      "keywords": {
-        "en": "Muslim Brotherhood Terrorist entities watch lists",
-        "fr": "Frères musulmans Listes de surveillance d'entités terroristes"
-      },
-      "status": {
-        "en": "Open for signature until March 31, 2027, at 1:53 p.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 31 mars 2027 à 13 h 53 (HAE)"
-      },
-      "sponsor": "John Williamson",
-      "signatures": 277,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7928",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7928"
       }
     },
     {
@@ -207,10 +186,31 @@
         "fr": "Ouverte pour signature jusqu'au 9 janvier 2027 à 13 h 09 (HAE)"
       },
       "sponsor": "Marie-Hélène Gaudreau",
-      "signatures": 267,
+      "signatures": 402,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8015",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8015"
+      }
+    },
+    {
+      "code": "e-7928",
+      "topic": {
+        "en": "Public safety",
+        "fr": "Sécurité publique"
+      },
+      "keywords": {
+        "en": "Muslim Brotherhood Terrorist entities watch lists",
+        "fr": "Frères musulmans Listes de surveillance d'entités terroristes"
+      },
+      "status": {
+        "en": "Open for signature until March 31, 2027, at 1:53 p.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 31 mars 2027 à 13 h 53 (HAE)"
+      },
+      "sponsor": "John Williamson",
+      "signatures": 322,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7928",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7928"
       }
     },
     {
@@ -228,7 +228,7 @@
         "fr": "Ouverte pour signature jusqu'au 6 février 2027 à 14 h 55 (HAE)"
       },
       "sponsor": "Eric Duncan",
-      "signatures": 208,
+      "signatures": 211,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8042",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8042"
@@ -249,31 +249,10 @@
         "fr": "Ouverte pour signature jusqu'au 27 mars 2027 à 15 h 20 (HAE)"
       },
       "sponsor": "Leah Gazan",
-      "signatures": 188,
+      "signatures": 192,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8003",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8003"
-      }
-    },
-    {
-      "code": "e-7937",
-      "topic": {
-        "en": "Government services and administration",
-        "fr": "Administration et services gouvernementaux"
-      },
-      "keywords": {
-        "en": "Canada Revenue Agency, My Account Digital identity Identity cards Province of Quebec",
-        "fr": "Agence du revenu du Canada, Mon dossier Cartes d'identité Identité numérique Province de Québec"
-      },
-      "status": {
-        "en": "Open for signature until April 2, 2027, at 11:02 a.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 2 avril 2027 à 11 h 02 (HAE)"
-      },
-      "sponsor": "Jean-Denis Garon",
-      "signatures": 90,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7937",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7937"
       }
     },
     {
@@ -291,10 +270,52 @@
         "fr": "Ouverte pour signature jusqu'au 9 avril 2027 à 13 h 12 (HAE)"
       },
       "sponsor": "Elizabeth May",
-      "signatures": 88,
+      "signatures": 132,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8067",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8067"
+      }
+    },
+    {
+      "code": "e-8053",
+      "topic": {
+        "en": "Culture and heritage",
+        "fr": "Culture et patrimoine"
+      },
+      "keywords": {
+        "en": "Flags Government policy",
+        "fr": "Drapeaux Politique gouvernementale"
+      },
+      "status": {
+        "en": "Open for signature until April 7, 2027, at 3:03 p.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 7 avril 2027 à 15 h 03 (HAE)"
+      },
+      "sponsor": "Dean Allison",
+      "signatures": 121,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8053",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8053"
+      }
+    },
+    {
+      "code": "e-7937",
+      "topic": {
+        "en": "Government services and administration",
+        "fr": "Administration et services gouvernementaux"
+      },
+      "keywords": {
+        "en": "Canada Revenue Agency, My Account Digital identity Identity cards Province of Quebec",
+        "fr": "Agence du revenu du Canada, Mon dossier Cartes d'identité Identité numérique Province de Québec"
+      },
+      "status": {
+        "en": "Open for signature until April 2, 2027, at 11:02 a.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 2 avril 2027 à 11 h 02 (HAE)"
+      },
+      "sponsor": "Jean-Denis Garon",
+      "signatures": 97,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7937",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7937"
       }
     },
     {
@@ -312,7 +333,7 @@
         "fr": "Ouverte pour signature jusqu'au 6 avril 2027 à 14 h 12 (HAE)"
       },
       "sponsor": "Will Greaves",
-      "signatures": 36,
+      "signatures": 41,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7973",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7973"
@@ -333,7 +354,7 @@
         "fr": "Ouverte pour signature jusqu'au 2 avril 2027 à 10 h 57 (HAE)"
       },
       "sponsor": "Tanveer Shahnawaz",
-      "signatures": 36,
+      "signatures": 37,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7924",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7924"
@@ -354,7 +375,7 @@
         "fr": "Ouverte pour signature jusqu'au 3 avril 2027 à 10 h 52 (HAE)"
       },
       "sponsor": "Peter Schiefke",
-      "signatures": 28,
+      "signatures": 29,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8028",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8028"
@@ -375,7 +396,7 @@
         "fr": "Ouverte pour signature jusqu'au 27 mars 2027 à 15 h 12 (HAE)"
       },
       "sponsor": "Kevin Waugh",
-      "signatures": 24,
+      "signatures": 25,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8017",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8017"
@@ -400,27 +421,6 @@
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7821",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7821"
-      }
-    },
-    {
-      "code": "e-8053",
-      "topic": {
-        "en": "Culture and heritage",
-        "fr": "Culture et patrimoine"
-      },
-      "keywords": {
-        "en": "Flags Government policy",
-        "fr": "Drapeaux Politique gouvernementale"
-      },
-      "status": {
-        "en": "Open for signature until April 7, 2027, at 3:03 p.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 7 avril 2027 à 15 h 03 (HAE)"
-      },
-      "sponsor": "Dean Allison",
-      "signatures": 19,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8053",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8053"
       }
     }
   ]
