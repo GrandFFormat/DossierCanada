@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-14",
+    "volet": "site",
+    "fr": {
+      "titre": "Nouvel onglet : Loi +, les nouvelles lois fédérales",
+      "texte": "L’onglet « Loi + » rassemble les 27 lois fédérales sanctionnées en 2026, mois par mois, en langage clair. Chaque boîte dit ce que la loi change, ce qui est déjà en vigueur et ce qui s’en vient. Résumés rédigés par IA à partir du texte sanctionné ; le texte officiel fait foi."
+    },
+    "en": {
+      "titre": "New tab: Law +, the new federal laws",
+      "texte": "The “Law +” tab gathers the 27 federal laws given royal assent in 2026, month by month, in plain language. Each box says what the law changes, what is already in force and what is still to come. Summaries written by AI from the assented text; the official text prevails."
+    }
+  },
+  {
     "date": "2026-11-14",
     "volet": "site",
     "fr": {
