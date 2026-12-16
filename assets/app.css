@@ -1556,3 +1556,17 @@ nav.tabs .tab-villes li a{border:none; padding:8px 12px; font-family:'Archivo',s
 .nl-liens a{color:var(--ink); font-weight:700; text-decoration:underline; text-underline-offset:3px;}
 .nl-liens a.nl-fiche{display:inline-flex; align-items:center; min-height:44px; box-sizing:border-box; padding:6px 14px; border:3px solid var(--ink); background:var(--yellow); color:var(--on-candy); text-decoration:none; font-family:'IBM Plex Mono',monospace;}
 .nl-liens a.nl-fiche:hover{background:var(--strong); color:var(--yellow);}
+
+/* Déc. 2026 : les 13 pastilles passent SOUS le logo, puis la frontière pointillée et DossierTexas.
+   .header-left vit maintenant dans .brand-wrap : il n'est plus une case de la grille de l'en-tête. */
+html header.top .brand-wrap .header-left{ display:flex; justify-content:center; margin:8px 0 0; flex-wrap:wrap; }
+html header.top .brand-wrap .province-network{ flex-wrap:wrap; justify-content:center; }
+html #provinceNetwork .pn-2{ display:inline-flex; }
+html #provinceNetworkR{ display:none; }
+html header.top .brand-wrap{ grid-column:2; grid-row:1; }
+html header.top .header-right{ grid-column:3; grid-row:1; }
+@media (min-width:641px) and (max-width:1279px){ html header.top{grid-template-columns:1fr auto 1fr;} html header.top .brand-wrap{grid-column:2; grid-row:1; align-items:center;} html header.top .header-right{grid-column:3; grid-row:1;} }
+@media (max-width:640px){ html header.top .brand-wrap{grid-column:1; grid-row:1; align-items:center;} html header.top .brand-wrap .header-left, html header.top .brand-wrap .province-network{justify-content:center;} html header.top .header-right{grid-column:2; grid-row:1;} }
+@media (max-width:480px){ html header.top .brand-wrap{grid-column:1; grid-row:1; align-items:center;} html header.top .header-right{grid-column:1; grid-row:2;} html header.top .brand-wrap .header-left, html header.top .brand-wrap .province-network{justify-content:center;} }
+html header.top .cross-border .cb-dot{ color:#F2F0EA; }
+html header.top .cross-border{ opacity:.75; }
