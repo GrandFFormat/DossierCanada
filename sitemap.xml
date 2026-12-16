@@ -157,6 +157,20 @@
   </url>
   <!-- PROJETS:START -->
   <url>
+    <loc>https://www.dossiercanada.ca/projets-de-loi/s-7</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dossiercanada.ca/projets-de-loi/s-7"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dossiercanada.ca/en/bills/s-7"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dossiercanada.ca/projets-de-loi/s-7"/>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://www.dossiercanada.ca/en/bills/s-7</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dossiercanada.ca/projets-de-loi/s-7"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.dossiercanada.ca/en/bills/s-7"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dossiercanada.ca/projets-de-loi/s-7"/>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
     <loc>https://www.dossiercanada.ca/projets-de-loi/c-44</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.dossiercanada.ca/projets-de-loi/c-44"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.dossiercanada.ca/en/bills/c-44"/>
@@ -743,20 +757,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.dossiercanada.ca/en/bills/c-296"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dossiercanada.ca/projets-de-loi/c-296"/>
     <lastmod>2026-11-19</lastmod>
-  </url>
-  <url>
-    <loc>https://www.dossiercanada.ca/projets-de-loi/s-7</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dossiercanada.ca/projets-de-loi/s-7"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.dossiercanada.ca/en/bills/s-7"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dossiercanada.ca/projets-de-loi/s-7"/>
-    <lastmod>2026-11-18</lastmod>
-  </url>
-  <url>
-    <loc>https://www.dossiercanada.ca/en/bills/s-7</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.dossiercanada.ca/projets-de-loi/s-7"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.dossiercanada.ca/en/bills/s-7"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.dossiercanada.ca/projets-de-loi/s-7"/>
-    <lastmod>2026-11-18</lastmod>
   </url>
   <url>
     <loc>https://www.dossiercanada.ca/projets-de-loi/s-218</loc>

@@ -1,6 +1,6 @@
 {
   "source": "https://www.ourcommons.ca/petitions/",
-  "scrapedAt": "2026-12-16T03:21:11.673Z",
+  "scrapedAt": "2026-12-16T18:32:56.999Z",
   "count": 20,
   "petitions": [
     {
@@ -18,7 +18,7 @@
         "fr": "Ouverte pour signature jusqu'au 3 avril 2027 à 14 h 49 (HAE)"
       },
       "sponsor": "Elizabeth May",
-      "signatures": 4679,
+      "signatures": 4792,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8004",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8004"
@@ -39,7 +39,7 @@
         "fr": "Ouverte pour signature jusqu'au 25 février 2027 à 11 h 56 (HAE)"
       },
       "sponsor": "Adam Chambers",
-      "signatures": 2922,
+      "signatures": 2932,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8013",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8013"
@@ -60,7 +60,7 @@
         "fr": "Ouverte pour signature jusqu'au 9 avril 2027 à 13 h 07 (HAE)"
       },
       "sponsor": "Chris Bittle",
-      "signatures": 1438,
+      "signatures": 1486,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8061",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8061"
@@ -81,31 +81,10 @@
         "fr": "Ouverte pour signature jusqu'au 31 mars 2027 à 13 h 52 (HAE)"
       },
       "sponsor": "Madeleine Chenette",
-      "signatures": 1226,
+      "signatures": 1229,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7834",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7834"
-      }
-    },
-    {
-      "code": "e-7824",
-      "topic": {
-        "en": "Health",
-        "fr": "Santé"
-      },
-      "keywords": {
-        "en": "Medical centres Medical schools Spontaneous intracranial hypotension",
-        "fr": "Centres médicaux Écoles de médecine Hypotension intracrânienne spontanée"
-      },
-      "status": {
-        "en": "Open for signature until March 27, 2027, at 11:54 a.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 27 mars 2027 à 11 h 54 (HAE)"
-      },
-      "sponsor": "Mona Fortier",
-      "signatures": 981,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7824",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7824"
       }
     },
     {
@@ -123,7 +102,7 @@
         "fr": "Ouverte pour signature jusqu'au 6 avril 2027 à 14 h 31 (HAE)"
       },
       "sponsor": "Jenny Kwan",
-      "signatures": 568,
+      "signatures": 571,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8024",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8024"
@@ -144,7 +123,7 @@
         "fr": "Ouverte pour signature jusqu'au 3 janvier 2027 à 15 h 55 (HAE)"
       },
       "sponsor": "Helena Konanz",
-      "signatures": 548,
+      "signatures": 550,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8037",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8037"
@@ -165,7 +144,7 @@
         "fr": "Ouverte pour signature jusqu'au 3 avril 2027 à 11 h 03 (HAE)"
       },
       "sponsor": "Shelby Kramp-Neuman",
-      "signatures": 521,
+      "signatures": 525,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8043",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8043"
@@ -186,7 +165,7 @@
         "fr": "Ouverte pour signature jusqu'au 9 janvier 2027 à 13 h 09 (HAE)"
       },
       "sponsor": "Marie-Hélène Gaudreau",
-      "signatures": 456,
+      "signatures": 474,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8015",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8015"
@@ -207,7 +186,7 @@
         "fr": "Ouverte pour signature jusqu'au 31 mars 2027 à 13 h 53 (HAE)"
       },
       "sponsor": "John Williamson",
-      "signatures": 344,
+      "signatures": 355,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7928",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7928"
@@ -228,7 +207,7 @@
         "fr": "Ouverte pour signature jusqu'au 6 février 2027 à 14 h 55 (HAE)"
       },
       "sponsor": "Eric Duncan",
-      "signatures": 222,
+      "signatures": 229,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8042",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8042"
@@ -249,7 +228,7 @@
         "fr": "Ouverte pour signature jusqu'au 7 avril 2027 à 15 h 03 (HAE)"
       },
       "sponsor": "Dean Allison",
-      "signatures": 199,
+      "signatures": 221,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8053",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8053"
@@ -270,7 +249,7 @@
         "fr": "Ouverte pour signature jusqu'au 27 mars 2027 à 15 h 20 (HAE)"
       },
       "sponsor": "Leah Gazan",
-      "signatures": 194,
+      "signatures": 199,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8003",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8003"
@@ -291,7 +270,7 @@
         "fr": "Ouverte pour signature jusqu'au 9 avril 2027 à 13 h 12 (HAE)"
       },
       "sponsor": "Elizabeth May",
-      "signatures": 158,
+      "signatures": 172,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8067",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8067"
@@ -312,7 +291,7 @@
         "fr": "Ouverte pour signature jusqu'au 2 avril 2027 à 11 h 02 (HAE)"
       },
       "sponsor": "Jean-Denis Garon",
-      "signatures": 104,
+      "signatures": 105,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7937",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7937"
@@ -333,7 +312,7 @@
         "fr": "Ouverte pour signature jusqu'au 6 avril 2027 à 14 h 12 (HAE)"
       },
       "sponsor": "Will Greaves",
-      "signatures": 44,
+      "signatures": 45,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7973",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7973"
@@ -354,7 +333,7 @@
         "fr": "Ouverte pour signature jusqu'au 2 avril 2027 à 10 h 57 (HAE)"
       },
       "sponsor": "Tanveer Shahnawaz",
-      "signatures": 38,
+      "signatures": 40,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7924",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7924"
@@ -396,7 +375,7 @@
         "fr": "Ouverte pour signature jusqu'au 27 mars 2027 à 15 h 12 (HAE)"
       },
       "sponsor": "Kevin Waugh",
-      "signatures": 25,
+      "signatures": 26,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8017",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8017"
@@ -421,6 +400,27 @@
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7821",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7821"
+      }
+    },
+    {
+      "code": "e-7975",
+      "topic": {
+        "en": "Citizenship and immigration",
+        "fr": "Citoyenneté et immigration"
+      },
+      "keywords": {
+        "en": "Immigration policy",
+        "fr": "Politique en matière d'immigration"
+      },
+      "status": {
+        "en": "Open for signature until April 15, 2027, at 10:56 a.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 15 avril 2027 à 10 h 56 (HAE)"
+      },
+      "sponsor": "Cheryl Gallant",
+      "signatures": 9,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7975",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7975"
       }
     }
   ]
