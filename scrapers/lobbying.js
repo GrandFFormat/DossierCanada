@@ -258,7 +258,10 @@ function firstReading(bill) {
 //     changé, le serveur répond 304 en quelques octets et on ne retélécharge pas
 //     24 Mo pour rien.
 const ARCHIVE_URL = 'https://lobbycanada.gc.ca/media/mqbbmaqk/communications_ocl_cal.zip';
-const USER_AGENT = 'DossierCanada/1.0 (+https://dossiercanada.ca; site citoyen; contact mart.archambault@gmail.com)';
+// Le courriel de contact vient de la variable LOBBY_CONTACT, jamais du code : sur le PC, une
+// variable d'environnement Windows ; sur GitHub, le secret du même nom. Absente → agent sans contact.
+const CONTACT = (process.env.LOBBY_CONTACT || '').trim();
+const USER_AGENT = `DossierCanada/1.0 (+https://dossiercanada.ca; site citoyen${CONTACT ? `; contact ${CONTACT}` : ''})`;
 const ARCHIVE_MIN_AGE_DAYS = 25;
 
 function readPrevious() {

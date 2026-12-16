@@ -49,6 +49,8 @@ jobs:
           # Résumés « langage clair » par IA (Claude). Absente → génération sautée,
           # le cache existant est conservé et le build ne casse pas.
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # Courriel de contact de l'agent du registre du lobbying (scrapers/lobbying.js).
+          LOBBY_CONTACT: ${{ secrets.LOBBY_CONTACT }}
 
       - name: Committer et pousser si des données ont changé
         run: |
