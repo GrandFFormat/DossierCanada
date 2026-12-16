@@ -94,6 +94,11 @@
   .header-date{ font-size:12px; font-weight:600; text-transform:uppercase; color:var(--ink); white-space:nowrap; }
   .header-left{ display:flex; align-items:center; justify-content:center; gap:12px; min-width:0; }
   .header-right{ display:flex; gap:6px; justify-content:flex-end; align-items:center; }
+  /* Sous le logo : la frontière (pointillés bleus) et le lien vers DossierTexas, en sourdine. */
+  .brand-wrap{ display:flex; flex-direction:column; align-items:center; min-width:0; }
+  .cross-border{ display:flex; align-self:stretch; justify-content:center; align-items:center; gap:6px; margin-top:7px; padding-top:5px; border-top:2px dotted #2f5fa8; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--slate); opacity:.6; text-decoration:none; transition:opacity .15s; }
+  .cross-border:hover, .cross-border:focus-visible{ opacity:1; }
+  .cross-border img{ display:block; width:16px; height:16px; }
   header.top .font-size-ctrl{ border:none !important; padding:0; gap:6px; background:transparent; }
   header.top .font-size-ctrl button, header.top .lang-toggle{ border:2px solid var(--ink) !important; border-radius:0 !important; background:var(--paper) !important; color:var(--ink) !important; font-weight:700; height:30px; box-shadow:none; }
   header.top .lang-toggle{ background:var(--strong) !important; color:var(--on-strong) !important; }
@@ -104,6 +109,8 @@
        page à 484px sur un écran de 412px. */
     header.top{grid-template-columns:minmax(0,1fr) auto; padding:14px 18px !important; gap:10px;}
     .brand{grid-column:1; grid-row:1; text-align:left; font-size:24px; min-width:0; overflow-wrap:anywhere;}
+    .brand-wrap{grid-column:1; grid-row:1; align-items:flex-start;}
+    .cross-border{font-size:10px; margin-top:5px;}
     .header-right{grid-column:2; grid-row:1; gap:6px;}
     /* Le réseau des provinces s'ouvre sous le logo principal */
     .header-left{grid-column:1 / -1; grid-row:2; justify-content:center; margin-top:6px; min-width:0;}

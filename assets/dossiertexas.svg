@@ -1,0 +1,21 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DT">
+  <!--
+    Monogramme DT, DossierTexas (27 nov. 2026). Même dessin que le DQ de DossierQuébec : coins carrés,
+    aplats, lettres dessinées (un favicon ne peut pas dépendre d'une police), bandeau du bas qui
+    commence à 52 sur 64 (frontière nette à 16, 32, 48 et 64 px).
+      tuile   #002868  le bleu du drapeau du Texas (HB sur le site)
+      lettres #F2F0EA  le crème du papier
+      bandeau #BF0A30  le rouge du drapeau (SB sur le site)
+    Le fichier garde le nom dq.svg : tout le moteur y pointe. Les PNG jumeaux (dq-48.png, dq-512.png,
+    favicon.ico) et l'image de partage se refabriquent avec scripts/images-texas.js.
+  -->
+  <rect width="64" height="64" fill="#002868"/>
+  <g fill="#F2F0EA" transform="translate(7.3,8.8) scale(0.95)">
+    <!-- D : hampe droite à gauche, panse à droite ; le contrepoinçon est un trou (pair-impair). -->
+    <path fill-rule="evenodd" d="M0,0 H12 C19.2,0 23,5.4 23,16 C23,26.6 19.2,32 12,32 H0 Z
+                                 M8,7 H11.5 C14.4,7 15.8,9.8 15.8,16 C15.8,22.2 14.4,25 11.5,25 H8 Z"/>
+    <!-- T : barre du haut, puis fût centré. -->
+    <path d="M29,0 H52 V7 H44.25 V32 H36.75 V7 H29 Z"/>
+  </g>
+  <rect y="52" width="64" height="12" fill="#BF0A30"/>
+</svg>
