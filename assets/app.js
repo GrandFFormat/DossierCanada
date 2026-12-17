@@ -177,7 +177,7 @@ const translations = {
     'temoins.accepter':"Accept",
     'temoins.refuser':"Decline",
     'bd.intro1':"Hi! My name is",
-    'bd.intro3':"and dossiercanada.ca is your first step into democracy!",
+    'bd.intro3':"Welcome to dossiercanada.ca, your first step into democracy!",
     'bd.mot1':"If we want people to understand politics, it has to be brought down to their level.",
     'bd.mot2':"When I first tried to take an interest in it, on top of not knowing the jargon, bills came as two lines… and fifty PDFs. Most people would simply walk away.",
     'bd.mot3':"So I had an idea: use artificial intelligence first to read through all of it, then to put it in plain words. That's how DossierCanada was born.",
