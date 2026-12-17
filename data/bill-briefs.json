@@ -1,7 +1,7 @@
 {
  "source": "https://www.ourcommons.ca/committees (GetBriefs)",
  "session": "45-1",
- "scrapedAt": "2026-12-16T18:32:04.829Z",
+ "scrapedAt": "2026-12-17T14:45:02.093Z",
  "bills": {
   "13538627": {
    "num": "C-201",
@@ -2308,7 +2308,7 @@
   },
   "13583642": {
    "num": "C-219",
-   "activite": "\"2026-11-25\"",
+   "activite": "\"2026-12-16\"",
    "studies": [
     {
      "acr": "FAAE",
@@ -2316,7 +2316,7 @@
     }
    ],
    "checked": {
-    "13373851": "2026-12-12T00:58:22.695Z"
+    "13373851": "2026-12-17T14:45:24.930Z"
    },
    "briefs": [
     {
@@ -4493,7 +4493,7 @@
   },
   "13586188": {
    "num": "C-222",
-   "activite": "\"2026-12-08\"",
+   "activite": "\"2026-12-16\"",
    "studies": [
     {
      "acr": "HUMA",
@@ -4501,7 +4501,7 @@
     }
    ],
    "checked": {
-    "13341353": "2026-12-09T22:55:05.128Z"
+    "13341353": "2026-12-17T14:45:28.711Z"
    },
    "briefs": [
     {
@@ -4665,7 +4665,7 @@
   },
   "13590170": {
    "num": "C-230",
-   "activite": "\"2026-12-03\"",
+   "activite": "\"2026-12-16\"",
    "studies": [
     {
      "acr": "PACP",
@@ -4673,7 +4673,7 @@
     }
    ],
    "checked": {
-    "13352293": "2026-12-12T00:58:10.613Z"
+    "13352293": "2026-12-17T14:45:32.192Z"
    },
    "briefs": []
   },
@@ -8589,7 +8589,7 @@
   },
   "13957880": {
    "num": "C-22",
-   "activite": "\"2026-12-03\"",
+   "activite": "\"2026-12-16\"",
    "studies": [
     {
      "acr": "SECU",
@@ -8597,7 +8597,7 @@
     }
    ],
    "checked": {
-    "13454852": "2026-12-12T00:58:08.587Z"
+    "13454852": "2026-12-17T14:45:08.184Z"
    },
    "briefs": [
     {
@@ -9628,7 +9628,7 @@
   },
   "14019015": {
    "num": "S-246",
-   "activite": "\"2026-12-02\"",
+   "activite": "\"2026-12-16\"",
    "studies": [
     {
      "acr": "NDDN",
@@ -9636,7 +9636,7 @@
     }
    ],
    "checked": {
-    "13688141": "2026-12-12T00:58:13.015Z"
+    "13688141": "2026-12-17T14:45:04.801Z"
    },
    "briefs": []
   },
@@ -9995,7 +9995,7 @@
   },
   "14071880": {
    "num": "C-31",
-   "activite": "\"2026-12-09\"",
+   "activite": "\"2026-12-16\"",
    "studies": [
     {
      "acr": "FINA",
@@ -10003,7 +10003,7 @@
     }
    ],
    "checked": {
-    "13594419": "2026-12-09T22:54:53.136Z"
+    "13594419": "2026-12-17T14:45:11.754Z"
    },
    "briefs": [
     {
@@ -11846,7 +11846,7 @@
   },
   "14223396": {
    "num": "C-39",
-   "activite": "\"2026-12-10\"",
+   "activite": "\"2026-12-16\"",
    "studies": [
     {
      "acr": "CC39",
@@ -11854,7 +11854,7 @@
     }
    ],
    "checked": {
-    "13631207": "2026-12-11T00:51:28.977Z"
+    "13631207": "2026-12-17T14:45:16.200Z"
    },
    "briefs": [
     {
@@ -15547,7 +15547,7 @@
   },
   "14240249": {
    "num": "C-40",
-   "activite": "\"2026-12-10\"",
+   "activite": "\"2026-12-16\"",
    "studies": [
     {
      "acr": "NDDN",
@@ -15555,7 +15555,7 @@
     }
    ],
    "checked": {
-    "13655580": "2026-12-11T00:51:32.403Z"
+    "13655580": "2026-12-17T14:45:19.094Z"
    },
    "briefs": [
     {
@@ -15572,6 +15572,18 @@
     },
     {
      "n": {
+      "en": "CAE Inc.",
+      "fr": "CAE inc."
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/NDDN/Brief/BR14420296/br-external/CAEInc-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/NDDN/Brief/BR14420296/br-external/CAEInc-067-261125-043-f.pdf"
+     },
+     "d": "2026-12-11",
+     "s": 13655580
+    },
+    {
+     "n": {
       "en": "First Spear Group",
       "fr": "First Spear Group"
      },
@@ -15580,6 +15592,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/NDDN/Brief/BR14364776/br-external/FirstSpearGroup-067-261118-022-f.pdf"
      },
      "d": "2026-11-24",
+     "s": 13655580
+    },
+    {
+     "n": {
+      "en": "Irving Shipbuilding Inc.",
+      "fr": "Chantiers maritimes Irving inc."
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/NDDN/Brief/BR14420313/br-external/IrvingShipbuildingInc-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/NDDN/Brief/BR14420313/br-external/IrvingShipbuildingInc-067-261207-016-f.pdf"
+     },
+     "d": "2026-12-11",
      "s": 13655580
     },
     {
@@ -16449,7 +16473,7 @@
   },
   "14335040": {
    "num": "C-42",
-   "activite": "\"2026-12-08\"",
+   "activite": "\"2026-12-16\"",
    "studies": [],
    "checked": {},
    "briefs": []
@@ -16505,7 +16529,7 @@
   },
   "14415752": {
    "num": "C-44",
-   "activite": "\"2026-12-14\"",
+   "activite": "\"2026-12-16\"",
    "studies": [],
    "checked": {},
    "briefs": []

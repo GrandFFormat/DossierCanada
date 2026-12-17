@@ -3,7 +3,7 @@
     "en": "https://sencanada.ca/umbraco/surface/SenatorsAjax/GetSenators?displayFor=senatorslist&culture=en-CA",
     "fr": "https://sencanada.ca/umbraco/surface/SenatorsAjax/GetSenators?displayFor=senatorslist&culture=fr-CA"
   },
-  "scrapedAt": "2026-12-16T03:21:12.813Z",
+  "scrapedAt": "2026-12-17T14:46:28.269Z",
   "count": 92,
   "senators": [
     {
@@ -65,11 +65,11 @@
       "name": "Dawn Arnold",
       "postNominal": null,
       "group": {
-        "code": "ISG",
-        "en": "ISG",
-        "fr": "GSI",
-        "enName": "Independent Senators Group",
-        "frName": "Groupe des sénateurs indépendants"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "NB",
@@ -169,11 +169,11 @@
       "name": "Michèle Audette",
       "postNominal": null,
       "group": {
-        "code": "PSG",
-        "en": "PSG",
-        "fr": "GPS",
-        "enName": "Progressive Senate Group",
-        "frName": "Groupe progressiste du Sénat"
+        "code": "CSG",
+        "en": "CSG",
+        "fr": "GSC",
+        "enName": "Canadian Senators Group",
+        "frName": "Groupe des sénateurs canadiens"
       },
       "province": {
         "code": "QC",
@@ -273,11 +273,11 @@
       "name": "Peter M. Boehm",
       "postNominal": null,
       "group": {
-        "code": "ISG",
-        "en": "ISG",
-        "fr": "GSI",
-        "enName": "Independent Senators Group",
-        "frName": "Groupe des sénateurs indépendants"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "ON",
@@ -299,11 +299,11 @@
       "name": "Victor Boudreau",
       "postNominal": null,
       "group": {
-        "code": "ISG",
-        "en": "ISG",
-        "fr": "GSI",
-        "enName": "Independent Senators Group",
-        "frName": "Groupe des sénateurs indépendants"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "NB",
@@ -325,11 +325,11 @@
       "name": "Yvonne Boyer",
       "postNominal": null,
       "group": {
-        "code": "ISG",
-        "en": "ISG",
-        "fr": "GSI",
-        "enName": "Independent Senators Group",
-        "frName": "Groupe des sénateurs indépendants"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "ON",
@@ -533,11 +533,11 @@
       "name": "Rodger Cuzner",
       "postNominal": null,
       "group": {
-        "code": "PSG",
-        "en": "PSG",
-        "fr": "GPS",
-        "enName": "Progressive Senate Group",
-        "frName": "Groupe progressiste du Sénat"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "NS",
@@ -559,11 +559,11 @@
       "name": "Pierre J. Dalphond",
       "postNominal": null,
       "group": {
-        "code": "ISG",
-        "en": "ISG",
-        "fr": "GSI",
-        "enName": "Independent Senators Group",
-        "frName": "Groupe des sénateurs indépendants"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "QC",
@@ -611,11 +611,11 @@
       "name": "Marty Deacon",
       "postNominal": null,
       "group": {
-        "code": "ISG",
-        "en": "ISG",
-        "fr": "GSI",
-        "enName": "Independent Senators Group",
-        "frName": "Groupe des sénateurs indépendants"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "ON",
@@ -637,11 +637,11 @@
       "name": "Tony Dean",
       "postNominal": null,
       "group": {
-        "code": "ISG",
-        "en": "ISG",
-        "fr": "GSI",
-        "enName": "Independent Senators Group",
-        "frName": "Groupe des sénateurs indépendants"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "ON",
@@ -663,11 +663,11 @@
       "name": "Baltej S. Dhillon",
       "postNominal": null,
       "group": {
-        "code": "ISG",
-        "en": "ISG",
-        "fr": "GSI",
-        "enName": "Independent Senators Group",
-        "frName": "Groupe des sénateurs indépendants"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "BC",
@@ -741,11 +741,11 @@
       "name": "Éric Forest",
       "postNominal": null,
       "group": {
-        "code": "ISG",
-        "en": "ISG",
-        "fr": "GSI",
-        "enName": "Independent Senators Group",
-        "frName": "Groupe des sénateurs indépendants"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "QC",
@@ -793,11 +793,11 @@
       "name": "Daryl S. Fridhandler",
       "postNominal": null,
       "group": {
-        "code": "PSG",
-        "en": "PSG",
-        "fr": "GPS",
-        "enName": "Progressive Senate Group",
-        "frName": "Groupe progressiste du Sénat"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "AB",
@@ -871,11 +871,11 @@
       "name": "Amina Gerba",
       "postNominal": null,
       "group": {
-        "code": "PSG",
-        "en": "PSG",
-        "fr": "GPS",
-        "enName": "Progressive Senate Group",
-        "frName": "Groupe progressiste du Sénat"
+        "code": "CSG",
+        "en": "CSG",
+        "fr": "GSC",
+        "enName": "Canadian Senators Group",
+        "frName": "Groupe des sénateurs canadiens"
       },
       "province": {
         "code": "QC",
@@ -949,11 +949,11 @@
       "name": "Peter Harder",
       "postNominal": "P.C.",
       "group": {
-        "code": "PSG",
-        "en": "PSG",
-        "fr": "GPS",
-        "enName": "Progressive Senate Group",
-        "frName": "Groupe progressiste du Sénat"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "ON",
@@ -975,11 +975,11 @@
       "name": "Katherine Hay",
       "postNominal": null,
       "group": {
-        "code": "PSG",
-        "en": "PSG",
-        "fr": "GPS",
-        "enName": "Progressive Senate Group",
-        "frName": "Groupe progressiste du Sénat"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "ON",
@@ -1001,11 +1001,11 @@
       "name": "Martine Hébert",
       "postNominal": null,
       "group": {
-        "code": "ISG",
-        "en": "ISG",
-        "fr": "GSI",
-        "enName": "Independent Senators Group",
-        "frName": "Groupe des sénateurs indépendants"
+        "code": "CSG",
+        "en": "CSG",
+        "fr": "GSC",
+        "enName": "Canadian Senators Group",
+        "frName": "Groupe des sénateurs canadiens"
       },
       "province": {
         "code": "QC",
@@ -1131,11 +1131,11 @@
       "name": "Joan Kingston",
       "postNominal": null,
       "group": {
-        "code": "ISG",
-        "en": "ISG",
-        "fr": "GSI",
-        "enName": "Independent Senators Group",
-        "frName": "Groupe des sénateurs indépendants"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "NB",
@@ -1157,11 +1157,11 @@
       "name": "Marty Klyne",
       "postNominal": null,
       "group": {
-        "code": "PSG",
-        "en": "PSG",
-        "fr": "GPS",
-        "enName": "Progressive Senate Group",
-        "frName": "Groupe progressiste du Sénat"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "SK",
@@ -1235,11 +1235,11 @@
       "name": "Jane MacAdam",
       "postNominal": null,
       "group": {
-        "code": "ISG",
-        "en": "ISG",
-        "fr": "GSI",
-        "enName": "Independent Senators Group",
-        "frName": "Groupe des sénateurs indépendants"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "PE",
@@ -1365,11 +1365,11 @@
       "name": "Marnie McBean",
       "postNominal": null,
       "group": {
-        "code": "ISG",
-        "en": "ISG",
-        "fr": "GSI",
-        "enName": "Independent Senators Group",
-        "frName": "Groupe des sénateurs indépendants"
+        "code": "CSG",
+        "en": "CSG",
+        "fr": "GSC",
+        "enName": "Canadian Senators Group",
+        "frName": "Groupe des sénateurs canadiens"
       },
       "province": {
         "code": "ON",
@@ -1417,11 +1417,11 @@
       "name": "John M. McNair",
       "postNominal": null,
       "group": {
-        "code": "ISG",
-        "en": "ISG",
-        "fr": "GSI",
-        "enName": "Independent Senators Group",
-        "frName": "Groupe des sénateurs indépendants"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "NB",
@@ -1443,11 +1443,11 @@
       "name": "Julie Miville-Dechêne",
       "postNominal": null,
       "group": {
-        "code": "PSG",
-        "en": "PSG",
-        "fr": "GPS",
-        "enName": "Progressive Senate Group",
-        "frName": "Groupe progressiste du Sénat"
+        "code": "CSG",
+        "en": "CSG",
+        "fr": "GSC",
+        "enName": "Canadian Senators Group",
+        "frName": "Groupe des sénateurs canadiens"
       },
       "province": {
         "code": "QC",
@@ -1469,11 +1469,11 @@
       "name": "Farah Mohamed",
       "postNominal": null,
       "group": {
-        "code": "ISG",
-        "en": "ISG",
-        "fr": "GSI",
-        "enName": "Independent Senators Group",
-        "frName": "Groupe des sénateurs indépendants"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "ON",
@@ -1573,11 +1573,11 @@
       "name": "Tracy Muggli",
       "postNominal": null,
       "group": {
-        "code": "PSG",
-        "en": "PSG",
-        "fr": "GPS",
-        "enName": "Progressive Senate Group",
-        "frName": "Groupe progressiste du Sénat"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "SK",
@@ -1625,11 +1625,11 @@
       "name": "Manuelle Oudar",
       "postNominal": null,
       "group": {
-        "code": "ISG",
-        "en": "ISG",
-        "fr": "GSI",
-        "enName": "Independent Senators Group",
-        "frName": "Groupe des sénateurs indépendants"
+        "code": "CSG",
+        "en": "CSG",
+        "fr": "GSC",
+        "enName": "Canadian Senators Group",
+        "frName": "Groupe des sénateurs canadiens"
       },
       "province": {
         "code": "QC",
@@ -1651,11 +1651,11 @@
       "name": "Rodney Ouellette",
       "postNominal": null,
       "group": {
-        "code": "Non-affiliated",
-        "en": "Non-affiliated",
-        "fr": "Non affilié(e)",
-        "enName": "Non-affiliated",
-        "frName": "Non affilié(e)"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "NB",
@@ -1781,11 +1781,11 @@
       "name": "Thomas Pitfield",
       "postNominal": null,
       "group": {
-        "code": "Non-affiliated",
-        "en": "Non-affiliated",
-        "fr": "Non affilié(e)",
-        "enName": "Non-affiliated",
-        "frName": "Non affilié(e)"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "QC",
@@ -1911,11 +1911,11 @@
       "name": "Mohamed-Iqbal Ravalia",
       "postNominal": null,
       "group": {
-        "code": "ISG",
-        "en": "ISG",
-        "fr": "GSI",
-        "enName": "Independent Senators Group",
-        "frName": "Groupe des sénateurs indépendants"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "NL",
@@ -1937,11 +1937,11 @@
       "name": "Pierrette Ringuette",
       "postNominal": null,
       "group": {
-        "code": "ISG",
-        "en": "ISG",
-        "fr": "GSI",
-        "enName": "Independent Senators Group",
-        "frName": "Groupe des sénateurs indépendants"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "NB",
@@ -2067,11 +2067,11 @@
       "name": "Karen Sorensen",
       "postNominal": null,
       "group": {
-        "code": "PSG",
-        "en": "PSG",
-        "fr": "GPS",
-        "enName": "Progressive Senate Group",
-        "frName": "Groupe progressiste du Sénat"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "AB",
@@ -2093,11 +2093,11 @@
       "name": "Allister Surette",
       "postNominal": null,
       "group": {
-        "code": "ISG",
-        "en": "ISG",
-        "fr": "GSI",
-        "enName": "Independent Senators Group",
-        "frName": "Groupe des sénateurs indépendants"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "NS",
@@ -2145,11 +2145,11 @@
       "name": "Geeta Tucker",
       "postNominal": null,
       "group": {
-        "code": "Non-affiliated",
-        "en": "Non-affiliated",
-        "fr": "Non affilié(e)",
-        "enName": "Non-affiliated",
-        "frName": "Non affilié(e)"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "MB",
@@ -2171,11 +2171,11 @@
       "name": "Toni Varone",
       "postNominal": null,
       "group": {
-        "code": "ISG",
-        "en": "ISG",
-        "fr": "GSI",
-        "enName": "Independent Senators Group",
-        "frName": "Groupe des sénateurs indépendants"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "ON",
@@ -2249,11 +2249,11 @@
       "name": "Kristopher Wells",
       "postNominal": null,
       "group": {
-        "code": "PSG",
-        "en": "PSG",
-        "fr": "GPS",
-        "enName": "Progressive Senate Group",
-        "frName": "Groupe progressiste du Sénat"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "AB",
@@ -2275,11 +2275,11 @@
       "name": "Judy A. White",
       "postNominal": null,
       "group": {
-        "code": "PSG",
-        "en": "PSG",
-        "fr": "GPS",
-        "enName": "Progressive Senate Group",
-        "frName": "Groupe progressiste du Sénat"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "NL",
@@ -2301,11 +2301,11 @@
       "name": "Duncan Wilson",
       "postNominal": null,
       "group": {
-        "code": "PSG",
-        "en": "PSG",
-        "fr": "GPS",
-        "enName": "Progressive Senate Group",
-        "frName": "Groupe progressiste du Sénat"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "BC",
@@ -2353,11 +2353,11 @@
       "name": "Suze Youance",
       "postNominal": null,
       "group": {
-        "code": "ISG",
-        "en": "ISG",
-        "fr": "GSI",
-        "enName": "Independent Senators Group",
-        "frName": "Groupe des sénateurs indépendants"
+        "code": "CSG",
+        "en": "CSG",
+        "fr": "GSC",
+        "enName": "Canadian Senators Group",
+        "frName": "Groupe des sénateurs canadiens"
       },
       "province": {
         "code": "QC",
@@ -2379,11 +2379,11 @@
       "name": "Hassan Yussuff",
       "postNominal": null,
       "group": {
-        "code": "ISG",
-        "en": "ISG",
-        "fr": "GSI",
-        "enName": "Independent Senators Group",
-        "frName": "Groupe des sénateurs indépendants"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "ON",
