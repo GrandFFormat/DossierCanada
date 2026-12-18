@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-15T17:00:55.464Z",
+ "generatedAt": "2026-12-18T17:01:53.674Z",
  "source": "https://www.ourcommons.ca/Committees/fr/Meetings",
  "modele": "claude-haiku-4-5",
  "dernierPassage": {
-  "appels": 2,
-  "entree": 63040,
-  "sortie": 2782,
-  "coutUSD": 0.077
+  "appels": 5,
+  "entree": 162145,
+  "sortie": 7067,
+  "coutUSD": 0.1975
  },
  "joursLus": {
   "2026-11-25": "2026-12-13",
   "2026-11-24": "2026-12-13",
-  "2026-11-23": "2026-12-15",
-  "2026-11-20": "2026-12-15",
+  "2026-11-23": "2026-12-18",
+  "2026-11-20": "2026-12-18",
   "2026-11-19": "2026-12-06",
   "2026-11-18": "2026-12-02",
   "2026-11-17": "2026-12-02",
@@ -36,17 +36,20 @@
   "2026-10-22": "2026-11-26",
   "2026-11-27": "2026-12-13",
   "2026-11-26": "2026-12-15",
-  "2026-11-30": "2026-12-15",
-  "2026-12-01": "2026-12-15",
+  "2026-11-30": "2026-12-18",
+  "2026-12-01": "2026-12-18",
   "2026-12-04": "2026-12-12",
-  "2026-12-03": "2026-12-15",
+  "2026-12-03": "2026-12-18",
   "2026-12-02": "2026-12-12",
-  "2026-12-07": "2026-12-15",
+  "2026-12-07": "2026-12-18",
   "2026-12-11": "2026-12-12",
   "2026-12-10": "2026-12-12",
-  "2026-12-09": "2026-12-15",
-  "2026-12-08": "2026-12-15",
-  "2026-12-14": "2026-12-15"
+  "2026-12-09": "2026-12-18",
+  "2026-12-08": "2026-12-18",
+  "2026-12-14": "2026-12-15",
+  "2026-12-17": "2026-12-18",
+  "2026-12-16": "2026-12-18",
+  "2026-12-15": "2026-12-18"
  },
  "seances": [
   {
@@ -63,7 +66,30 @@
    "session": "45-1",
    "reunion": 62,
    "heures": "16 h 32 - 17 h 09 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/SECU/reunion-62/temoignages",
+   "mots": 2546,
+   "resume": {
+    "puces": [
+     "Jacques Ramsay (La Prairie—Atateken, Lib.) a présenté l'amendement G-1 pour que les recommandations de peine deviennent des conseils plutôt que des ordres, fondé sur une décision 2025 de la Cour suprême sur la répartition des responsabilités entre juges et autorités correctionnelles.",
+     "Claude DeBellefeuille (Vallée-du-Haut-Saint-Laurent, BQ) a proposé un sous-amendement à G-1 pour préciser que le délinquant peut communiquer avec la victime seulement avec son consentement et conformément aux programmes de justice réparatrice et médiation prévus par la Loi sur le système correctionnel.",
+     "Les amendements G-2, G-3 et G-4 (Ramsay, Lib.) ont été adoptés pour s'assurer que le projet de loi respecte le rôle du service correctionnel dans l'élaboration des plans correctionnels tenant compte des recommandations judiciaires.",
+     "L'amendement G-5 (Ramsay, Lib.) a été adopté pour étendre le facteur aggravant à toute substance trafiquée en grande quantité, non seulement le fentanyl, et ajouter un facteur aggravant pour infractions liées à une organisation criminelle.",
+     "Kelly DeRidder (Kitchener-Centre, PCC) a présenté l'amendement CPC-1, adopté, créant un nouvel article 9 permettant à la Commission des libérations conditionnelles d'examiner le parcours de réinsertion et, en cas de meurtre, si le détenu a indiqué où se trouve le corps.",
+     "L'amendement G-6 (Ramsay, Lib.) a été adopté pour modifier le préambule afin de ne pas laisser entendre que les approches fédérales existantes en matière de traitement de la toxicomanie sont infructueuses ou insuffisantes."
+    ],
+    "pucesEn": [
+     "Jacques Ramsay (La Prairie—Atateken, Lib.) presented amendment G-1 so that sentencing recommendations become advice rather than directives, based on a 2025 Supreme Court decision on the division of responsibilities between judges and correctional authorities.",
+     "Claude DeBellefeuille (Vallée-du-Haut-Saint-Laurent, BQ) proposed a sub-amendment to G-1 to clarify that an offender may communicate with a victim only with their consent and in accordance with restorative justice and mediation programs provided under the Corrections and Conditional Release Act.",
+     "Amendments G-2, G-3, and G-4 (Ramsay, Lib.) were adopted to ensure the bill respects the Correctional Service's role in developing correctional plans taking into account judicial recommendations.",
+     "Amendment G-5 (Ramsay, Lib.) was adopted to extend the aggravating factor to any substance trafficked in large quantities, not only fentanyl, and to add an aggravating factor for offences involving a criminal organization.",
+     "Kelly DeRidder (Kitchener-Centre, CPC) presented amendment CPC-1, adopted, creating a new section 9 allowing the Parole Board of Canada to review an offender's reintegration record and, in the case of murder, whether the offender has indicated where the body is located.",
+     "Amendment G-6 (Ramsay, Lib.) was adopted to modify the preamble to avoid suggesting that existing federal approaches to substance abuse treatment are ineffective or insufficient."
+    ],
+    "votes": []
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-18T17:00:48.342Z",
+   "rejets": 0
   },
   {
    "id": "CHPC-45-1-59",
@@ -79,6 +105,26 @@
    "session": "45-1",
    "reunion": 59,
    "heures": "15 h 40 - 19 h 36 (HNE)",
+   "url": null
+  },
+  {
+   "id": "FINA-45-1-65",
+   "date": "2026-12-08",
+   "comite": "FINA",
+   "comiteNom": "Finances",
+   "sujets": [
+    "Traitement fiscal des biens usagés",
+    "Lutte contre la fraude financière et en matière d'investissement",
+    "Pouvoir fédéral de dépenser",
+    "Objet du projet de loi C-42",
+    "Lutte contre la fraude financière et en matière d’investissement"
+   ],
+   "pls": [
+    "C-42"
+   ],
+   "session": "45-1",
+   "reunion": 65,
+   "heures": "11 h 04 - 13 h 03 (HNE)",
    "url": null
   },
   {
@@ -255,7 +301,9 @@
    "session": "45-1",
    "reunion": 50,
    "heures": "8 h 20 - 10 h 30 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/JUST/reunion-50/temoignages",
+   "mots": 18544,
+   "rejets": 1
   },
   {
    "id": "TRAN-45-1-34",
@@ -392,7 +440,8 @@
    },
    "modele": "claude-haiku-4-5",
    "genereLe": "2026-12-12T17:01:09.412Z",
-   "rejets": 0
+   "rejets": 0,
+   "nominauxLus": "2026-12-18"
   },
   {
    "id": "CHPC-45-1-57",
@@ -408,7 +457,9 @@
    "session": "45-1",
    "reunion": 57,
    "heures": "16 h 04 - 19 h 19 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/CHPC/reunion-57/temoignages",
+   "mots": 33100,
+   "rejets": 1
   },
   {
    "id": "HUMA-45-1-59",
@@ -424,7 +475,30 @@
    "session": "45-1",
    "reunion": 59,
    "heures": "11 h 36 - 13 h 26 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/HUMA/reunion-59/temoignages",
+   "mots": 17993,
+   "resume": {
+    "puces": [
+     "Philippe Dufresne (commissaire à la protection de la vie privée du Canada) appuie le projet de loi S-209 et estime que les mesures de protection de la vie privée au paragraphe 12(2) établissent un cadre rigoureux pour le contrôle de l'âge, incluant la minimisation des données et leur destruction obligatoire après vérification.",
+     "Dufresne souligne que le projet de loi S-209 et le projet de loi C-34 sont complémentaires, non concurrents, et que la cohérence entre les deux cadres est essentielle pour éviter les contradictions et les chevauchements lors de la mise en œuvre par règlement.",
+     "Holly Wood (Defend Dignity) témoigne que les enfants subissent une exposition croissante à la pornographie qui banalise la violence sexuelle et les abus, et que la responsabilité des entreprises doit primer sur les arguments de protection de la vie privée avancés par l'industrie.",
+     "Tobias Schmid (Media Authority of North Rhine-Westphalia) rapporte que près d'un enfant sur deux en Europe a été en contact avec de la pornographie, que 75 % croient que c'est la réalité, et qu'Aylo/Pornhub ignore depuis 2019 les ordonnances administratives allemandes et les décisions judiciaires d'éxécution.",
+     "Julie Dawson (Yoti Ltd.) présente les technologies de vérification d'âge disponibles (estimation faciale, documents, jetons anonymes) et affirme qu'elles respectent la minimisation des données tout en atteignant l'objectif de protection, avec plus de 100 méthodes certifiées en Allemagne selon le KJM."
+    ],
+    "pucesEn": [
+     "Philippe Dufresne (Privacy Commissioner of Canada) supports Bill S-209 and states that privacy safeguards in section 12(2) establish a rigorous framework for age verification, including data minimization and mandatory deletion after verification.",
+     "Dufresne emphasizes that Bill S-209 and Bill C-34 are complementary, not competing, and that consistency between the two frameworks is essential to avoid contradictions and duplication during regulatory implementation.",
+     "Holly Wood (Defend Dignity) testifies that children face growing exposure to pornography that normalizes sexual violence and abuse, and that corporate responsibility must take priority over privacy protection arguments advanced by industry.",
+     "Tobias Schmid (Media Authority of North Rhine-Westphalia) reports that nearly one child in two in Europe has been exposed to pornography, 75% believe it is reality, and Aylo/Pornhub has ignored German administrative orders and enforcement court decisions since 2019.",
+     "Julie Dawson (Yoti Ltd.) presents available age verification technologies (facial estimation, documents, anonymous tokens) and affirms they respect data minimization while achieving protection objectives, with over 100 methods certified in Germany according to KJM."
+    ],
+    "votes": [],
+    "aSuivre": "La ministre de l'Emploi et des Familles doit comparaître devant le Comité; des discussions sont en cours pour déterminer la date.",
+    "aSuivreEn": "The Minister of Employment and Families must appear before the Committee; discussions are ongoing to determine the date."
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-18T17:01:20.130Z",
+   "rejets": 0
   },
   {
    "id": "JUST-45-1-49",
@@ -440,7 +514,32 @@
    "session": "45-1",
    "reunion": 49,
    "heures": "16 h 14 - 18 h 29 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/JUST/reunion-49/temoignages",
+   "mots": 18366,
+   "resume": {
+    "puces": [
+     "Isabel Grant (UBC, à titre personnel) a demandé de ne pas sacrifier les femmes vulnérables atteintes de démence en supprimant l'exigence du consentement éclairé pour les demandes anticipées d'AMM, citant le risque de coercition et l'impossibilité de prévoir l'adaptation à la vie avec démence.",
+     "Trudo Lemmens (U. Toronto, à titre personnel) a recommandé d'exclure définitivement l'AMM en cas de maladie mentale et de retirer les dispositions sur les demandes anticipées, pointant les pratiques non conformes actuelles au Canada et les difficultés à interpréter le consentement antérieur.",
+     "Dr Jitender Sareen (U. Manitoba, à titre personnel) a appuyé l'exclusion de la maladie mentale comme motif d'admissibilité à l'AMM car on ne peut prédire la rémission, distinguer demande d'AMM et suicidabilité, et il existe large consensus contre l'élargissement.",
+     "Elianne Gendron et Dr Laurent Boisvert (Association québécoise pour le droit de mourir dans la dignité) ont accueilli favorablement le C-41 et demandé de reconnaître les demandes anticipées, recommandant le retrait du paragraphe 241.21(4) et l'intégration du rôle du tiers de confiance.",
+     "Dre Konia Trouton (ACEPA) a recommandé la transférabilité interprovinciale des demandes anticipées, la clarification des paramètres de demande et l'intégration du rôle du tiers de confiance pour aider les cliniciens.",
+     "Krista Carr (Inclusion Canada) s'est opposée fondamentalement aux demandes anticipées d'AMM car elles reposent sur craintes du handicap et demandent réévaluation en comité mixte avant leur mise en œuvre, recommandant protections additionnelles en cas d'adoption."
+    ],
+    "pucesEn": [
+     "Isabel Grant (UBC, on a personal basis) urged caution against sacrificing vulnerable dementia-affected women by removing informed consent requirement for advance requests for MAiD, citing risks of coercion and inability to predict adaptation to living with dementia.",
+     "Trudo Lemmens (U. Toronto, on a personal basis) recommended permanently excluding MAiD for mental illness and removing advance request provisions, pointing to current non-compliant practices in Canada and difficulties interpreting prior consent.",
+     "Dr Jitender Sareen (U. Manitoba, on a personal basis) supported excluding mental illness as a MAiD eligibility ground because remission cannot be predicted, MAiD requests cannot be distinguished from suicidality, and broad consensus opposes expansion.",
+     "Elianne Gendron and Dr Laurent Boisvert (Quebec Association for the Right to Die with Dignity) welcomed C-41 and requested advance requests be recognized, recommending deletion of section 241.21(4) and integration of trusted third-party role.",
+     "Dr Konia Trouton (ACEPA) recommended interprovincial transferability of advance requests, clarification of request parameters, and integration of trusted third-party role to assist clinicians.",
+     "Krista Carr (Inclusion Canada) fundamentally opposed advance MAiD requests as they rest on fears of disability and requested study by joint parliamentary committee before implementation, recommending additional protections if adopted."
+    ],
+    "votes": [],
+    "aSuivre": "La réunion reprend pour l'étude article par article du projet de loi C-41.",
+    "aSuivreEn": "The meeting resumes for clause-by-clause study of Bill C-41."
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-18T17:01:51.128Z",
+   "rejets": 0
   },
   {
    "id": "CHPC-45-1-56",
