@@ -3,7 +3,7 @@
     "en": "https://sencanada.ca/umbraco/surface/SenatorsAjax/GetSenators?displayFor=senatorslist&culture=en-CA",
     "fr": "https://sencanada.ca/umbraco/surface/SenatorsAjax/GetSenators?displayFor=senatorslist&culture=fr-CA"
   },
-  "scrapedAt": "2026-12-17T14:46:28.269Z",
+  "scrapedAt": "2026-12-18T14:33:25.255Z",
   "count": 92,
   "senators": [
     {
@@ -221,11 +221,11 @@
       "name": "Wanda Thomas Bernard",
       "postNominal": null,
       "group": {
-        "code": "PSG",
-        "en": "PSG",
-        "fr": "GPS",
-        "enName": "Progressive Senate Group",
-        "frName": "Groupe progressiste du Sénat"
+        "code": "ISG",
+        "en": "ISG",
+        "fr": "GSI",
+        "enName": "Independent Senators Group",
+        "frName": "Groupe des sénateurs indépendants"
       },
       "province": {
         "code": "NS",
@@ -403,11 +403,11 @@
       "name": "Andrew Cardozo",
       "postNominal": null,
       "group": {
-        "code": "PSG",
-        "en": "PSG",
-        "fr": "GPS",
-        "enName": "Progressive Senate Group",
-        "frName": "Groupe progressiste du Sénat"
+        "code": "ISG",
+        "en": "ISG",
+        "fr": "GSI",
+        "enName": "Independent Senators Group",
+        "frName": "Groupe des sénateurs indépendants"
       },
       "province": {
         "code": "ON",
@@ -767,11 +767,11 @@
       "name": "Brian Francis",
       "postNominal": null,
       "group": {
-        "code": "PSG",
-        "en": "PSG",
-        "fr": "GPS",
-        "enName": "Progressive Senate Group",
-        "frName": "Groupe progressiste du Sénat"
+        "code": "Non-affiliated",
+        "en": "Non-affiliated",
+        "fr": "Non affilié(e)",
+        "enName": "Non-affiliated",
+        "frName": "Non affilié(e)"
       },
       "province": {
         "code": "PE",
@@ -1027,11 +1027,11 @@
       "name": "Danièle Henkel",
       "postNominal": null,
       "group": {
-        "code": "PSG",
-        "en": "PSG",
-        "fr": "GPS",
-        "enName": "Progressive Senate Group",
-        "frName": "Groupe progressiste du Sénat"
+        "code": "ISG",
+        "en": "ISG",
+        "fr": "GSI",
+        "enName": "Independent Senators Group",
+        "frName": "Groupe des sénateurs indépendants"
       },
       "province": {
         "code": "QC",

@@ -1,6 +1,6 @@
 {
   "source": "https://www.ourcommons.ca/petitions/",
-  "scrapedAt": "2026-12-17T14:46:27.461Z",
+  "scrapedAt": "2026-12-18T14:33:24.414Z",
   "count": 20,
   "petitions": [
     {
@@ -18,7 +18,7 @@
         "fr": "Ouverte pour signature jusqu'au 3 avril 2027 à 14 h 49 (HAE)"
       },
       "sponsor": "Elizabeth May",
-      "signatures": 4948,
+      "signatures": 5025,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8004",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8004"
@@ -39,31 +39,31 @@
         "fr": "Ouverte pour signature jusqu'au 9 avril 2027 à 13 h 07 (HAE)"
       },
       "sponsor": "Chris Bittle",
-      "signatures": 1558,
+      "signatures": 1612,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8061",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8061"
       }
     },
     {
-      "code": "e-7834",
+      "code": "e-8035",
       "topic": {
-        "en": "Justice",
-        "fr": "Justice"
+        "en": "Consumer protection",
+        "fr": "Protection des consommateurs"
       },
       "keywords": {
-        "en": "Discrimination Legal capacity Ombudsman Young people",
-        "fr": "Capacité juridique Discrimination Jeunes gens Ombudsman"
+        "en": "Consumer price Consumers and consumer protection Electronic products Retail trade",
+        "fr": "Commerce de détail Consommateurs et protection des consommateurs Prix à la consommation Produits électroniques"
       },
       "status": {
-        "en": "Open for signature until March 31, 2027, at 1:52 p.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 31 mars 2027 à 13 h 52 (HAE)"
+        "en": "Open for signature until April 16, 2027, at 9:30 a.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 9 h 30 (HAE)"
       },
-      "sponsor": "Madeleine Chenette",
-      "signatures": 1235,
+      "sponsor": "John-Paul Danko",
+      "signatures": 657,
       "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7834",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7834"
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8035",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8035"
       }
     },
     {
@@ -81,10 +81,31 @@
         "fr": "Ouverte pour signature jusqu'au 6 avril 2027 à 14 h 31 (HAE)"
       },
       "sponsor": "Jenny Kwan",
-      "signatures": 587,
+      "signatures": 597,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8024",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8024"
+      }
+    },
+    {
+      "code": "e-8015",
+      "topic": {
+        "en": "Government services and administration",
+        "fr": "Administration et services gouvernementaux"
+      },
+      "keywords": {
+        "en": "Canada Post Corporation Modernization Postal services",
+        "fr": "Modernisation Service des postes Société canadienne des postes"
+      },
+      "status": {
+        "en": "Open for signature until January 9, 2027, at 1:09 p.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 9 janvier 2027 à 13 h 09 (HAE)"
+      },
+      "sponsor": "Marie-Hélène Gaudreau",
+      "signatures": 590,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8015",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8015"
       }
     },
     {
@@ -102,7 +123,7 @@
         "fr": "Ouverte pour signature jusqu'au 3 janvier 2027 à 15 h 55 (HAE)"
       },
       "sponsor": "Helena Konanz",
-      "signatures": 552,
+      "signatures": 554,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8037",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8037"
@@ -123,52 +144,10 @@
         "fr": "Ouverte pour signature jusqu'au 3 avril 2027 à 11 h 03 (HAE)"
       },
       "sponsor": "Shelby Kramp-Neuman",
-      "signatures": 531,
+      "signatures": 534,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8043",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8043"
-      }
-    },
-    {
-      "code": "e-8015",
-      "topic": {
-        "en": "Government services and administration",
-        "fr": "Administration et services gouvernementaux"
-      },
-      "keywords": {
-        "en": "Canada Post Corporation Modernization Postal services",
-        "fr": "Modernisation Service des postes Société canadienne des postes"
-      },
-      "status": {
-        "en": "Open for signature until January 9, 2027, at 1:09 p.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 9 janvier 2027 à 13 h 09 (HAE)"
-      },
-      "sponsor": "Marie-Hélène Gaudreau",
-      "signatures": 530,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8015",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8015"
-      }
-    },
-    {
-      "code": "e-7928",
-      "topic": {
-        "en": "Public safety",
-        "fr": "Sécurité publique"
-      },
-      "keywords": {
-        "en": "Muslim Brotherhood Terrorist entities watch lists",
-        "fr": "Frères musulmans Listes de surveillance d'entités terroristes"
-      },
-      "status": {
-        "en": "Open for signature until March 31, 2027, at 1:53 p.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 31 mars 2027 à 13 h 53 (HAE)"
-      },
-      "sponsor": "John Williamson",
-      "signatures": 371,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7928",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7928"
       }
     },
     {
@@ -186,52 +165,10 @@
         "fr": "Ouverte pour signature jusqu'au 7 avril 2027 à 15 h 03 (HAE)"
       },
       "sponsor": "Dean Allison",
-      "signatures": 254,
+      "signatures": 303,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8053",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8053"
-      }
-    },
-    {
-      "code": "e-8042",
-      "topic": {
-        "en": "Social affairs and equality",
-        "fr": "Affaires sociales et égalité"
-      },
-      "keywords": {
-        "en": "C-256, An Act to amend certain Acts in r ... Surviving spouses Survivor pensions",
-        "fr": "C-256, Loi modifiant certaines lois ayan ... Conjoint survivant Pensions de conjoint survivant"
-      },
-      "status": {
-        "en": "Open for signature until February 6, 2027, at 2:55 p.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 6 février 2027 à 14 h 55 (HAE)"
-      },
-      "sponsor": "Eric Duncan",
-      "signatures": 234,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8042",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8042"
-      }
-    },
-    {
-      "code": "e-8003",
-      "topic": {
-        "en": "Health",
-        "fr": "Santé"
-      },
-      "keywords": {
-        "en": "Food labelling Nutritional information Packaging and labelling Sugar",
-        "fr": "Emballage et étiquetage Étiquetage des aliments Information nutritionnelle Sucre"
-      },
-      "status": {
-        "en": "Open for signature until March 27, 2027, at 3:20 p.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 27 mars 2027 à 15 h 20 (HAE)"
-      },
-      "sponsor": "Leah Gazan",
-      "signatures": 204,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8003",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8003"
       }
     },
     {
@@ -249,10 +186,31 @@
         "fr": "Ouverte pour signature jusqu'au 9 avril 2027 à 13 h 12 (HAE)"
       },
       "sponsor": "Elizabeth May",
-      "signatures": 200,
+      "signatures": 266,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8067",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8067"
+      }
+    },
+    {
+      "code": "e-8042",
+      "topic": {
+        "en": "Social affairs and equality",
+        "fr": "Affaires sociales et égalité"
+      },
+      "keywords": {
+        "en": "C-256, An Act to amend certain Acts in r ... Surviving spouses Survivor pensions",
+        "fr": "C-256, Loi modifiant certaines lois ayan ... Conjoint survivant Pensions de conjoint survivant"
+      },
+      "status": {
+        "en": "Open for signature until February 6, 2027, at 2:55 p.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 6 février 2027 à 14 h 55 (HAE)"
+      },
+      "sponsor": "Eric Duncan",
+      "signatures": 241,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8042",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8042"
       }
     },
     {
@@ -270,7 +228,7 @@
         "fr": "Ouverte pour signature jusqu'au 16 mars 2027 à 16 h 28 (HAE)"
       },
       "sponsor": "Melissa Lantsman",
-      "signatures": 122,
+      "signatures": 232,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8034",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8034"
@@ -291,10 +249,52 @@
         "fr": "Ouverte pour signature jusqu'au 2 avril 2027 à 11 h 02 (HAE)"
       },
       "sponsor": "Jean-Denis Garon",
-      "signatures": 109,
+      "signatures": 112,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7937",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7937"
+      }
+    },
+    {
+      "code": "e-7975",
+      "topic": {
+        "en": "Citizenship and immigration",
+        "fr": "Citoyenneté et immigration"
+      },
+      "keywords": {
+        "en": "Immigration policy",
+        "fr": "Politique en matière d'immigration"
+      },
+      "status": {
+        "en": "Open for signature until April 15, 2027, at 10:56 a.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 15 avril 2027 à 10 h 56 (HAE)"
+      },
+      "sponsor": "Cheryl Gallant",
+      "signatures": 73,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7975",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7975"
+      }
+    },
+    {
+      "code": "e-8038",
+      "topic": {
+        "en": "Public safety",
+        "fr": "Sécurité publique"
+      },
+      "keywords": {
+        "en": "Firearms permits Security guards",
+        "fr": "Agents de sécurité Permis d'armes à feu"
+      },
+      "status": {
+        "en": "Open for signature until April 16, 2027, at 11:33 a.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 11 h 33 (HAE)"
+      },
+      "sponsor": "Melissa Lantsman",
+      "signatures": 52,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8038",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8038"
       }
     },
     {
@@ -312,7 +312,7 @@
         "fr": "Ouverte pour signature jusqu'au 6 avril 2027 à 14 h 12 (HAE)"
       },
       "sponsor": "Will Greaves",
-      "signatures": 47,
+      "signatures": 49,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7973",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7973"
@@ -333,7 +333,7 @@
         "fr": "Ouverte pour signature jusqu'au 7 avril 2027 à 15 h 16 (HAE)"
       },
       "sponsor": "Jean-Yves Duclos",
-      "signatures": 42,
+      "signatures": 46,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7821",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7821"
@@ -354,7 +354,7 @@
         "fr": "Ouverte pour signature jusqu'au 2 avril 2027 à 10 h 57 (HAE)"
       },
       "sponsor": "Tanveer Shahnawaz",
-      "signatures": 42,
+      "signatures": 45,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7924",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7924"
@@ -382,45 +382,45 @@
       }
     },
     {
-      "code": "e-7975",
+      "code": "e-8078",
       "topic": {
-        "en": "Citizenship and immigration",
-        "fr": "Citoyenneté et immigration"
+        "en": "Employment and labour",
+        "fr": "Travail et emploi"
       },
       "keywords": {
-        "en": "Immigration policy",
-        "fr": "Politique en matière d'immigration"
+        "en": "Canada Summer Jobs Government programs Student summer employment",
+        "fr": "Emploi d'été des étudiants Emplois d'été Canada Programmes gouvernementaux"
       },
       "status": {
-        "en": "Open for signature until April 15, 2027, at 10:56 a.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 15 avril 2027 à 10 h 56 (HAE)"
+        "en": "Open for signature until April 16, 2027, at 11:41 a.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 11 h 41 (HAE)"
       },
-      "sponsor": "Cheryl Gallant",
-      "signatures": 27,
+      "sponsor": "Alex Ruff",
+      "signatures": 13,
       "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7975",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7975"
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8078",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8078"
       }
     },
     {
-      "code": "e-8035",
+      "code": "e-8060",
       "topic": {
-        "en": "Consumer protection",
-        "fr": "Protection des consommateurs"
+        "en": "Parliament and politics",
+        "fr": "Parlement et politique"
       },
       "keywords": {
-        "en": "Consumer price Consumers and consumer protection Electronic products Retail trade",
-        "fr": "Commerce de détail Consommateurs et protection des consommateurs Prix à la consommation Produits électroniques"
+        "en": "Confidence in government Parliamentary democracy",
+        "fr": "Confiance dans le gouvernement Démocratie parlementaire"
       },
       "status": {
-        "en": "Open for signature until April 16, 2027, at 9:30 a.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 9 h 30 (HAE)"
+        "en": "Open for signature until April 16, 2027, at 11:39 a.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 11 h 39 (HAE)"
       },
-      "sponsor": "John-Paul Danko",
-      "signatures": 6,
+      "sponsor": "Lianne Rood",
+      "signatures": 12,
       "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8035",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8035"
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8060",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8060"
       }
     }
   ]
