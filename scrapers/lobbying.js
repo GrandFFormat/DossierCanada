@@ -304,7 +304,9 @@ async function main() {
   let archiveLastModified = previous?.archiveLastModified ?? null;
   let archiveDate = null; // date de l'ARCHIVE, pas du calcul
 
-  if (!process.env.LOBBY_ZIP) {
+  // Mode débogage (LOBBY_DEBUG) : jamais de requête au registre, seulement l'archive locale.
+  if (DEBUG_BILL) console.log('  lobbying : mode débogage — aucune requête au registre, aucune écriture.');
+  if (!process.env.LOBBY_ZIP && !DEBUG_BILL) {
     const r = await fetchArchive(previous);
     switch (r.status) {
       case 'too-recent':
@@ -548,6 +550,14 @@ async function main() {
     };
   }
 
+  if (DEBUG_BILL) return; // le débogage ne touche jamais au fichier publié
+  // Une archive plus vieille que les données déjà publiées (ex. le zip de septembre
+  // resté sur le PC) ne doit jamais les remplacer ni reculer la date : sinon le
+  // seuil mensuel croit les données périmées et relance une requête au registre.
+  if (previous?.scrapedAt && new Date(archiveDate) < new Date(previous.scrapedAt)) {
+    console.warn(`  ⚠ archive locale du ${archiveDate.slice(0, 10)} plus vieille que les données publiées (${previous.scrapedAt.slice(0, 10)}) — rien d'écrit.`);
+    return;
+  }
   mkdirSync('data', { recursive: true });
   writeFileSync(OUT_PATH, JSON.stringify({
     source: 'Commissariat au lobbying du Canada — Rapports mensuels de communications',
