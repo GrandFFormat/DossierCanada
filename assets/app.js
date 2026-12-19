@@ -1327,7 +1327,7 @@ const provinceNetwork = [
   { code: 'NB', name: 'DossierNouveauBrunswick', url: 'https://dossiernbrunswick.ca/', color: 'linear-gradient(#D52B1E 0 50%,#FCD116 50% 100%)' },
   { code: 'NS', name: 'DossierNovaScotia',          url: null, color: null },
   { code: 'PE', name: 'DossierPEI',    url: null, color: null },
-  { code: 'NL', name: 'DossierNFDL',  url: null, color: null },
+  { code: 'NL', name: 'DossierNewfoundland', url: 'https://dossiernewfoundland.ca/', color: '#0E4FC1' },
   { code: 'YT', name: 'DossierYukon', url: null, color: null },
   { code: 'NT', name: 'DossierNWT', url: null, color: null },
   { code: 'NU', name: 'DossierNunavut', url: null, color: null }
