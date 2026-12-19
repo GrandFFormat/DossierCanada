@@ -364,11 +364,14 @@ function main() {
   // Injecte les projets de loi (prêts pour billCard) dans data/site-data.js
   // entre les marqueurs BILLS_DATA — le prototype reste un fichier HTML autonome,
   // sans fetch. On ne garde que les champs consommés par le rendu.
+  // « En bref » (19 déc. 2026) : la phrase claire de scrapers/bill-enbref.js. Absente : titre officiel.
+  const enBref = existsSync('data/bills-enbref.json') ? read('data/bills-enbref.json') : {};
   const frontendBills = billsOut.map((b) => ({
     id: b.id,
     num: b.num,
     chamber: b.chamber,
     title: b.title,
+    ...(enBref[b.id] ? { enBref: { fr: enBref[b.id].fr, en: enBref[b.id].en } } : {}),
     type: b.type,
     sponsor: b.sponsor,
     sponsorPersonId: b.sponsorPersonId ?? null,

@@ -1580,3 +1580,15 @@ html header.top .cross-border{ opacity:.75; }
 .createur-lien{margin:18px 0 0;}
 .createur-lien a{color:inherit; font-weight:600; font-size:14px; letter-spacing:.04em; text-decoration:underline; text-underline-offset:3px; text-decoration-color:currentColor; opacity:.9;}
 .createur-lien a:hover{text-decoration-thickness:2px;}
+
+/* « En bref » (19 déc. 2026, repris de DossierQuébec) : la phrase claire, puis le titre officiel en petit. */
+.enbref-tag{font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:.04em;}
+.titre-officiel-court{display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; margin-top:4px; font-size:12.5px; font-weight:400; line-height:1.4; color:var(--slate); text-transform:none;}
+.ab-head:hover .titre-officiel-court{color:inherit;}
+.ab-title.ab-enbref{font-weight:600;}
+/* Grand écran, accueil : la colonne est étroite, la phrase prend sa ligne et les pastilles passent dessous. */
+@media (min-width:641px){
+.apercu-2col #apercuBills .ab-head:has(.ab-enbref){flex-wrap:wrap; row-gap:8px; padding:11px 14px;}
+.apercu-2col #apercuBills .ab-title.ab-enbref{order:-1; flex:1 1 100%; white-space:normal; overflow:visible;}
+.apercu-2col #apercuBills .ab-head:has(.ab-enbref) .ab-caret{margin-left:auto;}
+}

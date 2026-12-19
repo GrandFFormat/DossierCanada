@@ -65,7 +65,7 @@
 try{ var t = JSON.parse(localStorage.getItem('dossiercanada:theme') || localStorage.getItem('dossierquebec:theme') || 'null');
      if(t === 'clair' || t === 'sombre') document.documentElement.setAttribute('data-theme', t); }catch(e){}
 </script>
-<link rel="stylesheet" href="/assets/app.css?v=e0d46bc11a">
+<link rel="stylesheet" href="/assets/app.css?v=4706fa908e">
 <!-- Google Analytics (gtag.js) — il DÉPOSE DES COOKIES, donc il ne se charge
      QU'APRÈS un oui explicite (Loi 25). Tant que personne n'a répondu, ou si on
      a refusé, rien n'est chargé et aucun témoin n'est déposé. Le choix est
@@ -260,7 +260,7 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
     <div id="billsList"><!--ssr--><div class="ab-row open" id="abrow-pr-14019015">
     <div class="ab-head" onclick="toggleApercuBill('abrow-pr-14019015')">
       <span class="ab-num">S-246</span>
-      <span class="ab-title">Loi concernant la reconnaissance du service en temps de guerre</span>
+      <span class="ab-title ab-enbref"><span class="enbref-tag">En bref · </span>Ottawa doit établir des critères clairs pour reconnaître des missions militaires depuis 1953 comme « service en temps de guerre », sans nouvel argent pour les vétérans.<span class="titre-officiel-court"><b>Titre officiel :</b> Loi concernant la reconnaissance du service en temps de guerre</span></span>
       
       
       
@@ -273,7 +273,7 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
       <div class="head">
         <div>
           <div class="num">PROJET DE LOI S-246</div>
-          <h3>Loi concernant la reconnaissance du service en temps de guerre</h3>
+          <h3><span class="enbref-tag">En bref · </span>Ottawa doit établir des critères clairs pour reconnaître des missions militaires depuis 1953 comme « service en temps de guerre », sans nouvel argent pour les vétérans.<span class="titre-officiel-court"><b>Titre officiel :</b> Loi concernant la reconnaissance du service en temps de guerre</span></h3>
           <div class="last-activity">Dernière activité : <b>Sanction royale reçue</b></div>
           <div class="meta">Projet de loi d'intérêt public du Sénat · Parrain : L'hon. Hassan Yussuff</div>
         </div>
@@ -618,7 +618,7 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
 <script defer src="/data/site-data.js"></script>
 <script type="module" src="/assets/debats.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script defer src="/assets/app.js?v=0feafb9016"></script>
+<script defer src="/assets/app.js?v=971282f81e"></script>
 <!-- Vercel Web Analytics — sans cookie, sans donnée personnelle (donc pas de
      bannière de consentement requise). Le script est servi automatiquement par
      Vercel quand Web Analytics est activé dans le tableau de bord du projet. -->

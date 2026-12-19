@@ -1553,7 +1553,7 @@ async function renderChallenged(){
           <span class="cc-num" style="background:${badgeColors[i % badgeColors.length]};">${b.num}</span>
           <span class="cc-count">🔥 ${n} ${isEn ? 'requests' : 'demandes'}</span>
         </div>
-        <div class="cc-title">${L(b.title)}</div>
+        <div class="cc-title">${titreEnBref(b, isEn)}</div>
         <div class="cc-share">
           <button onclick="event.stopPropagation(); shareChallenge(${b.id}, ${c.cnt}, 'x', event)" aria-label="X">𝕏</button>
           <button onclick="event.stopPropagation(); shareChallenge(${b.id}, ${c.cnt}, 'fb', event)" aria-label="Facebook">FB</button>
@@ -2863,6 +2863,14 @@ function lobbyingBlock(b, isEn){
   </div>`;
 }
 
+// « En bref » (19 déc. 2026, repris de DossierQuébec) : la phrase claire à la place du titre, le titre
+// officiel dessous, en petit. Projet sans phrase : le titre officiel seul, comme avant.
+function titreEnBref(b, isEn){
+  const L = o => (o && typeof o === 'object') ? (isEn ? (o.en ?? o.fr ?? '') : (o.fr ?? o.en ?? '')) : (o ?? '');
+  if(!b.enBref) return L(b.title);
+  return `<span class="enbref-tag">${isEn ? 'In short' : 'En bref'} · </span>${L(b.enBref)}`
+    + `<span class="titre-officiel-court"><b>${isEn ? 'Official title:' : 'Titre officiel :'}</b> ${L(b.title)}</span>`;
+}
 function billCard(b, ctx){
   ctx = ctx || 'full';
   const isEn = currentLang === 'en';
@@ -2964,7 +2972,7 @@ function billCard(b, ctx){
       <div class="head">
         <div>
           <div class="num">${billLabel} ${b.num}</div>
-          <h3>${title}</h3>
+          <h3>${titreEnBref(b, isEn)}</h3>
           <div class="last-activity">${lastActivityLabel} : <b>${lastActivity}</b></div>
           <div class="meta">${typeTxt}${sponsor ? ` · ${sponsorLabel} : ${sponsor}` : ''}</div>
         </div>
@@ -3253,7 +3261,7 @@ function renderBills(keyword){
     // Les noms d'organisations entrent dans l'index : chercher « Google » ou
     // « pétroliers » sort les projets sur lesquels ils ont déclaré du lobbying.
     const orgs = lobbyOrgNames(b.num).map(n => typeof n === 'string' ? n : [n.fr, n.en].join(' ')).join(' ');
-    const haystack = [b.title && b.title.fr, b.title && b.title.en, 'projet de loi ' + b.num, 'bill ' + b.num, b.sponsor && (b.sponsor.fr||b.sponsor.en), orgs, billSearchText(b.id)].join(' ');
+    const haystack = [b.title && b.title.fr, b.title && b.title.en, b.enBref && b.enBref.fr, b.enBref && b.enBref.en, 'projet de loi ' + b.num, 'bill ' + b.num, b.sponsor && (b.sponsor.fr||b.sponsor.en), orgs, billSearchText(b.id)].join(' ');
     // ?parrain=Nom (lien « N PL » des cartes) : filtre exact sur le parrain tant que
     // la recherche affiche ce nom ; la modifier revient à la recherche normale.
     const parrainOk = !billsParrain || norm(keyword) !== norm(billsParrain)
@@ -3506,7 +3514,7 @@ function apercuBillRow(b, ctx){
   return `<div class="ab-row" id="${rowId}">
     <div class="ab-head" onclick="toggleApercuBill('${rowId}')">
       <span class="ab-num">${b.num}</span>
-      <span class="ab-title">${title}</span>
+      <span class="ab-title${b.enBref ? ' ab-enbref' : ''}">${titreEnBref(b, isEn)}</span>
       ${chBadge}
       ${omniBadge}
       ${lobBadge}
