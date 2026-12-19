@@ -1513,8 +1513,12 @@ nav.tabs .tab-villes li a{border:none; padding:8px 12px; font-family:'Archivo',s
 .a3-ouvert .db-carte{ margin:0; }
 .a3-ouvert .ab-row .ab-title{ white-space:normal; }
 @media (max-width:900px){ .apercu-3col.apercu-2col{ grid-template-columns:1fr; } .apercu-2col .a3-main{ border-right:none; border-bottom:3px solid var(--ink); } }
+/* Une ligne par projet sur grand écran seulement : sur téléphone, le titre passe seul en haut
+   (règle à 640 px plus haut), sinon les pastilles débordent et le titre est écrasé à rien. */
+@media (min-width:641px){
 .apercu-2col #apercuBills .ab-head{ flex-wrap:nowrap; padding:8px 14px; }
 .apercu-2col #apercuBills .ab-title{ order:0; flex:1 1 auto; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; font-size:15px; }
+}
 .a3-comites .db{ margin:0; }
 .archives-comites{ margin-top:28px; }
 .archives-comites .db-jour{ border:3px solid var(--ink); background:var(--card); margin-bottom:12px; }
