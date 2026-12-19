@@ -1,7 +1,7 @@
 {
  "source": "https://www.ourcommons.ca/committees (GetBriefs)",
  "session": "45-1",
- "scrapedAt": "2026-12-18T14:31:44.909Z",
+ "scrapedAt": "2026-12-19T13:42:48.321Z",
  "bills": {
   "13538627": {
    "num": "C-201",
@@ -48,7 +48,7 @@
     }
    ],
    "checked": {
-    "13098152": "2026-12-12T00:59:58.749Z"
+    "13098152": "2026-12-19T13:44:28.301Z"
    },
    "briefs": [
     {
@@ -221,7 +221,7 @@
     }
    ],
    "checked": {
-    "13591753": "2026-12-12T00:59:22.724Z"
+    "13591753": "2026-12-19T13:43:52.090Z"
    },
    "briefs": [
     {
@@ -332,9 +332,33 @@
     }
    ],
    "checked": {
-    "13666586": "2026-12-12T00:58:46.930Z"
+    "13666586": "2026-12-19T13:43:16.035Z"
    },
    "briefs": [
+    {
+     "n": {
+      "en": "Association for Reformed Political Action Canada",
+      "fr": "Association for Reformed Political Action Canada"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14447490/br-external/AssociationForReformedPoliticalActionCanada-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14447490/br-external/AssociationForReformedPoliticalActionCanada-067-261211-034-f.pdf"
+     },
+     "d": "2026-12-18",
+     "s": 13666586
+    },
+    {
+     "n": {
+      "en": "Beauregard, Pierre",
+      "fr": "Beauregard, Pierre"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14440973/br-external/BeauregardPierre-067-261209-009-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/HUMA/Brief/BR14440973/br-external/BeauregardPierre-f.pdf"
+     },
+     "d": "2026-12-16",
+     "s": 13666586
+    },
     {
      "n": {
       "en": "Bridge2Future",
@@ -474,7 +498,7 @@
     }
    ],
    "checked": {
-    "13363897": "2026-12-12T00:58:39.442Z"
+    "13363897": "2026-12-19T13:43:08.884Z"
    },
    "briefs": []
   },
@@ -495,7 +519,7 @@
     }
    ],
    "checked": {
-    "13461005": "2026-12-12T00:59:44.501Z"
+    "13461005": "2026-12-19T13:44:14.368Z"
    },
    "briefs": [
     {
@@ -692,7 +716,7 @@
     }
    ],
    "checked": {
-    "13386654": "2026-12-12T01:00:03.438Z"
+    "13386654": "2026-12-19T13:44:32.996Z"
    },
    "briefs": [
     {
@@ -1046,7 +1070,7 @@
     }
    ],
    "checked": {
-    "13138244": "2026-12-12T01:00:13.190Z"
+    "13138244": "2026-12-19T13:44:42.485Z"
    },
    "briefs": [
     {
@@ -1380,7 +1404,7 @@
     }
    ],
    "checked": {
-    "13100297": "2026-12-12T01:00:15.588Z"
+    "13100297": "2026-12-19T13:44:45.050Z"
    },
    "briefs": [
     {
@@ -1635,7 +1659,7 @@
     }
    ],
    "checked": {
-    "13604996": "2026-12-12T00:58:56.377Z"
+    "13604996": "2026-12-19T13:43:25.568Z"
    },
    "briefs": []
   },
@@ -1649,7 +1673,7 @@
     }
    ],
    "checked": {
-    "13355038": "2026-12-12T00:58:58.730Z"
+    "13355038": "2026-12-19T13:43:28.294Z"
    },
    "briefs": []
   },
@@ -1663,7 +1687,7 @@
     }
    ],
    "checked": {
-    "13386356": "2026-12-12T00:59:25.252Z"
+    "13386356": "2026-12-19T13:43:54.574Z"
    },
    "briefs": [
     {
@@ -1951,7 +1975,7 @@
     }
    ],
    "checked": {
-    "13156377": "2026-12-12T00:59:27.431Z"
+    "13156377": "2026-12-19T13:43:57.041Z"
    },
    "briefs": [
     {
@@ -2289,7 +2313,7 @@
     }
    ],
    "checked": {
-    "13461797": "2026-12-12T00:59:46.632Z"
+    "13461797": "2026-12-19T13:44:16.036Z"
    },
    "briefs": [
     {
@@ -2463,7 +2487,7 @@
     }
    ],
    "checked": {
-    "13309270": "2026-12-12T00:58:27.475Z"
+    "13309270": "2026-12-19T13:42:56.925Z"
    },
    "briefs": []
   },
@@ -2491,7 +2515,7 @@
     }
    ],
    "checked": {
-    "13320738": "2026-12-12T00:59:17.822Z"
+    "13320738": "2026-12-19T13:43:47.315Z"
    },
    "briefs": []
   },
@@ -2505,7 +2529,7 @@
     }
    ],
    "checked": {
-    "13397598": "2026-12-12T01:00:01.093Z"
+    "13397598": "2026-12-19T13:44:30.621Z"
    },
    "briefs": [
     {
@@ -3118,7 +3142,7 @@
     }
    ],
    "checked": {
-    "13345121": "2026-12-12T01:00:11.076Z"
+    "13345121": "2026-12-19T13:44:40.390Z"
    },
    "briefs": [
     {
@@ -4564,7 +4588,7 @@
     }
    ],
    "checked": {
-    "13429135": "2026-12-12T00:59:56.215Z"
+    "13429135": "2026-12-19T13:44:25.777Z"
    },
    "briefs": []
   },
@@ -4585,7 +4609,7 @@
     }
    ],
    "checked": {
-    "13422682": "2026-12-12T00:58:37.035Z"
+    "13422682": "2026-12-19T13:43:06.464Z"
    },
    "briefs": [
     {
@@ -4638,7 +4662,7 @@
     }
    ],
    "checked": {
-    "13444153": "2026-12-12T00:58:32.395Z"
+    "13444153": "2026-12-19T13:43:01.566Z"
    },
    "briefs": []
   },
@@ -4687,7 +4711,7 @@
     }
    ],
    "checked": {
-    "13464628": "2026-12-12T00:59:49.235Z"
+    "13464628": "2026-12-19T13:44:18.456Z"
    },
    "briefs": []
   },
@@ -4701,7 +4725,7 @@
     }
    ],
    "checked": {
-    "13154115": "2026-12-12T00:59:01.313Z"
+    "13154115": "2026-12-19T13:43:30.779Z"
    },
    "briefs": [
     {
@@ -5474,7 +5498,7 @@
     }
    ],
    "checked": {
-    "13319822": "2026-12-12T00:58:15.797Z"
+    "13319822": "2026-12-19T13:42:49.821Z"
    },
    "briefs": [
     {
@@ -5520,7 +5544,7 @@
     }
    ],
    "checked": {
-    "13378430": "2026-12-12T01:00:06.207Z"
+    "13378430": "2026-12-19T13:44:35.379Z"
    },
    "briefs": []
   },
@@ -5541,7 +5565,7 @@
     }
    ],
    "checked": {
-    "13531350": "2026-12-12T00:59:37.235Z"
+    "13531350": "2026-12-19T13:44:06.502Z"
    },
    "briefs": [
     {
@@ -5594,7 +5618,7 @@
     }
    ],
    "checked": {
-    "13349855": "2026-12-12T00:58:25.023Z"
+    "13349855": "2026-12-19T13:42:54.382Z"
    },
    "briefs": [
     {
@@ -5669,7 +5693,7 @@
     }
    ],
    "checked": {
-    "13186084": "2026-12-12T00:59:03.597Z"
+    "13186084": "2026-12-19T13:43:32.909Z"
    },
    "briefs": [
     {
@@ -5774,7 +5798,7 @@
     }
    ],
    "checked": {
-    "13202556": "2026-12-12T00:59:51.485Z"
+    "13202556": "2026-12-19T13:44:20.962Z"
    },
    "briefs": [
     {
@@ -6012,7 +6036,7 @@
     }
    ],
    "checked": {
-    "13309233": "2026-12-12T00:59:39.644Z"
+    "13309233": "2026-12-19T13:44:08.789Z"
    },
    "briefs": [
     {
@@ -6039,7 +6063,7 @@
     }
    ],
    "checked": {
-    "13245426": "2026-12-12T00:59:30.072Z"
+    "13245426": "2026-12-19T13:43:59.331Z"
    },
    "briefs": [
     {
@@ -6314,7 +6338,7 @@
     }
    ],
    "checked": {
-    "13308479": "2026-12-12T00:59:54.248Z"
+    "13308479": "2026-12-19T13:44:23.285Z"
    },
    "briefs": [
     {
@@ -6760,7 +6784,7 @@
     }
    ],
    "checked": {
-    "13329019": "2026-12-12T00:59:06.069Z"
+    "13329019": "2026-12-19T13:43:35.317Z"
    },
    "briefs": [
     {
@@ -7538,7 +7562,7 @@
     }
    ],
    "checked": {
-    "13328690": "2026-12-12T00:59:42.027Z"
+    "13328690": "2026-12-19T13:44:11.865Z"
    },
    "briefs": []
   },
@@ -7559,7 +7583,7 @@
     }
    ],
    "checked": {
-    "13702746": "2026-12-12T00:58:34.830Z"
+    "13702746": "2026-12-19T13:43:04.030Z"
    },
    "briefs": [
     {
@@ -7586,7 +7610,7 @@
     }
    ],
    "checked": {
-    "13326280": "2026-12-12T01:00:08.371Z"
+    "13326280": "2026-12-19T13:44:37.707Z"
    },
    "briefs": [
     {
@@ -7641,7 +7665,7 @@
     }
    ],
    "checked": {
-    "13408793": "2026-12-12T00:59:08.247Z"
+    "13408793": "2026-12-19T13:43:37.636Z"
    },
    "briefs": [
     {
@@ -8205,7 +8229,7 @@
     }
    ],
    "checked": {
-    "13578983": "2026-12-12T00:58:51.587Z"
+    "13578983": "2026-12-19T13:43:20.966Z"
    },
    "briefs": []
   },
@@ -8233,7 +8257,7 @@
     }
    ],
    "checked": {
-    "13558962": "2026-12-12T00:59:35.064Z"
+    "13558962": "2026-12-19T13:44:04.202Z"
    },
    "briefs": [
     {
@@ -8283,6 +8307,18 @@
      },
      "d": "2026-11-30",
      "s": 13558962
+    },
+    {
+     "n": {
+      "en": "Motorola Solutions Canada Inc.",
+      "fr": "Motorola Solutions Canada Inc."
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/SECU/Brief/BR14446199/br-external/MotorolaSolutionsCanadaInc-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/SECU/Brief/BR14446199/br-external/MotorolaSolutionsCanadaInc-067261209008-f.pdf"
+     },
+     "d": "2026-12-17",
+     "s": 13558962
     }
    ]
   },
@@ -8296,7 +8332,7 @@
     }
    ],
    "checked": {
-    "13591646": "2026-12-12T00:58:17.973Z"
+    "13591646": "2026-12-19T13:42:52.181Z"
    },
    "briefs": []
   },
@@ -8310,7 +8346,7 @@
     }
    ],
    "checked": {
-    "13604513": "2026-12-12T00:58:53.967Z"
+    "13604513": "2026-12-19T13:43:23.232Z"
    },
    "briefs": [
     {
@@ -8421,7 +8457,7 @@
     }
    ],
    "checked": {
-    "13572205": "2026-12-12T00:59:32.576Z"
+    "13572205": "2026-12-19T13:44:01.565Z"
    },
    "briefs": [
     {
@@ -8472,7 +8508,7 @@
     }
    ],
    "checked": {
-    "13591642": "2026-12-12T00:59:20.388Z"
+    "13591642": "2026-12-19T13:43:49.626Z"
    },
    "briefs": [
     {
@@ -9386,7 +9422,7 @@
     }
    ],
    "checked": {
-    "13475527": "2026-12-12T00:59:10.847Z"
+    "13475527": "2026-12-19T13:43:40.476Z"
    },
    "briefs": [
     {
@@ -9671,7 +9707,7 @@
     }
    ],
    "checked": {
-    "13598468": "2026-12-12T00:59:13.227Z"
+    "13598468": "2026-12-19T13:43:42.787Z"
    },
    "briefs": [
     {
@@ -9849,7 +9885,7 @@
     }
    ],
    "checked": {
-    "13525935": "2026-12-12T00:59:15.428Z"
+    "13525935": "2026-12-19T13:43:44.802Z"
    },
    "briefs": [
     {
@@ -10292,7 +10328,7 @@
     }
    ],
    "checked": {
-    "13668976": "2026-12-12T00:58:42.396Z"
+    "13668976": "2026-12-19T13:43:11.326Z"
    },
    "briefs": [
     {
@@ -10357,6 +10393,30 @@
     },
     {
      "n": {
+      "en": "Aylo Freesites Ltd",
+      "fr": "Aylo Freesites Ltd"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14425771/br-external/AyloFreesitesLtd-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14425771/br-external/AyloFreesitesLtd-067-261208-048-f.pdf"
+     },
+     "d": "2026-12-18",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "B'nai Brith Canada",
+      "fr": "B'nai Brith Canada"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426908/br-external/BNaiBrithCanada-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426908/br-external/BNaiBrithCanada-067-261208-048-f.pdf"
+     },
+     "d": "2026-12-18",
+     "s": 13668976
+    },
+    {
+     "n": {
       "en": "Barreau du Québec",
       "fr": "Barreau du Québec"
      },
@@ -10377,6 +10437,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348481/br-external/BowenMatthew-067-261119-007-f.pdf"
      },
      "d": "2026-12-01",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Brandejs, Shannon",
+      "fr": "Brandejs, Shannon"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426297/br-external/BrandejsShannon-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426297/br-external/BrandejsShannon-067-261208-039-f.pdf"
+     },
+     "d": "2026-12-18",
      "s": 13668976
     },
     {
@@ -10405,6 +10477,30 @@
     },
     {
      "n": {
+      "en": "Bungarz, Laura",
+      "fr": "Bungarz, Laura"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424791/br-external/BungarzLaura-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424791/br-external/BungarzLaura-067-261208-048-f.pdf"
+     },
+     "d": "2026-12-18",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Canadian Alliance for Information Integrity",
+      "fr": "Alliance canadienne pour l'intégrité de l'information"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426456/br-external/CanadianAllianceForInformationIntegrity-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426456/br-external/CanadianAllianceForInformationIntegrity-067-261208-042-f.pdf"
+     },
+     "d": "2026-12-14",
+     "s": 13668976
+    },
+    {
+     "n": {
       "en": "Canadian Anti-Hate Network",
       "fr": "Canadian Anti-Hate Network"
      },
@@ -10425,6 +10521,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327343/br-external/CanadianAntiMonopolyProject-067-261105-015-f.pdf"
      },
      "d": "2026-12-07",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Canadian Association of Optometrists",
+      "fr": "Association canadienne des optométristes"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426835/br-external/CanadianAssociationOfOptometrists-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426835/br-external/CanadianAssociationOfOptometrists-067-261208-048-f.pdf"
+     },
+     "d": "2026-12-18",
      "s": 13668976
     },
     {
@@ -10453,6 +10561,18 @@
     },
     {
      "n": {
+      "en": "Canadian Gaming Association",
+      "fr": "Canadian Gaming Association"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424142/br-external/CanadianGamingAssociation-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424142/br-external/CanadianGamingAssociation-067-261208-039-f.pdf"
+     },
+     "d": "2026-12-18",
+     "s": 13668976
+    },
+    {
+     "n": {
       "en": "Canadian Hellenic Congress",
       "fr": "Congrès hellénique canadien"
      },
@@ -10461,6 +10581,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14366332/br-external/CanadianHellenicCongress-REV-067-261120-020-f.pdf"
      },
      "d": "2026-12-01",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Canadian Muslim Public Affairs Council",
+      "fr": "Canadian Muslim Public Affairs Council"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424165/br-external/CanadianMuslimPublicAffairsCouncil-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424165/br-external/CanadianMuslimPublicAffairsCouncil-067-261208-039-f.pdf"
+     },
+     "d": "2026-12-18",
      "s": 13668976
     },
     {
@@ -10525,6 +10657,18 @@
     },
     {
      "n": {
+      "en": "Carlson, Carissa",
+      "fr": "Carlson, Carissa"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426320/br-external/CarlsonCarissa-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426320/br-external/CarlsonCarissa-067-261208-039-f.pdf"
+     },
+     "d": "2026-12-18",
+     "s": 13668976
+    },
+    {
+     "n": {
       "en": "Center for Countering Digital Harm, Inc.",
       "fr": "Center for Countering Digital Harm, Inc."
      },
@@ -10533,6 +10677,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348483/br-external/CenterForCounteringDigitalHarm-067-261116-002-f.pdf"
      },
      "d": "2026-12-01",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Centre for Addiction and Mental Health",
+      "fr": "Centre de toxicomanie et de santé mentale"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14371211/br-external/CentreForAddictionAndMentalHealth-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14371211/br-external/CentreForAddictionAndMentalHealth-067-261203-032-f.pdf"
+     },
+     "d": "2026-12-18",
      "s": 13668976
     },
     {
@@ -10585,6 +10741,18 @@
     },
     {
      "n": {
+      "en": "Childlight - Global Child Safety Institute",
+      "fr": "Childlight - Global Child Safety Institute"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426270/br-external/Childlight-GlobalChildSafetyInstitute-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426270/br-external/Childlight-GlobalChildSafetyInstitute-067-261208-048-f.pdf"
+     },
+     "d": "2026-12-18",
+     "s": 13668976
+    },
+    {
+     "n": {
       "en": "Chudczak, Chrystia",
       "fr": "Chudczak, Chrystia"
      },
@@ -10609,6 +10777,18 @@
     },
     {
      "n": {
+      "en": "Coalition for Safe and Innovative Learning",
+      "fr": "Coalition for Safe and Innovative Learning"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14439560/br-external/CoalitionForSafeAndInnovativeLearning-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14439560/br-external/CoalitionForSafeAandInnovativeLearning-067-261208-048-f.pdf"
+     },
+     "d": "2026-12-18",
+     "s": 13668976
+    },
+    {
+     "n": {
       "en": "Collectif Vital",
       "fr": "Collectif Vital"
      },
@@ -10629,6 +10809,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14385853/br-external/CyberHarassmentSupport-067-261127-019-f.pdf"
      },
      "d": "2026-12-04",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "CyberWell",
+      "fr": "CyberWell"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14425742/br-external/CyberWell-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14425742/br-external/CyberWell-067-261208-048-f.pdf"
+     },
+     "d": "2026-12-18",
      "s": 13668976
     },
     {
@@ -10681,6 +10873,30 @@
     },
     {
      "n": {
+      "en": "Digital Public Interest Collective",
+      "fr": "Digital Public Interest Collective"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426548/br-external/DigitalPublicInterestCollective-e .pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426548/br-external/DigitalPublicInterestCollective-067-261208-044-f.pdf"
+     },
+     "d": "2026-12-15",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Digital Recovery and Mental Health Centre",
+      "fr": "Digital Recovery and Mental Health Centre"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410281/br-external/DigitalRecoveryAndMentalHealthCentre-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410281/br-external/DigitalRecoveryAndMentalHealthCentre-067-261203-032-f.pdf"
+     },
+     "d": "2026-12-18",
+     "s": 13668976
+    },
+    {
+     "n": {
       "en": "Digital Safety Accountability & Transparency Foundation",
       "fr": "Digital Safety Accountability & Transparency Foundation"
      },
@@ -10717,6 +10933,18 @@
     },
     {
      "n": {
+      "en": "École de santé publique de l'Université de Montréal",
+      "fr": "École de santé publique de l'Université de Montréal"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426506/br-external/EcoleDeSantePubliqueDeLUniversiteDeMontreal-067-261208-043-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426506/br-external/EcoleDeSantePubliqueDeLUniversiteDeMontreal-f.pdf"
+     },
+     "d": "2026-12-18",
+     "s": 13668976
+    },
+    {
+     "n": {
       "en": "EmpowerMen",
       "fr": "EmpowerMen"
      },
@@ -10725,6 +10953,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14419803/br-external/EmpowerMen-067-261204-035-f.pdf"
      },
      "d": "2026-12-11",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Ending Sexual Violence Association of Canada",
+      "fr": "Association canadienne contre la violence sexuelle"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410312/br-external/EndingSexualViolenceAssociationOfCanada-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410312/br-external/EndingSexualViolenceAssociationOfCanada-067-261203-032-f.pdf"
+     },
+     "d": "2026-12-18",
      "s": 13668976
     },
     {
@@ -10777,6 +11017,18 @@
     },
     {
      "n": {
+      "en": "Forrester, Christopher",
+      "fr": "Forrester, Christopher"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410317/br-external/ForresterChristopher-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410317/br-external/ForresterChristopher-067-261203-032-f.pdf"
+     },
+     "d": "2026-12-18",
+     "s": 13668976
+    },
+    {
+     "n": {
       "en": "Freedoms Advocate",
       "fr": "Freedoms Advocate"
      },
@@ -10785,6 +11037,30 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14393230/br-external/FreedomsAdvocate-067-261127-047-f.pdf"
      },
      "d": "2026-12-04",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Friends of Canadian Media",
+      "fr": "Les Amis des médias canadiens"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426774/br-external/FriendsOfCanadian Media-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426774/br-external/FriendsOfCanadianMedia-067-261208-048-f.pdf"
+     },
+     "d": "2026-12-18",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Fusion Quebec",
+      "fr": "Fusion Québec"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426503/br-external/FusionQuebec-067-261208-043-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426503/br-external/FusionQuebec-Updated-f.pdf"
+     },
+     "d": "2026-12-18",
      "s": 13668976
     },
     {
@@ -10821,6 +11097,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14381834/br-external/GrimesSaraM-067-261126-053-f.pdf"
      },
      "d": "2026-12-04",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Grinspun, Ricardo",
+      "fr": "Grinspun, Ricardo"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424778/br-external/GrinspunRicardo-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424778/br-external/GrinspunRicardo-067-261208-048-f.pdf"
+     },
+     "d": "2026-12-18",
      "s": 13668976
     },
     {
@@ -10945,6 +11233,18 @@
     },
     {
      "n": {
+      "en": "Jack.org",
+      "fr": "Jack.org"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424167/br-external/Jack.Org-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424167/br-external/Jack.Org-067-261208-039-f.pdf"
+     },
+     "d": "2026-12-18",
+     "s": 13668976
+    },
+    {
+     "n": {
       "en": "Johnson, Jeremy",
       "fr": "Johnson, Jeremy"
      },
@@ -10953,6 +11253,30 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327417/br-external/JohnsonJeremy-067-261120-028-f .pdf"
      },
      "d": "2026-12-01",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Jointly submitted study brief pdf document",
+      "fr": "Document pdf du mémoire soumis conjointement"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14437322/br-external/Jointly09-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14437322/br-external/Jointly09-067-261208-046-f.pdf"
+     },
+     "d": "2026-12-15",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Jointly submitted study brief pdf document",
+      "fr": "Document pdf du mémoire soumis conjointement"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14427473/br-external/Jointly07-067-261209-036-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14427473/br-external/Jointly07-f.pdf"
+     },
+     "d": "2026-12-14",
      "s": 13668976
     },
     {
@@ -11089,6 +11413,30 @@
     },
     {
      "n": {
+      "en": "Liut, Logan",
+      "fr": "Liut, Logan"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424655/br-external/LiutLogan-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424655/br-external/LiutLogan-067-261208-044-f.pdf"
+     },
+     "d": "2026-12-15",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Maloney, Ray",
+      "fr": "Maloney, Ray"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426546/br-external/MaloneyRay-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426546/br-external/MaloneyRay-067-261208-044-f.pdf"
+     },
+     "d": "2026-12-15",
+     "s": 13668976
+    },
+    {
+     "n": {
       "en": "Maslanky, Samuel",
       "fr": "Maslanky, Samuel"
      },
@@ -11109,6 +11457,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14314133/br-external/MasonPerry-067-261030-035-f.pdf"
      },
      "d": "2026-11-12",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Meta",
+      "fr": "Meta"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424760/br-external/Meta-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424760/br-external/Meta-067-261208-050-f.pdf"
+     },
+     "d": "2026-12-14",
      "s": 13668976
     },
     {
@@ -11137,14 +11497,14 @@
     },
     {
      "n": {
-      "en": "Neely, Michael T.",
-      "fr": "Neely, Michael T."
+      "en": "National Pensioners Federation",
+      "fr": "Fédération nationale des retraités"
      },
      "u": {
-      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348780/br-external/NeelyMichaelT-e.pdf",
-      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348780/br-external/NeelyMichaelT-067-261117-038-f.pdf"
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426334/br-external/NationalPensionersFederation-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426334/br-external/NationalPensionersFederation-067-261208-039-f.pdf"
      },
-     "d": "2026-12-04",
+     "d": "2026-12-18",
      "s": 13668976
     },
     {
@@ -11181,6 +11541,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14415514/br-external/OneChild-067-261204-026-f.pdf"
      },
      "d": "2026-12-08",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Option consommateurs",
+      "fr": "Option consommateurs"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424169/br-external/OptionConsommateurs-067-261208-043-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424169/br-external/OptionConsommateurs-f.pdf"
+     },
+     "d": "2026-12-18",
      "s": 13668976
     },
     {
@@ -11245,6 +11617,18 @@
     },
     {
      "n": {
+      "en": "Pinterest",
+      "fr": "Pinterest"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14425734/br-external/Pinterest-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14425734/br-external/Pinterest-067-261208-050-f.pdf"
+     },
+     "d": "2026-12-14",
+     "s": 13668976
+    },
+    {
+     "n": {
       "en": "Raffi Foundation for Child Honouring",
       "fr": "Raffi Foundation for Child Honouring"
      },
@@ -11269,6 +11653,18 @@
     },
     {
      "n": {
+      "en": "Representative for Children and Youth",
+      "fr": "Representative for Children and Youth"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410374/br-external/Representative for Children and Youth-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410374/br-external/RepresentativeForChildrenAndYouth-067-261203-032-f.pdf"
+     },
+     "d": "2026-12-18",
+     "s": 13668976
+    },
+    {
+     "n": {
       "en": "Sagesse Domestic Violence Prevention Society",
       "fr": "Sagesse Domestic Violence Prevention Society"
      },
@@ -11277,6 +11673,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14327420/br-external/SagesseDomesticViolencePreventionSociety-067-261105016-f.pdf"
      },
      "d": "2026-11-12",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Samuelson-Glushko Canadian Internet Policy and Public Interest Clinic",
+      "fr": "Clinique d'intérêt public et de politique d'Internet du Canada Samuelson-Glushko"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410377/br-external/Samuelson-GlushkoCanadianInternetPolicyAndPublicInterestClinic-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410377/br-external/Samuelson-GlushkoCanadianInternetPolicyAndPublicInterestClinic-067-261203-032-f.pdf"
+     },
+     "d": "2026-12-18",
      "s": 13668976
     },
     {
@@ -11305,6 +11713,18 @@
     },
     {
      "n": {
+      "en": "Shariati, Khashayar",
+      "fr": "Shariati, Khashayar"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426351/br-external/ShariatiKhashayar-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426351/br-external/ShariatiKhashayar-067-261208-039-f.pdf"
+     },
+     "d": "2026-12-18",
+     "s": 13668976
+    },
+    {
+     "n": {
       "en": "SickKids Child Health Policy Accelerator",
       "fr": "SickKids Child Health Policy Accelerator"
      },
@@ -11329,6 +11749,18 @@
     },
     {
      "n": {
+      "en": "Southwestern Public Health",
+      "fr": "Southwestern Public Health"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426591/br-external/SouthWesternPublicHealth-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426591/br-external/SouthWesternPublicHealth-067-261208-044-f.pdf"
+     },
+     "d": "2026-12-15",
+     "s": 13668976
+    },
+    {
+     "n": {
       "en": "Stolp, Johanna",
       "fr": "Stolp, Johanna"
      },
@@ -11337,6 +11769,30 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348799/br-external/StolpJohanna-067-261118-047-f.pdf"
      },
      "d": "2026-12-04",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Stop Marketing to Kids Coalition",
+      "fr": "Coalition Arrêtons la pub destinée aux enfants"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424256/br-external/StopMarketingToKidsCoalition-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424256/br-external/StopMarketingToKidsCoalition-067-261208-044-f.pdf"
+     },
+     "d": "2026-12-15",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Syed, Nawal",
+      "fr": "Syed, Nawal"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14415664/br-external/SyedNawal-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14415664/br-external/SyedNawal-067-261203-032-f.pdf"
+     },
+     "d": "2026-12-18",
      "s": 13668976
     },
     {
@@ -11373,6 +11829,30 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14348824/br-external/TechForGoodCanada-067-261118-047-f.pdf"
      },
      "d": "2026-12-04",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Technation Canada",
+      "fr": "Technation Canada"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424175/br-external/TechnationCanada-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424175/br-external/TechnationCanada-067-261208-039-f.pdf"
+     },
+     "d": "2026-12-18",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "The Canadian Internet Society",
+      "fr": "La société canadienne de l'Internet"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426298/br-external/TheCanadianInternetSociety-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426298/br-external/TheCanadianInternetSociety-067-261208-050-f.pdf"
+     },
+     "d": "2026-12-14",
      "s": 13668976
     },
     {
@@ -11449,6 +11929,18 @@
     },
     {
      "n": {
+      "en": "White Ribbon",
+      "fr": "Ruban blanc"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424181/br-external/WhiteRibbon-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14424181/br-external/WhiteRibbon-067-261208-044-f.pdf"
+     },
+     "d": "2026-12-15",
+     "s": 13668976
+    },
+    {
+     "n": {
       "en": "Wick-Puzic, Catherine",
       "fr": "Wick-Puzic, Catherine"
      },
@@ -11461,6 +11953,30 @@
     },
     {
      "n": {
+      "en": "Women's Legal Education and Action Fund",
+      "fr": "Fonds d'action et d'éducation juridique pour les femmes"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410423/br-external/WomensLegalEducationAndActionFund-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410423/br-external/WomensLegalEducationAndActionFund-067-261203-032-f.pdf"
+     },
+     "d": "2026-12-18",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "Yeung, Alison",
+      "fr": "Yeung, Alison"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410473/br-external/YeungAlison-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14410473/br-external/YeungAlison-067-261203-032-f.pdf"
+     },
+     "d": "2026-12-18",
+     "s": 13668976
+    },
+    {
+     "n": {
       "en": "Yung, Patrick",
       "fr": "Yung, Patrick"
      },
@@ -11469,6 +11985,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14356527/br-external/YungPatrick-067-261120-031-f.pdf"
      },
      "d": "2026-12-04",
+     "s": 13668976
+    },
+    {
+     "n": {
+      "en": "YWCA Toronto",
+      "fr": "YWCA Toronto"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426876/br-external/YWCAToronto-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/CHPC/Brief/BR14426876/br-external/YWCAToronto-067-261208-050-f.pdf"
+     },
+     "d": "2026-12-14",
      "s": 13668976
     },
     {
@@ -11551,7 +12079,7 @@
     }
    ],
    "checked": {
-    "13632941": "2026-12-12T00:58:49.350Z"
+    "13632941": "2026-12-19T13:43:18.645Z"
    },
    "briefs": [
     {
@@ -11688,6 +12216,18 @@
     },
     {
      "n": {
+      "en": "Kitcisakik Anicinape Community",
+      "fr": "Communauté anicinape de Kitcisakik"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14435087/br-external/KitcisakikAnicinapeCommunity-067-261210-018 -f.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14435087/br-external/KitcisakikAnicinapeCommunity-f.pdf"
+     },
+     "d": "2026-12-17",
+     "s": 13632941
+    },
+    {
+     "n": {
       "en": "Longchap, Gerald",
       "fr": "Longchap, Gerald"
      },
@@ -11696,6 +12236,30 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14366570/br-external/LongchapGerald-067-261124-045-f.pdf"
      },
      "d": "2026-11-26",
+     "s": 13632941
+    },
+    {
+     "n": {
+      "en": "Martin Hill, Dawn",
+      "fr": "Martin Hill, Dawn"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14441873/br-external/MartinHillDawn-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14441873/br-external/MartinHillDawn-067-261208-045-f.pdf"
+     },
+     "d": "2026-12-17",
+     "s": 13632941
+    },
+    {
+     "n": {
+      "en": "Mills, Peggy Sue",
+      "fr": "Mills, Peggy Sue"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14441874/br-external/MillsPeggySue-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/INAN/Brief/BR14441874/br-external/MillsPeggySue-067-261214-003-f.pdf"
+     },
+     "d": "2026-12-17",
      "s": 13632941
     },
     {
@@ -11827,7 +12391,7 @@
     }
    ],
    "checked": {
-    "13605084": "2026-12-12T00:58:44.343Z"
+    "13605084": "2026-12-19T13:43:13.712Z"
    },
    "briefs": [
     {
@@ -15749,7 +16313,7 @@
     }
    ],
    "checked": {
-    "13702458": "2026-12-12T00:58:29.893Z"
+    "13702458": "2026-12-19T13:42:59.370Z"
    },
    "briefs": [
     {
@@ -15838,6 +16402,18 @@
     },
     {
      "n": {
+      "en": "Brose, Linda",
+      "fr": "Brose, Linda"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14446115/br-external/BroseLinda-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14446115/br-external/BroseLinda-067-261125-049-f.pdf"
+     },
+     "d": "2026-12-16",
+     "s": 13702458
+    },
+    {
+     "n": {
       "en": "Campaign Life Coalition",
       "fr": "La coalition nationale pour la vie"
      },
@@ -15858,6 +16434,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14401761/br-external/CanadianBarAssociation-067-261202-017-f.pdf"
      },
      "d": "2026-12-10",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Canadian Civil Liberties Association",
+      "fr": "Association canadienne des libertés civiles"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14446108/br-external/CanadianCivilLibertiesAssociation-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14446108/br-external/CanadianCivilLibertiesAssociation-067-261207-032-f.pdf"
+     },
+     "d": "2026-12-16",
      "s": 13702458
     },
     {
@@ -15930,6 +16518,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14401753/br-external/CatholicHealthAllianceOfCanada-067-261127-031-f.pdf"
      },
      "d": "2026-12-07",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Charter Advocates Canada",
+      "fr": "Charter Advocates Canada"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14401750/br-external/CharterAdvocatesCanada-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14401750/br-external/CharterAdvocatesCanada-067-261202-018-f.pdf"
+     },
+     "d": "2026-12-16",
      "s": 13702458
     },
     {
@@ -16050,6 +16650,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14418337/br-external/EnnisHarry-067-261204-006-f.pdf"
      },
      "d": "2026-12-10",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Evangelical Fellowship of Canada",
+      "fr": "Evangelical Fellowship of Canada"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14401749/br-external/TheEvangelicalFellowshipOfCanada-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14401749/br-external/TheEvangelicalFellowshipOfCanada-067-261202-018-f.pdf"
+     },
+     "d": "2026-12-16",
      "s": 13702458
     },
     {
@@ -16234,14 +16846,14 @@
     },
     {
      "n": {
-      "en": "Living With Dignity",
-      "fr": "Vivre dans la dignité"
+      "en": "Living With Dignity Canada",
+      "fr": "Living With Dignity Canada"
      },
      "u": {
       "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14365906/br-external/LivingWithDignity-e.pdf",
       "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14365906/br-external/LivingWithDignity-067-261124-034-f.pdf"
      },
-     "d": "2026-11-30",
+     "d": "2026-12-18",
      "s": 13702458
     },
     {
@@ -16282,6 +16894,18 @@
     },
     {
      "n": {
+      "en": "Moran, Sherry",
+      "fr": "Moran, Sherry"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14402006/br-external/MoranSherry-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14402006/br-external/MoranSherry-067-261202-018-f.pdf"
+     },
+     "d": "2026-12-16",
+     "s": 13702458
+    },
+    {
+     "n": {
       "en": "Mueller-Wilm, Carol",
       "fr": "Mueller-Wilm, Carol"
      },
@@ -16302,6 +16926,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14343851/br-external/NoelLouisPhilippe-f.pdf"
      },
      "d": "2026-11-30",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Novosedlik, Natalia",
+      "fr": "Novosedlik, Natalia"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14401757/br-external/NovosedlikNatalia-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14401757/br-external/NovosedlikNatalia-067-261202-018-f.pdf"
+     },
+     "d": "2026-12-16",
      "s": 13702458
     },
     {
@@ -16330,6 +16966,18 @@
     },
     {
      "n": {
+      "en": "Ordre des infirmières et infirmiers du Québec",
+      "fr": "Ordre des infirmières et infirmiers du Québec"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14418201/br-external/OrdreDesInfirmieresEtInfirmiersDuQuebec-067-261207-003-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14418201/br-external/OrdreDesInfirmieresEtInfirmiersDuQuebec-f.pdf"
+     },
+     "d": "2026-12-15",
+     "s": 13702458
+    },
+    {
+     "n": {
       "en": "Pageau, Félix",
       "fr": "Pageau, Félix"
      },
@@ -16350,6 +16998,18 @@
       "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14343836/br-external/PennerAlison-067-261030-017-f.pdf"
      },
      "d": "2026-11-20",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Reimer, Adam",
+      "fr": "Reimer, Adam"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14445600/br-external/ReimerAdam-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14445600/br-external/ReimerAdam-067-261204-033-f.pdf"
+     },
+     "d": "2026-12-16",
      "s": 13702458
     },
     {
@@ -16442,10 +17102,34 @@
       "fr": "van Popta, George"
      },
      "u": {
-      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14392554/br-external/vanPoptaGeorge-e.pdf",
-      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14392554/br-external/vanPoptaGeorge-067-261125-029-f.pdf"
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14392554/br-external/VanPoptaGeorge-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14392554/br-external/VanPoptaGeorge-067-261125-029-f.pdf"
      },
-     "d": "2026-11-30",
+     "d": "2026-12-14",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "van Popta, John",
+      "fr": "van Popta, John"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14441878/br-external/VanPoptaJohn-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14441878/br-external/VanPoptaJohn-067-261204-004-f.pdf"
+     },
+     "d": "2026-12-14",
+     "s": 13702458
+    },
+    {
+     "n": {
+      "en": "Vivre dans la dignité",
+      "fr": "Vivre dans la dignité"
+     },
+     "u": {
+      "en": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14449178/br-external/VivreDansLaDignite-067-261203-018-e.pdf",
+      "fr": "https://www.ourcommons.ca/Content/Committee/451/JUST/Brief/BR14449178/br-external/VivreDansLaDignite-f.pdf"
+     },
+     "d": "2026-12-18",
      "s": 13702458
     }
    ]
