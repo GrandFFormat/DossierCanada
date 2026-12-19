@@ -1,17 +1,922 @@
 {
- "14019015": {
-  "fr": "Ottawa doit établir des critères clairs pour reconnaître des missions militaires depuis 1953 comme « service en temps de guerre », sans nouvel argent pour les vétérans.",
-  "en": "Ottawa must set clear criteria to recognize military missions since 1953 as \"wartime service\", with no new money for veterans.",
+ "13538627": {
+  "fr": "Obligerait les régimes provinciaux d’assurance maladie à couvrir les services de santé mentale et de dépendances, même offerts dans la communauté.",
+  "en": "Would require provincial health plans to cover mental health and addictions services including those offered in the community.",
+  "loi": false
+ },
+ "13538631": {
+  "fr": "Ferait passer de 6 000 $ à 10 000 $ le montant du crédit d’impôt pour les pompiers volontaires et les volontaires en recherche et sauvetage, dès 2026.",
+  "en": "Would raise from $6,000 to $10,000 the amount used for the tax credit for volunteer firefighters and search and rescue volunteers, starting in 2026.",
+  "loi": false
+ },
+ "13539592": {
+  "fr": "Interdit au ministre des Affaires étrangères d’accepter dans un traité commercial toute hausse des importations ou baisse des droits de douane sur le lait, la volaille et les œufs.",
+  "en": "Bars the foreign affairs minister from agreeing in trade treaties to raise dairy poultry and egg import quotas or lower their tariffs.",
   "loi": true
+ },
+ "13539746": {
+  "fr": "Réduit l’impôt des particuliers à 14 % d’ici 2026, rembourse la TPS aux premiers acheteurs et supprime la redevance sur les combustibles.",
+  "en": "Cuts personal income tax to 14% by 2026, refunds GST for first-time home buyers and removes the fuel charge.",
+  "loi": true
+ },
+ "13540152": {
+  "fr": "Une province voulant quitter le Régime de pensions du Canada aurait besoin de l’accord des deux tiers des autres provinces sans régime complet.",
+  "en": "A province wanting to leave the Canada Pension Plan would need approval from two thirds of other provinces without a full pension plan.",
+  "loi": false
+ },
+ "13540330": {
+  "fr": "Ottawa obligerait le fédéral à créer une stratégie nationale contre la pauvreté infantile, avec consultation des jeunes et dépôt au Parlement dans les 24 mois.",
+  "en": "Would require Ottawa to create a national strategy against child poverty with youth consultation and a report to Parliament within 24 months.",
+  "loi": false
+ },
+ "13540346": {
+  "fr": "Obligerait Ottawa à créer en un an un plan national contre la maladie falciforme, incluant dépistage des nouveau-nés, formation et recherche.",
+  "en": "Would require Ottawa to create within a year a national plan on sickle cell disease including newborn screening, training and research.",
+  "loi": false
+ },
+ "13540351": {
+  "fr": "Obligerait les grands partis à publier en ligne leurs règles de candidature, leurs cibles de diversité et de femmes candidates ainsi que leurs progrès.",
+  "en": "Would require major parties to publish online their candidate selection rules targets for diversity and women candidates and their progress.",
+  "loi": false
+ },
+ "13540359": {
+  "fr": "Les boissons alcoolisées devraient porter une étiquette de mise en garde sur les consommations standard et le cancer, un an après la sanction royale.",
+  "en": "Alcoholic beverages would need a warning label on standard drinks and cancer risk one year after royal assent.",
+  "loi": false
+ },
+ "13541848": {
+  "fr": "Cette loi interdirait presque toute publicité, commandite ou cadeau promotionnel lié à l’alcool, avec des amendes pouvant atteindre 1 000 000 $.",
+  "en": "This law would ban almost all alcohol advertising, sponsorships and promotional gifts, with fines of up to $1,000,000.",
+  "loi": false
+ },
+ "13541851": {
+  "fr": "Permettrait à Ottawa de confisquer par décret, sans passer devant un juge, les biens d’un État étranger gelés au Canada.",
+  "en": "Would allow Ottawa to seize a foreign state's frozen assets in Canada by order rather than through a court process.",
+  "loi": false
+ },
+ "13541857": {
+  "fr": "Ottawa obligerait le ministre de la Santé à créer un plan national pour mieux prévenir, dépister et traiter l’insuffisance cardiaque.",
+  "en": "Ottawa would require the health minister to create a national plan to better prevent, detect and treat heart failure.",
+  "loi": false
+ },
+ "13541873": {
+  "fr": "Ottawa désignerait le mois de novembre « Mois national de l’immigration » partout au Canada pour souligner l’apport des personnes immigrantes.",
+  "en": "Ottawa would designate November as National Immigration Month across Canada to recognize the contribution of immigrants.",
+  "loi": false
+ },
+ "13541884": {
+  "fr": "Obligerait le fédéral à évaluer la santé mentale des détenus sous 30 jours, à limiter l’isolement à 48 heures et à permettre des recours contre des décisions discriminatoires.",
+  "en": "Would require Ottawa to assess inmates' mental health within 30 days, cap isolation at 48 hours and allow appeals against discriminatory decisions.",
+  "loi": false
+ },
+ "13541900": {
+  "fr": "Obligerait Ottawa à créer d’ici un an un plan national de revenu de base garanti suffisant pour les personnes de plus de 17 ans, sans exiger emploi ou formation.",
+  "en": "Would require Ottawa to create within a year a national plan for a guaranteed livable basic income for people over 17 without requiring work or training.",
+  "loi": false
+ },
+ "13541901": {
+  "fr": "Placerait le réseau de digues de l’isthme de Chignecto, entre la Nouvelle-Écosse et le Nouveau-Brunswick, sous l’autorité d’Ottawa pour sa construction et son entretien.",
+  "en": "Would place the Chignecto Isthmus dykeland system between Nova Scotia and New Brunswick under federal authority for its construction and upkeep.",
+  "loi": false
+ },
+ "13541931": {
+  "fr": "Le casier judiciaire expirerait automatiquement après 2 à 5 ans selon l’infraction, sans démarche ni frais à payer.",
+  "en": "Criminal records would automatically expire after 2 to 5 years depending on the offence with no application or fee required.",
+  "loi": false
+ },
+ "13541944": {
+  "fr": "Les juges pourraient s’écarter des peines minimales prévues par la loi s’ils estiment qu’aucune autre solution raisonnable n’existe, en motivant leur décision par écrit.",
+  "en": "Judges could depart from mandatory minimum sentences if no other reasonable option exists as long as they give written reasons.",
+  "loi": false
+ },
+ "13541945": {
+  "fr": "L’Agence du revenu devrait publier chaque année les condamnations pour évasion fiscale et tous les trois ans des statistiques sur l’impôt impayé.",
+  "en": "The Canada Revenue Agency would publish yearly tax evasion convictions and every three years statistics on unpaid tax.",
+  "loi": false
+ },
+ "13541954": {
+  "fr": "Obligerait les sites pornographiques commerciaux à vérifier l’âge des visiteurs pour empêcher l’accès aux moins de 18 ans, sous peine d’amendes allant jusqu’à 500 000 $.",
+  "en": "Would require commercial porn sites to verify visitors' age to block access for those under 18, with fines of up to $500,000.",
+  "loi": false
+ },
+ "13541955": {
+  "fr": "Ce texte encadrerait l’usage fédéral de la disposition de dérogation en exigeant un vote aux deux tiers des députés et des explications écrites sur l’atteinte aux droits.",
+  "en": "This would regulate federal use of the notwithstanding clause by requiring a two thirds Commons vote and written reasons for the rights violation.",
+  "loi": false
+ },
+ "13541964": {
+  "fr": "Fait de septembre, chaque année partout au Canada, le Mois du patrimoine ukrainien pour souligner l’apport des Canadiens d’origine ukrainienne.",
+  "en": "Designates September as Ukrainian Heritage Month across Canada each year to recognize the contributions of Ukrainian Canadians.",
+  "loi": true
+ },
+ "13541971": {
+  "fr": "Ferait du 11 janvier, partout au Canada, la Journée de l’indépendance de la magistrature, sans congé férié, pour souligner l’importance de juges impartiaux.",
+  "en": "Would make January 11 Judicial Independence Day across Canada, not a holiday, to highlight the importance of impartial judges.",
+  "loi": false
+ },
+ "13541972": {
+  "fr": "Obligerait Ottawa à créer, en un an, un plan national pour limiter ou interdire la publicité sur les paris sportifs et prévenir le jeu problématique.",
+  "en": "Would require Ottawa to create, within a year, a national plan to limit or ban sports betting ads and prevent problem gambling.",
+  "loi": false
+ },
+ "13541987": {
+  "fr": "Ferait de mars le Mois du patrimoine hellénique partout au Canada pour souligner l’apport des Canadiens d’origine grecque.",
+  "en": "Would designate March as Hellenic Heritage Month across Canada to recognize the contributions of Greek Canadians.",
+  "loi": false
+ },
+ "13541991": {
+  "fr": "Ferait du mésangeai du Canada, présent dans les 10 provinces et les 3 territoires, l’oiseau national officiel du pays, sans nouvelle obligation.",
+  "en": "Would make the Canada jay, found in all 10 provinces and 3 territories, the official national bird with no new obligations.",
+  "loi": false
+ },
+ "13542628": {
+  "fr": "Permettrait à des personnes retirées du registre des Indiens par d’anciennes règles et à leurs descendants, de s’inscrire de nouveau auprès d’Ottawa.",
+  "en": "Would allow people removed from the Indian registry under old rules and their descendants to register again with the federal government.",
+  "loi": false
+ },
+ "13542654": {
+  "fr": "Cette loi abaisserait l’âge du vote à 16 ans pour les élections et les référendums fédéraux et ajusterait les règles électorales en conséquence.",
+  "en": "This bill would lower the federal voting age to 16 for elections and referendums and adjust related election rules.",
+  "loi": false
+ },
+ "13543368": {
+  "fr": "Chaque mois de septembre deviendrait le « Mois du patrimoine ukrainien » partout au Canada, en reconnaissance symbolique seulement.",
+  "en": "Every September would become",
+  "loi": false
+ },
+ "13543613": {
+  "fr": "Ce texte regrouperait 16 volets sur la frontière, l’immigration, les drogues, l’argent sale et l’accès des policiers aux données personnelles.",
+  "en": "This would combine 16 measures on the border, immigration, drugs, dirty money and police access to personal data.",
+  "loi": false
+ },
+ "13544328": {
+  "fr": "Les députés et sénateurs pourraient choisir entre le serment d’allégeance au roi, un nouveau serment d’office ou les deux.",
+  "en": "MPs and senators would get to choose between the oath to the King, a new oath of office or both.",
+  "loi": false
+ },
+ "13545225": {
+  "fr": "Ottawa obligerait le ministre de la Santé à créer, avec les provinces, un plan national sur le TDAH en 2 ans, incluant formation des enseignants et des médecins.",
+  "en": "Ottawa would require the Health Minister to create, with the provinces, a national ADHD plan within 2 years, including training for teachers and doctors.",
+  "loi": false
+ },
+ "13545905": {
+  "fr": "Les agents de la GRC devraient aussi faire respecter les lois des Premières Nations et exécuter leurs mandats, comme pour les lois fédérales et provinciales.",
+  "en": "RCMP officers would also enforce First Nations laws and execute their warrants, just as they do for federal and provincial laws.",
+  "loi": false
+ },
+ "13545907": {
+  "fr": "Cette loi instituerait le 5 février comme Journée nationale de Thanadelthur partout au Canada, sans que ce soit un congé férié.",
+  "en": "This bill would establish February 5 as National Thanadelthur Day across Canada without creating a statutory holiday.",
+  "loi": false
+ },
+ "13545922": {
+  "fr": "Permet à l’assureur Gore Mutual Insurance Company de passer des lois fédérales aux lois du Québec comme société régie par la province.",
+  "en": "Allows insurer Gore Mutual Insurance Company to move from federal law to being governed as a corporation under Quebec's laws.",
+  "loi": true
+ },
+ "13545940": {
+  "fr": "Obligerait le fédéral à poursuivre les infractions aux règlements des Premières Nations, sauf si celles-ci ont déjà leur propre procureur ou une entente avec une province.",
+  "en": "Would require Ottawa to prosecute offences under First Nations laws unless the First Nation already has its own prosecutor or a deal with a province.",
+  "loi": false
+ },
+ "13546143": {
+  "fr": "Elle donne la citoyenneté canadienne au-delà de la première génération aux personnes nées à l’étranger d’un parent canadien ayant vécu au moins 1 095 jours au Canada.",
+  "en": "It gives Canadian citizenship beyond the first generation to people born abroad to a Canadian parent who lived in Canada for at least 1,095 days.",
+  "loi": true
+ },
+ "13546896": {
+  "fr": "Obligerait Ottawa à créer, avec les provinces et les groupes autochtones, une stratégie nationale sur les lésions cérébrales à déposer en 18 mois.",
+  "en": "Would require Ottawa to create, with provinces and Indigenous groups, a national strategy on brain injuries to be tabled within 18 months.",
+  "loi": false
+ },
+ "13547622": {
+  "fr": "Permet à Ottawa de reconnaître les permis provinciaux pour faciliter le commerce interprovincial et d’accélérer les grands projets jugés d’intérêt national.",
+  "en": "Allows Ottawa to recognize provincial licences to ease interprovincial trade and fast-track major projects deemed of national interest.",
+  "loi": true
+ },
+ "13548190": {
+  "fr": "Ottawa désignerait chaque deuxième semaine de mai comme Semaine d’appréciation de la fonction de juré au Canada.",
+  "en": "Ottawa would designate the second week of May each year as Jury Duty Appreciation Week across Canada.",
+  "loi": false
+ },
+ "13548201": {
+  "fr": "Fait d’avril, chaque année, le Mois du patrimoine arabe partout au Canada pour souligner l’apport des Canadiens d’origine arabe.",
+  "en": "Makes April Arab Heritage Month across Canada every year to recognize the contributions of Arab Canadians.",
+  "loi": true
+ },
+ "13548203": {
+  "fr": "Le Code criminel précise que stériliser une personne sans son consentement est une blessure grave punissable par la loi.",
+  "en": "The Criminal Code now makes clear that sterilizing a person without consent counts as a serious injury under the law.",
+  "loi": true
+ },
+ "13550483": {
+  "fr": "La stratégie nationale sur le logement obligerait le fédéral à éviter le démantèlement des campements itinérants sur ses terrains et à consulter les personnes concernées.",
+  "en": "The national housing strategy would require Ottawa to avoid dismantling homeless encampments on federal land and to consult those affected.",
+  "loi": false
+ },
+ "13551147": {
+  "fr": "Ottawa reconnaîtrait officiellement une marque de bétail précise comme symbole national lié au patrimoine de l’Ouest et des pionniers.",
+  "en": "Ottawa would officially recognize a specific livestock brand as a national symbol tied to western and frontier heritage.",
+  "loi": false
+ },
+ "13551324": {
+  "fr": "Permettrait aux résidents permanents de garder leur statut même si leur protection de réfugié prend fin.",
+  "en": "Would let permanent residents keep their status even if their refugee protection ends.",
+  "loi": false
+ },
+ "13551707": {
+  "fr": "Créerait un bureau d’ombud pour recevoir les plaintes sur l’immigration et la citoyenneté et enquêter sur le racisme ou la discrimination au ministère.",
+  "en": "Would create an ombud office to handle complaints about immigration and citizenship and investigate racism or discrimination at the department.",
+  "loi": false
+ },
+ "13551940": {
+  "fr": "Dès 2026, une personne déjà reconnue handicapée par une province obtiendrait automatiquement le crédit d’impôt fédéral ou la pension d’invalidité.",
+  "en": "Starting in 2026, people already recognized as disabled by a province would automatically get the federal tax credit or disability pension.",
+  "loi": false
+ },
+ "13554118": {
+  "fr": "Juillet deviendrait chaque année le Mois du patrimoine somalien partout au Canada pour souligner l’apport de cette communauté.",
+  "en": "July would become Somali Heritage Month across Canada every year to recognize this community's contributions.",
+  "loi": false
+ },
+ "13554119": {
+  "fr": "Ferait de novembre, chaque année, le Mois du patrimoine albanais partout au Canada pour souligner l’apport de cette communauté.",
+  "en": "Would make November Albanian Heritage Month across Canada every year to recognize this community's contributions.",
+  "loi": false
+ },
+ "13554320": {
+  "fr": "Fixerait les limites officielles du parc de la Gatineau, ferait de la protection de la nature une priorité et limiterait la vente de ses terrains publics.",
+  "en": "Would set official boundaries for Gatineau Park, make nature protection a priority and restrict the sale of its public lands.",
+  "loi": false
+ },
+ "13554334": {
+  "fr": "Obligerait Ottawa à créer, avec les provinces et les Autochtones, une stratégie nationale pour protéger et améliorer la santé des sols d’ici deux ans.",
+  "en": "Would require Ottawa to create, with provinces and Indigenous peoples, a national strategy to protect and improve soil health within two years.",
+  "loi": false
+ },
+ "13559562": {
+  "fr": "Permettrait à une personne gravement malade de fixer d’avance une date ou des conditions pour l’aide médicale à mourir, même sans consentement final.",
+  "en": "Would let a gravely ill person set in advance a date or conditions for medical assistance in dying even without final consent.",
+  "loi": false
+ },
+ "13559594": {
+  "fr": "Encadrerait les ententes de silence payées avec de l’argent public et interdirait de forcer une personne plaignante à les signer.",
+  "en": "Would regulate non-disclosure agreements paid with public money and would ban forcing a complainant to sign one.",
+  "loi": false
+ },
+ "13561553": {
+  "fr": "Autorise Ottawa à puiser 149 771 149 015 $ dans le Trésor pour faire fonctionner ses ministères jusqu’au 31 mars 2026.",
+  "en": "Allows Ottawa to draw $149,771,149,015 from the Treasury to run federal departments until March 31, 2026.",
+  "loi": true
+ },
+ "13561557": {
+  "fr": "Ottawa obtient le droit de puiser 8 580 271 678 $ dans le Trésor pour financer ses ministères jusqu’au 31 mars 2026.",
+  "en": "Ottawa gets the right to draw $8,580,271,678 from the Treasury to fund its departments until March 31, 2026.",
+  "loi": true
+ },
+ "13561665": {
+  "fr": "Obligerait Ottawa à préparer avec les provinces et les Autochtones un plan pour que toute l’électricité canadienne soit renouvelable d’ici le 31 décembre 2030.",
+  "en": "Would require Ottawa to work with provinces and Indigenous governing bodies on a plan for all Canadian electricity to be renewable by December 31, 2030.",
+  "loi": false
+ },
+ "13562824": {
+  "fr": "Obligerait Ottawa à créer une stratégie contre la pollution des conteneurs perdus en mer, avec une équipe conjointe et des rapports annuels au Parlement.",
+  "en": "Would require Ottawa to create a strategy against pollution from lost shipping containers with a joint team and yearly reports to Parliament.",
+  "loi": false
+ },
+ "13563649": {
+  "fr": "Donne à Ottawa de nouveaux pouvoirs pour sécuriser les réseaux et impose aux entreprises visées des obligations de cybersécurité, avec amendes en cas de manquement.",
+  "en": "Gives Ottawa new powers to secure networks and requires targeted companies to meet cyber security obligations with fines for non-compliance.",
+  "loi": true
+ },
+ "13564930": {
+  "fr": "Ottawa paierait directement les frais de scolarité des étudiants handicapés admissibles au crédit d’impôt pour personnes handicapées, sans que ce soit imposable.",
+  "en": "Ottawa would directly pay tuition fees for students with disabilities eligible for the disability tax credit without it being taxable.",
+  "loi": false
+ },
+ "13565288": {
+  "fr": "Ottawa obligerait les plateformes à protéger les données des mineurs et créerait de nouvelles infractions liées au harcèlement en ligne.",
+  "en": "Ottawa would require platforms to protect minors' data and create new offences for online harassment.",
+  "loi": false
+ },
+ "13568723": {
+  "fr": "Interdirait de façon permanente l’aide médicale à mourir lorsque la seule cause invoquée est un trouble mental.",
+  "en": "Would permanently ban medical assistance in dying when a mental disorder is the only reason given.",
+  "loi": false
+ },
+ "13569694": {
+  "fr": "Obligerait les douanes à retenir les marchandises liées au travail forcé ou au travail des enfants, sauf preuve contraire de l’importateur.",
+  "en": "Would require customs to hold goods linked to forced labour or child labour unless the importer proves otherwise.",
+  "loi": false
+ },
+ "13579514": {
+  "fr": "Cette loi créerait une assurance médicaments publique où le fédéral paierait les provinces respectant des critères comme l’universalité et la gratuité des médicaments prescrits.",
+  "en": "This would create public pharmacare where Ottawa pays provinces meeting criteria like universal and free coverage of prescribed drugs.",
+  "loi": false
+ },
+ "13583158": {
+  "fr": "Le ministre de l’Industrie devrait créer avec les provinces un plan national sur l’affichage clair des prix en épicerie, à déposer au Parlement dans les 18 mois.",
+  "en": "The Industry Minister would have to work with provinces on a national plan for clear grocery price labelling, tabled in Parliament within 18 months.",
+  "loi": false
+ },
+ "13583642": {
+  "fr": "Ottawa publie chaque année un rapport sur les droits de la personne et peut imposer des sanctions quand un État étranger menace ou surveille des gens au-delà de ses frontières.",
+  "en": "Ottawa publishes a yearly human rights report and can impose sanctions when a foreign state threatens or monitors people outside its borders.",
+  "loi": true
+ },
+ "13583696": {
+  "fr": "Crée une médaille fédérale remise une fois aux Canadiens et résidents permanents ayant fait un don d’organe ou de tissu de leur vivant.",
+  "en": "Creates a federal medal awarded once to Canadians and permanent residents who donated an organ or tissue while alive.",
+  "loi": true
+ },
+ "13583780": {
+  "fr": "Les juges ne pourraient plus tenir compte du statut d’immigration d’une personne condamnée ni de sa famille pour fixer une peine.",
+  "en": "Judges would no longer be able to consider a convicted person's immigration status or their family's when setting a sentence.",
+  "loi": false
+ },
+ "13583805": {
+  "fr": "Obligerait chaque province à fixer des cibles de délais pour les soins de santé et à publier ses résultats, sous peine de retenir une partie du Transfert canadien en santé.",
+  "en": "Would require each province to set wait time targets for health care and publish results or risk losing part of the Canada Health Transfer.",
+  "loi": false
+ },
+ "13584104": {
+  "fr": "Le Code criminel traite le meurtre d’un partenaire comme un meurtre prémédité et crée des infractions pour la violence conjugale, punies jusqu’à 14 ans.",
+  "en": "The Criminal Code treats intimate partner murder as first-degree murder and creates new offences for partner violence up to 14 years.",
+  "loi": true
+ },
+ "13585232": {
+  "fr": "Cette modification retirerait les produits de santé naturels comme les vitamines et suppléments de la surveillance stricte réservée aux médicaments.",
+  "en": "This amendment would remove natural health products like vitamins and supplements from the strict oversight applied to drugs.",
+  "loi": false
+ },
+ "13585237": {
+  "fr": "Obligerait le Service correctionnel et la Commission des libérations conditionnelles à expliquer aux victimes comment sont calculées les dates clés de sortie d’un délinquant.",
+  "en": "Would require Correctional Service and the Parole Board to explain to victims how an offender's key release dates are calculated.",
+  "loi": false
+ },
+ "13585516": {
+  "fr": "Obligerait Ottawa à classer en sécurité maximale les délinquants dangereux et les multimeurtriers et à interdire leurs sorties sans escorte.",
+  "en": "Would require Ottawa to classify dangerous and multiple murder offenders as maximum security and ban unescorted absences.",
+  "loi": false
+ },
+ "13586181": {
+  "fr": "Dans les divorces, les avocats devraient dépister la violence familiale et le tribunal encadrerait mieux les allégations d’aliénation parentale et les déménagements avec l’enfant.",
+  "en": "In divorce cases, lawyers would screen for family violence and courts would better handle parental alienation claims and moves with a child.",
+  "loi": false
+ },
+ "13586188": {
+  "fr": "Permet aux parents endeuillés de garder leurs prestations d’assurance-emploi et leur congé parental jusqu’à la fin prévue, même si l’enfant meurt.",
+  "en": "Allows grieving parents to keep their EI benefits and full parental leave until the normal end date even if their child dies.",
+  "loi": true
+ },
+ "13587241": {
+  "fr": "Obligerait les juges à aggraver la peine d’une personne condamnée pour un homicide si elle refuse de révéler où se trouve le corps et retarderait sa libération conditionnelle.",
+  "en": "Would require judges to increase the sentence of someone convicted of homicide who refuses to reveal where the body is and would delay their parole.",
+  "loi": false
+ },
+ "13587256": {
+  "fr": "Ottawa devrait élaborer une stratégie nationale sur le logement des jeunes de 17 à 35 ans, avec dépôt au Parlement dans les 18 mois.",
+  "en": "Ottawa would develop a national housing strategy for young Canadians aged 17 to 35 with a report to Parliament within 18 months.",
+  "loi": false
+ },
+ "13588449": {
+  "fr": "Pour un meurtre accompagné d’enlèvement et d’agression sexuelle sur la même victime, le délai avant une libération conditionnelle pourrait atteindre 40 ans.",
+  "en": "For murder combined with kidnapping and sexual assault of the same victim, parole ineligibility could be extended up to 40 years.",
+  "loi": false
+ },
+ "13588503": {
+  "fr": "Obligerait les juges à faire purger l’une après l’autre les peines pour infractions sexuelles, plutôt qu’en même temps.",
+  "en": "Would require judges to make sentences for sexual offences served one after another instead of at the same time.",
+  "loi": false
+ },
+ "13588678": {
+  "fr": "Obligerait le ministre à déposer tout traité à la Chambre des communes au moins 21 jours avant sa ratification, avec étude en comité pour les traités jugés importants.",
+  "en": "Would require the minister to table any treaty in the House of Commons at least 21 sitting days before ratification with committee review for major treaties.",
+  "loi": false
+ },
+ "13589531": {
+  "fr": "Pour les crimes liés à la drogue, les jeunes de 12 à 17 ans pourraient être orientés vers un programme de traitement plutôt que vers une peine immédiate, avec leur accord.",
+  "en": "For drug related offences, youth aged 12 to 17 could be directed to a treatment program instead of immediate sentencing, with their consent.",
+  "loi": false
+ },
+ "13589558": {
+  "fr": "Permettrait à un juge d’imposer des mesures de réadaptation à une personne détenue et ferait du trafic de fentanyl un facteur aggravant.",
+  "en": "Would let a judge order rehabilitation measures for a jailed person and make fentanyl trafficking an aggravating factor.",
+  "loi": false
+ },
+ "13589580": {
+  "fr": "La politique fédérale de multiculturalisme ne s’appliquerait plus au Québec, en reconnaissance de son statut de nation.",
+  "en": "Federal multiculturalism policy would no longer apply in Quebec, recognizing its status as a nation.",
+  "loi": false
+ },
+ "13589584": {
+  "fr": "Resserrerait le contrôle des exportations d’armes, interdirait les passe-droits par pays et obligerait Ottawa à refuser toute vente risquant de servir à des crimes de guerre.",
+  "en": "Would tighten arms export controls, end country-based exemptions and require Ottawa to refuse sales risking use in war crimes.",
+  "loi": false
+ },
+ "13590170": {
+  "fr": "Oblige Ottawa à publier un registre en ligne des dettes de 1 000 000 $ ou plus effacées par des entreprises envers l’État fédéral.",
+  "en": "Requires Ottawa to publish an online registry of debts of $1,000,000 or more forgiven by businesses owing the federal government.",
+  "loi": true
+ },
+ "13590474": {
+  "fr": "Permettrait à un juge d’ordonner à une personne condamnée pour traite de personnes ou trafic de drogues de rembourser les organismes communautaires de première ligne touchés.",
+  "en": "Would allow a judge to order someone convicted of human trafficking or drug trafficking to repay affected front line community organizations.",
+  "loi": false
+ },
+ "13590613": {
+  "fr": "Ottawa crée des infractions pour la haine, les symboles nazis en public et l’intimidation aux lieux de culte ou écoles, punies jusqu’à 10 ans de prison.",
+  "en": "Ottawa creates offences for hatred, public Nazi symbols and intimidation at places of worship or schools, punishable by up to 10 years in prison.",
+  "loi": true
+ },
+ "13591570": {
+  "fr": "Ottawa devrait harmoniser les fermetures de pêche récréative du poisson de fond en Atlantique selon la reproduction des espèces et créer un système de suivi des prises.",
+  "en": "Ottawa would align recreational groundfish closures across Atlantic provinces based on spawning periods and create a catch tracking system.",
+  "loi": false
+ },
+ "13591943": {
+  "fr": "Durcirait les règles de remise en liberté avant procès pour les infractions violentes majeures et exigerait un rapport annuel sur la mise en liberté sous caution.",
+  "en": "Would toughen bail rules for major violent offences and require an annual report to Parliament on bail decisions.",
+  "loi": false
+ },
+ "13592619": {
+  "fr": "Le ministre de l’Environnement devrait élaborer une stratégie nationale pour prévoir les inondations et les sécheresses, en consultant provinces et Autochtones.",
+  "en": "The Environment Minister would develop a national strategy to forecast floods and droughts by consulting provinces and Indigenous groups.",
+  "loi": false
+ },
+ "13595422": {
+  "fr": "Pour les personnes condamnées pour meurtre, elle retirerait le droit de redemander une libération conditionnelle après un refus de la Commission.",
+  "en": "For people convicted of murder, it would remove the right to reapply for parole after a refusal by the Parole Board.",
+  "loi": false
+ },
+ "13596532": {
+  "fr": "Ce texte, la « Loi sur la propreté des côtes », interdirait de jeter des déchets en mer et empêcherait de vendre un bateau à quelqu’un incapable de bien l’entretenir.",
+  "en": "Called the \"Coastal Cleanup Act\" this would ban dumping waste at sea and stop selling a vessel to someone unable to properly maintain it.",
+  "loi": false
+ },
+ "13597539": {
+  "fr": "Ferait passer de 15 à 26 semaines les prestations d’assurance-emploi pour les proches aidants d’un adulte gravement malade, employés ou autonomes.",
+  "en": "Would raise EI benefits for caregivers of a seriously ill adult, employed or self-employed, from 15 to 26 weeks.",
+  "loi": false
+ },
+ "13602805": {
+  "fr": "Les tribunaux devraient traiter comme circonstance aggravante toute agression contre un travailleur de la santé, un premier répondant ou un aidant en service au Canada.",
+  "en": "Courts would treat assaults against on-duty health workers first responders or personal care providers in Canada as an aggravating factor in sentencing.",
+  "loi": false
+ },
+ "13602863": {
+  "fr": "Obligerait le ministre de la Santé à créer, en consultation avec les provinces et les Autochtones, un plan national contre les troubles du spectre de l’alcoolisation fœtale.",
+  "en": "Would require the health minister to create, with provinces and Indigenous groups, a national plan against fetal alcohol spectrum disorder.",
+  "loi": false
+ },
+ "13603482": {
+  "fr": "Obligerait Ottawa à bâtir, avec les provinces et les peuples autochtones, un plan national de revenu de base suffisant pour les personnes de 17 ans et plus.",
+  "en": "Would require Ottawa to build, with provinces and Indigenous peoples, a national plan for a guaranteed livable basic income for people aged 17 and over.",
+  "loi": false
+ },
+ "13605049": {
+  "fr": "Crée un commissaire chargé de vérifier si Ottawa respecte ses traités modernes avec les peuples autochtones, nommé pour sept ans renouvelables.",
+  "en": "Creates a commissioner to check whether Ottawa honours its modern treaties with Indigenous peoples, appointed for a renewable seven-year term.",
+  "loi": true
+ },
+ "13608745": {
+  "fr": "Envoie les crimes sexuels commis au Canada par des militaires devant les tribunaux civils plutôt que les cours martiales et renforce l’indépendance de la justice militaire.",
+  "en": "Sends sexual offences committed in Canada by military members to civilian courts instead of courts martial and strengthens the independence of military justice.",
+  "loi": true
+ },
+ "13611963": {
+  "fr": "Obligerait Ottawa à maintenir une stratégie nationale contre la traite des personnes avec sensibilisation, soutien aux victimes et rapport annuel au Parlement.",
+  "en": "Would require Ottawa to maintain a national strategy against human trafficking with awareness campaigns, victim support and an annual report to Parliament.",
+  "loi": false
+ },
+ "13619775": {
+  "fr": "Obligerait le fédéral à mieux informer les victimes, à leur offrir de l’aide juridique et psychologique et à former le personnel judiciaire sur leurs droits.",
+  "en": "Would require Ottawa to better inform victims, offer legal and psychological help and train justice staff on victims' rights.",
+  "loi": false
+ },
+ "13621852": {
+  "fr": "Retirerait au ministre du Travail le pouvoir d’intervenir pour régler les conflits entre employeurs et syndicats dans les secteurs encadrés par Ottawa.",
+  "en": "Would remove the Labour Minister's power to intervene in resolving disputes between employers and unions in federally regulated sectors.",
+  "loi": false
+ },
+ "13623903": {
+  "fr": "Désignerait le 31 octobre comme Journée des villes et des municipalités partout au Canada, sans en faire un congé férié.",
+  "en": "Would designate October 31 as Cities and Municipalities Day across Canada without making it a statutory holiday.",
+  "loi": false
+ },
+ "13628491": {
+  "fr": "Ottawa organiserait une conférence pancanadienne dans l’année suivant la loi pour discuter avec les provinces du changement d’heure et publierait un rapport six mois après.",
+  "en": "Ottawa would hold a pan-Canadian conference within a year to discuss time change with provinces and publish a report six months later.",
+  "loi": false
+ },
+ "13632066": {
+  "fr": "Obligerait les compagnies aériennes sous compétence fédérale à payer les agents de bord pour le travail avant et après le vol, y compris les retards et la formation.",
+  "en": "Would require federally regulated airlines to pay flight attendants for work before and after flights including delays and training.",
+  "loi": false
+ },
+ "13632609": {
+  "fr": "Regroupe 11 séries de mesures touchant la frontière, l’immigration, les drogues, la garde côtière et le blanchiment d’argent, dont l’abolition de la liste des pays sûrs.",
+  "en": "Groups 11 sets of measures on borders, immigration, drugs, the coast guard and money laundering including scrapping the safe countries list.",
+  "loi": true
+ },
+ "13668620": {
+  "fr": "Le 22 octobre deviendrait au Canada le Jour commémoratif du service et du sacrifice en temps de paix, pour honorer les militaires morts en sol canadien hors combat.",
+  "en": "October 22 would become Canada's day of remembrance for service and sacrifice in peacetime, honouring military members who died on Canadian soil.",
+  "loi": false
+ },
+ "13669451": {
+  "fr": "Ottawa permet l’entrée du Royaume-Uni dans l’accord commercial du Pacifique et réduit ou élimine les droits de douane sur la plupart des produits britanniques.",
+  "en": "Ottawa allows the United Kingdom to join the Pacific trade deal and cuts or removes tariffs on most British goods.",
+  "loi": true
+ },
+ "13679516": {
+  "fr": "Elle oblige l’accusé à prouver qu’il mérite sa libération sous caution pour plus de crimes violents et resserre les règles de détermination de la peine.",
+  "en": "It requires the accused to prove they deserve bail for more violent crimes and tightens sentencing rules in several areas.",
+  "loi": true
+ },
+ "13698308": {
+  "fr": "Moderniserait les règles sur les appareils de mesure, les compteurs d’électricité et de gaz et élargirait les pouvoirs des inspecteurs fédéraux.",
+  "en": "Would modernize rules on measuring devices and electricity and gas meters and expand federal inspectors' powers.",
+  "loi": false
+ },
+ "13701896": {
+  "fr": "Créerait une infraction pour vandalisme de lieux de culte et imposerait un dédommagement minimal de 1 000 $ au propriétaire dès la première condamnation.",
+  "en": "Would create an offence for vandalizing places of worship and require a minimum $1,000 payment to the owner on the first conviction.",
+  "loi": false
+ },
+ "13702272": {
+  "fr": "Obligerait les banques, les assureurs et d’autres organisations à aligner leurs activités sur des objectifs climatiques et à publier des plans et rapports à ce sujet.",
+  "en": "Would require banks, insurers and other organizations to align their activities with climate goals and to publish related plans and reports.",
+  "loi": false
+ },
+ "13703329": {
+  "fr": "Créerait un crime pour nier ou minimiser publiquement les pensionnats indiens afin de fomenter la haine contre les peuples autochtones, avec jusqu’à deux ans de prison.",
+  "en": "Would create a crime for publicly denying or minimizing residential schools to promote hatred against Indigenous peoples with up to two years in prison.",
+  "loi": false
+ },
+ "13707662": {
+  "fr": "Le commissaire de la concurrence pourrait signaler dans ses rapports les lois qui nuisent au commerce entre provinces et exiger une réponse des institutions visées sous 120 jours.",
+  "en": "The Competition Commissioner would be able to flag laws hindering interprovincial trade in reports and require a response from targeted bodies within 120 days.",
+  "loi": false
+ },
+ "13726738": {
+  "fr": "Ottawa invoquerait la clause dérogatoire pour maintenir les peines minimales sur la possession et l’accès au matériel d’abus sexuels d’enfants malgré la Charte.",
+  "en": "Ottawa would use the notwithstanding clause to keep mandatory minimum sentences for possessing and accessing child sexual abuse material despite the Charter.",
+  "loi": false
+ },
+ "13727227": {
+  "fr": "Permettrait aux conjoints survivants de militaires, juges, députés, fonctionnaires et membres de la GRC de toucher la pension même mariés après 60 ans ou la retraite.",
+  "en": "Would let surviving spouses of military members, judges, MPs, public servants and RCMP members get the pension even if married after age 60 or retirement.",
+  "loi": false
+ },
+ "13731554": {
+  "fr": "Ce texte créerait une infraction criminelle pour avoir fait la promotion d’une activité ou d’un groupe terroriste, punie d’au plus 5 ans de prison.",
+  "en": "This bill would create a criminal offence for promoting terrorist activity or a terrorist group punishable by up to 5 years in prison.",
+  "loi": false
+ },
+ "13740928": {
+  "fr": "Ottawa applique le budget du 4 novembre 2025 : impôts, taxes, aide aux étudiants, banques, vétérans et train rapide Québec-Ontario.",
+  "en": "Ottawa implements the November 4 2025 budget covering taxes, student aid, banks, veterans and the Quebec-Ontario high-speed rail.",
+  "loi": true
+ },
+ "13760362": {
+  "fr": "Permettrait au conseil d’une Première Nation d’organiser et d’encadrer loteries et jeux de hasard dans sa réserve après avis à Ottawa et aux provinces.",
+  "en": "Would allow a First Nation council to organize and regulate lotteries and gambling on its reserve after notifying Ottawa and the provinces.",
+  "loi": false
+ },
+ "13779589": {
+  "fr": "Interdirait l’étiquetage trompeur sur l’énergie, viserait la vente en ligne et donnerait au ministre des pouvoirs d’inspection et d’exemption.",
+  "en": "Would ban misleading energy labels, cover online sales and give the minister new inspection and exemption powers.",
+  "loi": false
+ },
+ "13794076": {
+  "fr": "Ce texte fixerait des délais maximums de 30 mois en cour supérieure et 18 mois en cour provinciale pour juger un accusé, sauf pour les infractions les plus graves.",
+  "en": "This would set maximum trial delays of 30 months in superior court and 18 months in provincial court except for the most serious offences.",
+  "loi": false
+ },
+ "13797949": {
+  "fr": "La ministre fédérale de la Condition féminine devrait coordonner des échanges annuels sur la violence entre partenaires intimes et en rendre compte tous les deux ans.",
+  "en": "The federal minister for women would coordinate yearly talks on intimate partner violence and report on progress every two years.",
+  "loi": false
+ },
+ "13813004": {
+  "fr": "Ottawa puise 10 848 320 356 $ dans le Trésor pour faire fonctionner ses ministères jusqu’au 31 mars 2026.",
+  "en": "The federal government draws $10,848,320,356 from the Treasury to run its departments until March 31 2026.",
+  "loi": true
+ },
+ "13813664": {
+  "fr": "La loi crée une infraction de contrôle coercitif, facilite la preuve de harcèlement criminel et renforce les droits des victimes.",
+  "en": "The act creates a coercive control offence, eases proof of criminal harassment and strengthens victims' rights.",
+  "loi": true
+ },
+ "13822755": {
+  "fr": "Le fédéral obligerait la ministre de la Santé à créer, avec partenaires et provinces, un plan national pour améliorer la santé des femmes.",
+  "en": "Would require the Health Minister to build, with partners and provinces, a national plan to improve women's health in Canada.",
+  "loi": false
+ },
+ "13824752": {
+  "fr": "Met en œuvre l’accord de libre-échange Canada-Indonésie, éliminant la plupart des droits de douane et protégeant les producteurs canadiens en cas de tort grave.",
+  "en": "Implements the Canada-Indonesia free trade deal, cutting most tariffs and allowing relief if imports seriously harm Canadian producers.",
+  "loi": true
+ },
+ "13827943": {
+  "fr": "Le 17 mai deviendrait la Journée nationale de sensibilisation à ce cancer mortel du tronc cérébral, qui touche surtout les enfants de cinq à sept ans.",
+  "en": "May 17 would become a national awareness day for this deadly brain cancer, which mostly affects children aged five to seven.",
+  "loi": false
+ },
+ "13854949": {
+  "fr": "Dans les secteurs sous compétence fédérale, interdirait à un employeur de dominer ou financer un syndicat, sous peine d’une amende maximale de 100 000 $.",
+  "en": "In federally regulated workplaces, would ban employers from dominating or funding a union, with a maximum fine of $100,000.",
+  "loi": false
+ },
+ "13859405": {
+  "fr": "Augmente le crédit pour la TPS/TVH, avec un supplément pouvant atteindre 1 047 $ par adulte en janvier 2026 puis des versements trimestriels jusqu’en 2031.",
+  "en": "Increases the GST/HST credit with a top-up of up to $1,047 per adult in January 2026 then quarterly payments until 2031.",
+  "loi": true
+ },
+ "13865078": {
+  "fr": "Donnerait force de loi au traité d’autonomie gouvernementale des Métis de la Rivière Rouge signé en 2024 et l’ferait primer sur les lois fédérales.",
+  "en": "Would give legal effect to the 2024 Red River Métis self-government treaty and make it prevail over federal laws.",
+  "loi": false
+ },
+ "13865920": {
+  "fr": "Ouvrirait un chemin vers la citoyenneté pour les jeunes non-citoyens placés sous protection de la jeunesse pendant au moins 365 jours au Canada.",
+  "en": "Would create a path to citizenship for non-citizen youth who spent at least 365 days in child protection care in Canada.",
+  "loi": false
+ },
+ "13870255": {
+  "fr": "Elle créerait une infraction pour les employés fédéraux ou provinciaux qui parlent d’aide médicale à mourir à une personne qui ne l’a pas demandé.",
+  "en": "Would create an offence for federal or provincial employees who raise medical assistance in dying with someone who did not ask.",
+  "loi": false
+ },
+ "13878167": {
+  "fr": "Crée la société d’État Maisons Canada, financée jusqu’à 11,5 milliards de dollars, pour construire des logements abordables plus vite au pays.",
+  "en": "Creates the Build Canada Homes Crown corporation, funded up to $11.5 billion, to build affordable housing faster across the country.",
+  "loi": true
+ },
+ "13881240": {
+  "fr": "Elle obligerait les fournisseurs de technologies de santé à rendre leurs systèmes interopérables et interdirait le blocage des données de santé par ces entreprises.",
+  "en": "It would require health technology vendors to make their systems interoperable and would ban these companies from blocking health data.",
+  "loi": false
+ },
+ "13888588": {
+  "fr": "Augmenterait de 10 % la pension de la Sécurité de la vieillesse pour les 65 ans et plus et hausserait à 6 500 $ le revenu de travail exempté pour le Supplément de revenu garanti.",
+  "en": "Would raise Old Age Security pensions by 10% for those 65 and older and increase to $6,500 the work income exempted for the Guaranteed Income Supplement.",
+  "loi": false
+ },
+ "13922919": {
+  "fr": "Postes Canada devrait livrer de l’alcool entre provinces aux clients avec des transporteurs de confiance aussi autorisés.",
+  "en": "Canada Post would have to deliver alcohol across provinces to customers with trusted carriers also allowed to do so.",
+  "loi": false
+ },
+ "13932352": {
+  "fr": "Donne force de loi à l’accord d’autonomie gouvernementale des Tłegǫ́hłı̨ Got’įnę, crée leur gouvernement et met fin à la Loi sur les Indiens pour eux, sauf exception.",
+  "en": "Gives legal force to the Tłegǫ́hłı̨ Got'įnę self-government agreement, creates their government and ends the Indian Act for them, with some exceptions.",
+  "loi": true
+ },
+ "13933510": {
+  "fr": "Ce texte abrogerait la loi de 2019 sur le moratoire relatif aux pétroliers et lèverait les restrictions au transport du pétrole par navire.",
+  "en": "This would repeal the 2019 tanker moratorium law and lift restrictions on shipping oil by vessel.",
+  "loi": false
+ },
+ "13933855": {
+  "fr": "Ottawa ajusterait le vocabulaire de 51 lois fédérales pour qu’elles respectent autant le droit civil québécois que la common law.",
+  "en": "Ottawa would adjust the wording of 51 federal laws to reflect both Quebec civil law and common law.",
+  "loi": false
+ },
+ "13948667": {
+  "fr": "Ottawa obligerait le ministre de la Sécurité publique à créer un plan national d’alertes SILVER pour retrouver les personnes âgées vulnérables disparues.",
+  "en": "Ottawa would require the Minister of Public Safety to create a national silver alert plan to help find missing vulnerable older people.",
+  "loi": false
+ },
+ "13951565": {
+  "fr": "Obligerait le CRTC à vérifier l’exactitude des cartes de couverture cellulaire et le ministre de l’Industrie à revoir la politique du spectre tous les cinq ans.",
+  "en": "Would require the CRTC to verify the accuracy of cellular coverage maps and the Industry Minister to review spectrum policy every five years.",
+  "loi": false
+ },
+ "13951690": {
+  "fr": "Obligerait Ottawa à créer, avec les provinces, un plan national pour faciliter la reconnaissance des métiers spécialisés d’une province à l’autre.",
+  "en": "Would require Ottawa to work with the provinces on a national plan to ease recognition of skilled trades across Canada.",
+  "loi": false
+ },
+ "13953578": {
+  "fr": "Créerait une liste de médicaments non vendus au Canada préapprouvés pour un accès spécial aux patients gravement malades, entrant en vigueur un an après l’adoption.",
+  "en": "Would create a list of drugs not sold in Canada pre-approved for special access to seriously ill patients, taking effect one year after passage.",
+  "loi": false
+ },
+ "13954018": {
+  "fr": "Obligerait Ottawa à créer un plan national pour prolonger la durée de vie et faciliter la réparation des électroménagers et appareils électroniques essentiels.",
+  "en": "Would require Ottawa to create a national plan to extend the lifespan and ease repair of essential electronic products and home appliances.",
+  "loi": false
+ },
+ "13954296": {
+  "fr": "Permettrait aux occupants d’une maison d’utiliser la force, même mortelle, contre un intrus entré sans droit, avec présomption en leur faveur.",
+  "en": "Would let home occupants use force even deadly against an intruder who entered unlawfully with a legal presumption in their favour.",
+  "loi": false
+ },
+ "13956772": {
+  "fr": "Accorderait aux entreprises canadiennes imposables un crédit d’impôt de 30 % pour l’achat de matériel neuf de récupération de chaleur industrielle acheté après le 31 décembre 2025.",
+  "en": "Would give taxable Canadian corporations a 30% tax credit for new industrial heat recovery equipment bought after December 31 2025.",
+  "loi": false
  },
  "13957880": {
   "fr": "La police et le SCRS obtiennent plus facilement des données d’abonnés et les fournisseurs de services électroniques doivent rendre cet accès possible.",
   "en": "Police and CSIS can get subscriber data more easily and electronic service providers must make that access possible.",
   "loi": true
  },
+ "13960784": {
+  "fr": "Créerait des infractions pour le trafic de ferraille volée et les dommages aux infrastructures essentielles, avec amendes jusqu’à 25 000 $.",
+  "en": "Would create offences for trafficking stolen scrap metal and damaging essential infrastructure with fines up to $25,000.",
+  "loi": false
+ },
+ "13978480": {
+  "fr": "Autorise Ottawa à dépenser 5 408 955 628 $ pour faire fonctionner ses ministères jusqu’au 31 mars 2026.",
+  "en": "Allows Ottawa to spend $5,408,955,628 to run its departments until March 31, 2026.",
+  "loi": true
+ },
+ "13978563": {
+  "fr": "Autorise le fédéral à puiser 86 422 679 148 $ dans le Trésor pour faire fonctionner ses ministères jusqu’au 31 mars 2027.",
+  "en": "Allows the federal government to draw $86,422,679,148 from the Treasury to run its departments until March 31, 2027.",
+  "loi": true
+ },
+ "13983245": {
+  "fr": "Interdirait les sites de consommation supervisée de drogues à moins de 500 mètres des écoles, garderies ou terrains de jeu, 180 jours après l’adoption de la loi.",
+  "en": "Would ban supervised drug consumption sites within 500 metres of schools, daycares or playgrounds, 180 days after the law passes.",
+  "loi": false
+ },
+ "13985244": {
+  "fr": "Le 30 juin de chaque année deviendrait la Journée nationale de la cérémonie des couvertures, en hommage aux survivants autochtones de la rafle des années 1960.",
+  "en": "June 30 each year would become National Blanket Ceremony Day, honouring Indigenous survivors of the 1960s Scoop.",
+  "loi": false
+ },
+ "13986875": {
+  "fr": "Ottawa verse 1,713 milliard de dollars aux provinces et territoires pour augmenter le nombre de logements.",
+  "en": "Ottawa provides $1.713 billion to provinces and territories to increase housing supply.",
+  "loi": true
+ },
+ "13986893": {
+  "fr": "Resserre les règles électorales contre les fausses candidatures, l’ingérence étrangère et les dons en cryptomonnaie et renomme certaines circonscriptions à la demande des députés.",
+  "en": "Tightens election rules against false candidacies, foreign interference and crypto donations and renames certain ridings at MPs' request.",
+  "loi": true
+ },
+ "14006658": {
+  "fr": "Obligerait Ottawa à approuver en 90 jours les aliments du bétail, engrais, semences, pesticides et médicaments vétérinaires déjà approuvés dans des pays de confiance.",
+  "en": "Would require Ottawa to approve within 90 days livestock feeds, fertilizers, seeds, pesticides and veterinary drugs already approved in trusted countries.",
+  "loi": false
+ },
+ "14019015": {
+  "fr": "Ottawa doit établir des critères clairs pour reconnaître des missions militaires depuis 1953 comme « service en temps de guerre », sans nouvel argent pour les vétérans.",
+  "en": "Ottawa must set clear criteria to recognize military missions since 1953 as \"wartime service\", with no new money for veterans.",
+  "loi": true
+ },
+ "14019746": {
+  "fr": "Obligerait les plateformes en ligne à détecter, étiqueter et retirer les hypertrucages nuisibles sous peine d’amendes.",
+  "en": "Would require online platforms to detect, label and remove harmful deepfakes or face fines.",
+  "loi": false
+ },
+ "14023030": {
+  "fr": "Ottawa exigerait un permis pour lancer des fusées ou faire revenir des engins spatiaux au Canada et encadrerait les dommages possibles pour des tiers.",
+  "en": "Ottawa would require a permit to launch rockets or bring spacecraft back to Canada and set rules for possible damage to third parties.",
+  "loi": false
+ },
+ "14026794": {
+  "fr": "En cas de grève ou de lock-out, interdirait d’utiliser des gestionnaires ou employés d’un autre lieu de travail pour remplacer les grévistes",
+  "en": "During a strike or lockout, would ban using managers or employees from another workplace to replace strikers",
+  "loi": false
+ },
+ "14031568": {
+  "fr": "Ottawa créerait une nouvelle Agence fédérale contre les crimes financiers pour enquêter sur le blanchiment d’argent et les crimes financiers graves.",
+  "en": "Ottawa would create a new Financial Crimes Agency to investigate money laundering and serious financial crimes.",
+  "loi": false
+ },
+ "14034077": {
+  "fr": "Ce texte créerait une infraction criminelle pour produire, partager ou posséder du matériel d’agression sexuelle, avec des peines pouvant atteindre 14 ans de prison.",
+  "en": "This bill would create a criminal offence for producing, sharing or possessing sexual assault material, with penalties of up to 14 years in prison.",
+  "loi": false
+ },
+ "14049789": {
+  "fr": "Applique la mise à jour économique 2026 : essence moins taxée jusqu’en septembre, cotisations au RPC réduites dès 2027 et règles changées pour l’assurance-emploi et les pesticides.",
+  "en": "Implements the 2026 update cutting fuel tax until September lowering CPP dues from 2027 and changing EI and pesticide rules.",
+  "loi": true
+ },
+ "14053824": {
+  "fr": "Obligerait le fédéral à créer un plan garantissant l’accès à l’argent comptant partout au pays et interdirait un dollar numérique de la Banque du Canada.",
+  "en": "Would require Ottawa to create a plan ensuring access to cash across the country and would ban a digital dollar from the Bank of Canada.",
+  "loi": false
+ },
  "14071880": {
   "fr": "Des mesures du budget 2025 s’appliquent : prestations versées automatiquement aux faibles revenus et fin des clauses de non-concurrence dans les emplois fédéraux.",
   "en": "Budget 2025 measures take effect: automatic benefits for low-income people and an end to non-compete clauses in federally regulated jobs.",
+  "loi": true
+ },
+ "14075197": {
+  "fr": "Ottawa devrait créer, avec les provinces et des experts, un plan national pour mieux prévenir et traiter les allergies alimentaires d’ici 18 mois.",
+  "en": "Ottawa would create, with provinces and experts, a national plan to better prevent and treat food allergies within 18 months.",
+  "loi": false
+ },
+ "14116162": {
+  "fr": "Ottawa obligerait les provinces à couvrir les soins en santé mentale et en dépendances dans leur régime public pour recevoir leur pleine part de financement fédéral.",
+  "en": "Ottawa would require provinces to cover mental health and addictions care under public insurance to get their full federal funding.",
+  "loi": false
+ },
+ "14118205": {
+  "fr": "Ce texte ferait de juillet, chaque année, le Mois du patrimoine caribéen au Canada, en reconnaissance symbolique de cette communauté.",
+  "en": "This would make July Caribbean Heritage Month across Canada each year as a symbolic recognition of that community.",
+  "loi": false
+ },
+ "14123056": {
+  "fr": "Obligerait à indiquer le pays d’origine sur l’étiquette des drapeaux canadiens d’au moins 20 cm sur 30 cm vendus ou importés au pays.",
+  "en": "Would require labelling the country of origin on Canadian flags at least 20 by 30 centimetres sold or imported in Canada.",
+  "loi": false
+ },
+ "14126734": {
+  "fr": "Un député qui change de parti ou qui rejoint un parti après avoir été élu indépendant devrait quitter son siège et déclencher une élection partielle.",
+  "en": "An MP who switches parties or joins one after being elected as an independent would have to give up their seat and trigger a by-election.",
+  "loi": false
+ },
+ "14131708": {
+  "fr": "Ottawa abrogerait la Loi de clarification de 2000 sans la remplacer, laissant au Québec le soin de décider de son avenir référendaire.",
+  "en": "Ottawa would repeal the 2000 Clarity Act without replacement, leaving Quebec free to decide its own referendum process.",
+  "loi": false
+ },
+ "14132840": {
+  "fr": "Permettrait d’inclure un chien d’assistance dans le plan de réadaptation des vétérans et encadrerait son dressage et sa certification.",
+  "en": "Would allow service dogs to be included in veterans' rehabilitation plans and would set rules for their training and certification.",
+  "loi": false
+ },
+ "14148702": {
+  "fr": "Ce texte créerait de nouvelles infractions pour le vol et la possession de biens d’importance culturelle ou religieuse, avec jusqu’à 10 ans de prison.",
+  "en": "This would create new offences for theft and possession of property with cultural or religious significance with up to 10 years in prison.",
+  "loi": false
+ },
+ "14159600": {
+  "fr": "Ottawa obligerait les médias sociaux et agents conversationnels à limiter les contenus préjudiciables pour les enfants et créerait une Commission pour faire respecter ces règles",
+  "en": "Ottawa would require social media and chatbots to limit harmful content for children and create a Commission to enforce these rules",
+  "loi": false
+ },
+ "14163420": {
+  "fr": "Elle supprimerait la TPS fédérale sur l’achat d’un véhicule automobile usagé déjà immatriculé par un propriétaire précédent.",
+  "en": "Would remove the federal GST on the purchase of a used motor vehicle already registered to a previous owner.",
+  "loi": false
+ },
+ "14167474": {
+  "fr": "Décembre deviendrait le « Mois du patrimoine chrétien » partout au Canada, sans jour férié ni nouvelle obligation.",
+  "en": "December would become",
+  "loi": false
+ },
+ "14169384": {
+  "fr": "Obligerait Ottawa à évaluer l’effet des nouveaux projets de loi et règlements sur les entreprises de moins de 50 employés avant leur adoption.",
+  "en": "Would require Ottawa to assess the impact of new bills and regulations on businesses with fewer than 50 employees before passage.",
+  "loi": false
+ },
+ "14170774": {
+  "fr": "Interdirait d’importer au Canada des marchandises faites par du travail forcé et permettrait à Ottawa de retenir ces biens jusqu’à 90 jours pour vérification.",
+  "en": "Would ban importing goods made with forced labour into Canada and let Ottawa hold such goods for up to 90 days for verification.",
+  "loi": false
+ },
+ "14171102": {
+  "fr": "Le Conseil national de recherches devrait publier une fiche de coûts en langage simple pour chaque changement important aux codes du bâtiment touchant le logement.",
+  "en": "The National Research Council would have to publish a plain-language cost sheet for each major building code change affecting housing.",
+  "loi": false
+ },
+ "14173470": {
+  "fr": "Ce texte obligerait les plateformes en ligne à retirer les contenus frauduleux et à avertir les victimes, sous peine d’une amende pouvant atteindre 1 000 000 $.",
+  "en": "This text would require online platforms to remove fraudulent content and warn victims under a fine of up to $1,000,000.",
+  "loi": false
+ },
+ "14175644": {
+  "fr": "Permettrait de prescrire la psilocybine et la psilocine pour des traitements médicaux et accélérerait l’approbation des médicaments qui en contiennent.",
+  "en": "Would allow psilocybin and psilocin to be prescribed for medical treatment and would speed up approval of drugs containing them.",
+  "loi": false
+ },
+ "14182080": {
+  "fr": "Ottawa obligerait les entreprises à protéger vos renseignements personnels, à obtenir votre consentement clair et à nommer un responsable de la vie privée.",
+  "en": "Ottawa would require businesses to protect your personal information get your clear consent and name a privacy officer.",
+  "loi": false
+ },
+ "14182606": {
+  "fr": "Cette loi créerait une loi sur l’eau potable des Premières Nations avec des normes, un financement stable d’Ottawa et une commission dirigée par les Premières Nations.",
+  "en": "Would create a First Nations clean water law with standards, stable funding from Ottawa and a First Nations-led water commission.",
+  "loi": false
+ },
+ "14186137": {
+  "fr": "Imposerait des peines plus lourdes, dont la prison à vie obligatoire, pour le trafic et la production de fentanyl et d’autres opioïdes de synthèse.",
+  "en": "Would impose harsher penalties including mandatory life sentences for trafficking and producing fentanyl and other synthetic opioids.",
+  "loi": false
+ },
+ "14203313": {
+  "fr": "Ottawa obligerait le ministre de la Justice à préciser pour chaque projet de loi fédéral ses effets sur les droits des peuples autochtones et les consultations menées.",
+  "en": "Ottawa would require the Justice Minister to report on each government bill's effects on Indigenous rights and the consultations carried out.",
+  "loi": false
+ },
+ "14209079": {
+  "fr": "Obligerait l’Office d’investissement du RPC à exclure de ses placements les entreprises liées à des violations des droits humains, à des armes interdites ou à la corruption.",
+  "en": "Would require the CPP Investment Board to exclude from its investments companies linked to human rights abuses, banned weapons or corruption.",
+  "loi": false
+ },
+ "14223235": {
+  "fr": "Prolonge jusqu’au 31 janvier 2027 la pause de la taxe fédérale sur les carburants, puis réduit les taux de moitié jusqu’au 31 mars 2027.",
+  "en": "Extends the pause on the federal fuel excise tax until January 31, 2027 then cuts the rates in half until March 31, 2027.",
   "loi": true
  },
  "14223396": {
@@ -19,19 +924,109 @@
   "en": "Ottawa must decide on major projects within a year and federal rules on freight transport and union bargaining change.",
   "loi": true
  },
+ "14235835": {
+  "fr": "Ottawa ferait de juin le Mois de la sensibilisation à la scoliose et du 26 juin la Journée canadienne du dépistage, surtout pour les parents d’enfants de 10 à 15 ans.",
+  "en": "Ottawa would mark June as Scoliosis Awareness Month and June 26 as Canadian Scoliosis Screening Day aimed mainly at parents of children aged 10 to 15.",
+  "loi": false
+ },
+ "14240227": {
+  "fr": "Ottawa obligerait le ministre à créer une stratégie nationale pour éliminer la pauvreté énergétique des ménages et communautés autochtones ou nordiques.",
+  "en": "Ottawa would require the minister to create a national strategy to end energy poverty among households and Indigenous or northern communities.",
+  "loi": false
+ },
  "14240249": {
   "fr": "Une nouvelle société d’État s’occupe des achats et des investissements en défense et le ministre peut investir dans des entreprises du secteur.",
   "en": "A new Crown corporation handles defence purchases and investments and the minister can invest in companies in the sector.",
   "loi": true
+ },
+ "14246258": {
+  "fr": "Ajouterait une amende de 100 000 $ pour la traite de personnes et retirerait l’enquête préliminaire pour 15 infractions.",
+  "en": "Would add a $100,000 fine for human trafficking and remove preliminary inquiries for 15 offences.",
+  "loi": false
+ },
+ "14247466": {
+  "fr": "Ce texte créerait l’infraction de violation de domicile avec agression, punissable d’au moins cinq ans et jusqu’à la prison à vie.",
+  "en": "This bill would create the offence of violent home invasion punishable by a minimum of five years up to life in prison.",
+  "loi": false
+ },
+ "14250015": {
+  "fr": "Modifierait des dizaines de lois fédérales pour simplifier la paperasse, numériser des démarches et ajouter de nouvelles amendes administratives.",
+  "en": "Would amend dozens of federal laws to cut red tape, allow digital processes and add new administrative penalties.",
+  "loi": false
+ },
+ "14252999": {
+  "fr": "Ferait d’octobre, chaque année, le Mois du patrimoine hongrois partout au Canada, en reconnaissance symbolique.",
+  "en": "Would make October Hungarian Heritage Month across Canada every year as a symbolic recognition.",
+  "loi": false
+ },
+ "14268770": {
+  "fr": "Obligerait les producteurs et sites pornographiques commerciaux à vérifier l’âge et le consentement des personnes montrées, sous peine de jusqu’à 10 ans de prison.",
+  "en": "Would require commercial porn producers and sites to verify age and consent of people shown, with penalties of up to 10 years in prison.",
+  "loi": false
+ },
+ "14279940": {
+  "fr": "Permettrait l’aide médicale à mourir par demande anticipée après un diagnostic grave, avec des règles strictes.",
+  "en": "Would allow medical assistance in dying via an advance request after a serious diagnosis with strict safeguards.",
+  "loi": false
+ },
+ "14297192": {
+  "fr": "À partir de 2027, le fédéral permettrait de déduire jusqu’à 12 855 $ par enfant pour les frais de garde, indexés ensuite au coût de la vie.",
+  "en": "Starting in 2027, Ottawa would allow deducting up to $12,855 per child for child care expenses indexed afterward to the cost of living.",
+  "loi": false
+ },
+ "14310361": {
+  "fr": "La loi resserrerait les règles contre le blanchiment d’argent et limiterait les dépôts en argent comptant à 10 000 $ et permettrait à Postes Canada de saisir des colis suspects.",
+  "en": "The bill would tighten anti-money laundering rules and cap cash deposits at $10,000 and let Canada Post seize suspicious packages.",
+  "loi": false
+ },
+ "14332783": {
+  "fr": "Obligerait Ottawa à garantir que les lois environnementales ne reculent jamais et à vérifier chaque règlement et grand projet avant approbation.",
+  "en": "Would require Ottawa to ensure environmental laws never weaken and to review every regulation and major project before approval.",
+  "loi": false
  },
  "14335040": {
   "fr": "L’allocation pour l’épicerie monte de 50 % avec un paiement en janvier 2027 et l’interdiction d’achat de maisons par des non-Canadiens prend fin en 2029.",
   "en": "The groceries benefit rises 50% with one payment in January 2027 and the ban on home purchases by non-Canadians ends in 2029.",
   "loi": true
  },
- "13583642": {
-  "fr": "Ottawa publie chaque année un rapport sur les droits de la personne et peut imposer des sanctions quand un État étranger menace ou surveille des gens au-delà de ses frontières.",
-  "en": "Ottawa publishes a yearly human rights report and can impose sanctions when a foreign state threatens or monitors people outside its borders.",
-  "loi": true
+ "14336621": {
+  "fr": "Obligerait les entreprises à informer clairement les clients quand des algorithmes fixent des prix différents selon leur profil personnel ou leurs habitudes.",
+  "en": "Would require businesses to clearly inform customers when algorithms set different prices based on their personal profile or habits.",
+  "loi": false
+ },
+ "14366172": {
+  "fr": "Pour les conduites d’eau et d’égout financées par Ottawa, cette loi obligerait à étudier les méthodes sans tranchée avant tout contrat de construction ou de réfection.",
+  "en": "For water and sewer pipes funded by Ottawa, this bill would require trenchless methods to be studied before any construction or repair contract.",
+  "loi": false
+ },
+ "14368367": {
+  "fr": "Ce texte budgétaire obligerait à exécuter le budget du 5 novembre 2026, touchant impôts, taxes, banques, environnement, pensions et création de nouveaux organismes fédéraux.",
+  "en": "This budget bill would implement the November 5, 2026 budget, covering taxes, banks, environment, pensions and new federal agencies.",
+  "loi": false
+ },
+ "14373970": {
+  "fr": "Permettrait aux écoles de pilotage, de formation maritime et de conduite routière d’être reconnues pour l’aide financière aux étudiants du fédéral.",
+  "en": "Would allow flight, maritime and driving training schools to be recognized for federal student financial assistance.",
+  "loi": false
+ },
+ "14381363": {
+  "fr": "Créerait un guichet unique pour déclarer un décès à Ottawa, qui transmettrait ensuite les renseignements aux organismes concernés.",
+  "en": "Would create a single point of contact to report a death to Ottawa which would then share the information with relevant agencies.",
+  "loi": false
+ },
+ "14398856": {
+  "fr": "Limiterait les poursuites contre les personnes vivant avec le VIH pour non-divulgation et permettrait d’effacer les condamnations passées après deux ans.",
+  "en": "Would limit charges against people with HIV for non-disclosure and allow past convictions to be erased after two years.",
+  "loi": false
+ },
+ "14404114": {
+  "fr": "Ce texte obligerait Ottawa à inclure les chiens d’assistance dans les plans de réadaptation des vétérans qui en ont besoin.",
+  "en": "This bill would require Ottawa to include assistance dogs in rehabilitation plans for veterans who need them.",
+  "loi": false
+ },
+ "14418789": {
+  "fr": "Les agents de sécurité titulaires d’un permis provincial pourraient obtenir l’autorisation de porter une arme à feu dans un lieu de culte ou un établissement d’enseignement.",
+  "en": "Licensed security guards would be allowed to get authorization to carry a firearm while working at a place of worship or an educational institution.",
+  "loi": false
  }
 }

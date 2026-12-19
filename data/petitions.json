@@ -1,6 +1,6 @@
 {
   "source": "https://www.ourcommons.ca/petitions/",
-  "scrapedAt": "2026-12-19T13:46:32.626Z",
+  "scrapedAt": "2026-12-19T15:15:43.095Z",
   "count": 20,
   "petitions": [
     {
@@ -39,7 +39,7 @@
         "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 9 h 30 (HAE)"
       },
       "sponsor": "John-Paul Danko",
-      "signatures": 780,
+      "signatures": 781,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8035",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8035"
@@ -60,7 +60,7 @@
         "fr": "Ouverte pour signature jusqu'au 9 janvier 2027 à 13 h 09 (HAE)"
       },
       "sponsor": "Marie-Hélène Gaudreau",
-      "signatures": 696,
+      "signatures": 707,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8015",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8015"
@@ -102,31 +102,10 @@
         "fr": "Ouverte pour signature jusqu'au 7 avril 2027 à 15 h 03 (HAE)"
       },
       "sponsor": "Dean Allison",
-      "signatures": 316,
+      "signatures": 318,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8053",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8053"
-      }
-    },
-    {
-      "code": "e-8067",
-      "topic": {
-        "en": "Environment",
-        "fr": "Environnement"
-      },
-      "keywords": {
-        "en": "Climate change and global warming Information dissemination Risk management",
-        "fr": "Changements climatiques et réchauffement ... Diffusion de l'information Gestion des risques"
-      },
-      "status": {
-        "en": "Open for signature until April 9, 2027, at 1:12 p.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 9 avril 2027 à 13 h 12 (HAE)"
-      },
-      "sponsor": "Elizabeth May",
-      "signatures": 302,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8067",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8067"
       }
     },
     {
@@ -144,10 +123,31 @@
         "fr": "Ouverte pour signature jusqu'au 16 mars 2027 à 16 h 28 (HAE)"
       },
       "sponsor": "Melissa Lantsman",
-      "signatures": 299,
+      "signatures": 309,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8034",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8034"
+      }
+    },
+    {
+      "code": "e-8067",
+      "topic": {
+        "en": "Environment",
+        "fr": "Environnement"
+      },
+      "keywords": {
+        "en": "Climate change and global warming Information dissemination Risk management",
+        "fr": "Changements climatiques et réchauffement ... Diffusion de l'information Gestion des risques"
+      },
+      "status": {
+        "en": "Open for signature until April 9, 2027, at 1:12 p.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 9 avril 2027 à 13 h 12 (HAE)"
+      },
+      "sponsor": "Elizabeth May",
+      "signatures": 304,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8067",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8067"
       }
     },
     {
@@ -228,7 +228,7 @@
         "fr": "Ouverte pour signature jusqu'au 17 avril 2027 à 10 h 34 (HAE)"
       },
       "sponsor": "Bruce Fanjoy",
-      "signatures": 72,
+      "signatures": 74,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8091",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8091"
@@ -249,7 +249,7 @@
         "fr": "Ouverte pour signature jusqu'au 16 février 2027 à 10 h 40 (HAE)"
       },
       "sponsor": "Roman Baber",
-      "signatures": 59,
+      "signatures": 61,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8092",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8092"
@@ -291,7 +291,7 @@
         "fr": "Ouverte pour signature jusqu'au 17 avril 2027 à 15 h 17 (HAE)"
       },
       "sponsor": "Don Davies",
-      "signatures": 25,
+      "signatures": 29,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8082",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8082"
@@ -354,7 +354,7 @@
         "fr": "Ouverte pour signature jusqu'au 18 mars 2027 à 12 h 47 (HAE)"
       },
       "sponsor": "Burton Bailey",
-      "signatures": 16,
+      "signatures": 17,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8093",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8093"
