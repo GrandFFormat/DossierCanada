@@ -77,6 +77,8 @@ async function main() {
         if (!j.en || !j.fr) { j = null; continue; }
         // Apostrophe courbe, montants espacés, pas de virgule devant « et » : voir texte-fr.js.
         j = { fr: netFr(j.fr.trim()), en: sansVirguleAvantEt(j.en.trim()) };
+        // Guillemet mal fermé, phrase coupée : une vraie phrase finit par un point.
+        if (!/[.!?»”"]$/.test(j.fr) || !/[.!?”"]$/.test(j.en) || j.en.length < 40) { j = null; continue; }
         if (j.en.length <= MAX_EN && j.fr.length <= MAX_FR) break;
         messages.push({ role: 'assistant', content: brut },
           { role: 'user', content: `Trop long (français ${j.fr.length}/${MAX_FR}, anglais ${j.en.length}/${MAX_EN} signes). Réécris les deux plus court, une phrase complète chacune.` });
