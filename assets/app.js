@@ -3214,7 +3214,10 @@ function togglePetitions(){
 // re-rendu : changement de langue, connexion…), d'où la « signature » ci-dessous.
 const BILLS_FIRST = 10, BILLS_STEP = 20;
 let billsShown = BILLS_FIRST, billsSignature = '';
-function loadMoreBills(){ billsShown += BILLS_STEP; renderBills(); }
+// « + 10 » AJOUTE les nouvelles fiches sous les autres (Martin, 19 déc. 2026) : tout redessiner faisait
+// sauter l'écran du téléphone plus bas que la dernière fiche lue.
+let billsAjoutSeulement = false;
+function loadMoreBills(){ billsShown += BILLS_STEP; billsAjoutSeulement = true; try { renderBills(); } finally { billsAjoutSeulement = false; } }
 
 var billsParrain = new URLSearchParams(location.search).get('parrain') || '';
 document.addEventListener('DOMContentLoaded', () => {
@@ -3307,6 +3310,15 @@ function renderBills(keyword){
   const vide = enAttente
     ? `<div class="no-results">${isEn ? 'Searching the summaries…' : 'Recherche dans les résumés…'}</div>`
     : `<div class="no-results">${isEn ? 'No bill matches this search.' : 'Aucun projet de loi ne correspond à cette recherche.'}</div>`;
+  const dejaLa = Number(el.dataset.nb || 0);
+  if(billsAjoutSeulement && list.length && dejaLa && dejaLa < shown.length){
+    el.querySelectorAll(':scope > .votes-more, :scope > .votes-more-note').forEach(n => n.remove());
+    el.insertAdjacentHTML('beforeend', shown.slice(dejaLa).map(b=>apercuBillRow(b,'pr')).join('') + more);
+    surlignerResultats(el, kw, shown.slice(dejaLa));
+    el.dataset.nb = String(shown.length);
+    return;
+  }
+  el.dataset.nb = String(list.length ? shown.length : 0);
   el.innerHTML = list.length ? shown.map(b=>apercuBillRow(b,'pr')).join('') + more : vide;
   surlignerResultats(el, kw, shown);
   openIds.forEach(id => { const r = document.getElementById(id); if(r && !r.classList.contains('open')) toggleApercuBill(id); });
