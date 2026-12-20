@@ -1,7 +1,7 @@
 {
   "source": "https://www.parl.ca/legisinfo/en/bills/json?parlsession=45-1",
   "session": "45-1",
-  "scrapedAt": "2026-12-19T15:09:35.823Z",
+  "scrapedAt": "2026-12-20T13:52:49.733Z",
   "count": 211,
   "bills": [
     {
@@ -15060,5 +15060,5 @@
       "summarySource": null
     }
   ],
-  "summariesScrapedAt": "2026-12-19T15:12:33.129Z"
+  "summariesScrapedAt": "2026-12-20T13:56:05.335Z"
 }

@@ -1,6 +1,6 @@
 {
   "source": "https://www.ourcommons.ca/petitions/",
-  "scrapedAt": "2026-12-19T15:15:43.095Z",
+  "scrapedAt": "2026-12-20T13:57:36.712Z",
   "count": 20,
   "petitions": [
     {
@@ -18,7 +18,7 @@
         "fr": "Ouverte pour signature jusqu'au 9 avril 2027 à 13 h 07 (HAE)"
       },
       "sponsor": "Chris Bittle",
-      "signatures": 1652,
+      "signatures": 1674,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8061",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8061"
@@ -39,7 +39,7 @@
         "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 9 h 30 (HAE)"
       },
       "sponsor": "John-Paul Danko",
-      "signatures": 781,
+      "signatures": 832,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8035",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8035"
@@ -60,7 +60,7 @@
         "fr": "Ouverte pour signature jusqu'au 9 janvier 2027 à 13 h 09 (HAE)"
       },
       "sponsor": "Marie-Hélène Gaudreau",
-      "signatures": 707,
+      "signatures": 748,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8015",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8015"
@@ -81,52 +81,52 @@
         "fr": "Ouverte pour signature jusqu'au 6 avril 2027 à 14 h 31 (HAE)"
       },
       "sponsor": "Jenny Kwan",
-      "signatures": 602,
+      "signatures": 609,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8024",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8024"
       }
     },
     {
-      "code": "e-8053",
+      "code": "e-8082",
       "topic": {
-        "en": "Culture and heritage",
-        "fr": "Culture et patrimoine"
+        "en": "Foreign affairs",
+        "fr": "Affaires étrangères"
       },
       "keywords": {
-        "en": "Flags Government policy",
-        "fr": "Drapeaux Politique gouvernementale"
+        "en": "Exports Foreign policy International cooperation Israel",
+        "fr": "Coopération internationale Exportations Israël Politique étrangère"
       },
       "status": {
-        "en": "Open for signature until April 7, 2027, at 3:03 p.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 7 avril 2027 à 15 h 03 (HAE)"
+        "en": "Open for signature until April 17, 2027, at 3:17 p.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 17 avril 2027 à 15 h 17 (HAE)"
       },
-      "sponsor": "Dean Allison",
-      "signatures": 318,
+      "sponsor": "Don Davies",
+      "signatures": 521,
       "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8053",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8053"
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8082",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8082"
       }
     },
     {
-      "code": "e-8034",
+      "code": "e-8092",
       "topic": {
-        "en": "Health",
-        "fr": "Santé"
+        "en": "Parliament and politics",
+        "fr": "Parlement et politique"
       },
       "keywords": {
-        "en": "Communicable diseases Government policy Medical research Young people",
-        "fr": "Jeunes gens Maladies transmissibles Politique gouvernementale Recherche médicale"
+        "en": "Arbour, Louise Governor General Political behaviour",
+        "fr": "Arbour, Louise Comportement politique Gouverneur général"
       },
       "status": {
-        "en": "Open for signature until March 16, 2027, at 4:28 p.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 16 mars 2027 à 16 h 28 (HAE)"
+        "en": "Open for signature until February 16, 2027, at 10:40 a.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 16 février 2027 à 10 h 40 (HAE)"
       },
-      "sponsor": "Melissa Lantsman",
-      "signatures": 309,
+      "sponsor": "Roman Baber",
+      "signatures": 474,
       "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8034",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8034"
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8092",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8092"
       }
     },
     {
@@ -144,10 +144,52 @@
         "fr": "Ouverte pour signature jusqu'au 9 avril 2027 à 13 h 12 (HAE)"
       },
       "sponsor": "Elizabeth May",
-      "signatures": 304,
+      "signatures": 391,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8067",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8067"
+      }
+    },
+    {
+      "code": "e-8034",
+      "topic": {
+        "en": "Health",
+        "fr": "Santé"
+      },
+      "keywords": {
+        "en": "Communicable diseases Government policy Medical research Young people",
+        "fr": "Jeunes gens Maladies transmissibles Politique gouvernementale Recherche médicale"
+      },
+      "status": {
+        "en": "Open for signature until March 16, 2027, at 4:28 p.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 16 mars 2027 à 16 h 28 (HAE)"
+      },
+      "sponsor": "Melissa Lantsman",
+      "signatures": 343,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8034",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8034"
+      }
+    },
+    {
+      "code": "e-8053",
+      "topic": {
+        "en": "Culture and heritage",
+        "fr": "Culture et patrimoine"
+      },
+      "keywords": {
+        "en": "Flags Government policy",
+        "fr": "Drapeaux Politique gouvernementale"
+      },
+      "status": {
+        "en": "Open for signature until April 7, 2027, at 3:03 p.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 7 avril 2027 à 15 h 03 (HAE)"
+      },
+      "sponsor": "Dean Allison",
+      "signatures": 333,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8053",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8053"
       }
     },
     {
@@ -165,10 +207,52 @@
         "fr": "Ouverte pour signature jusqu'au 6 février 2027 à 14 h 55 (HAE)"
       },
       "sponsor": "Eric Duncan",
-      "signatures": 242,
+      "signatures": 243,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8042",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8042"
+      }
+    },
+    {
+      "code": "e-8093",
+      "topic": {
+        "en": "Food and drink",
+        "fr": "Aliments et boissons"
+      },
+      "keywords": {
+        "en": "Food labelling Meat packing industry",
+        "fr": "Étiquetage des aliments Industrie du conditionnement des viandes"
+      },
+      "status": {
+        "en": "Open for signature until March 18, 2027, at 12:47 p.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 18 mars 2027 à 12 h 47 (HAE)"
+      },
+      "sponsor": "Burton Bailey",
+      "signatures": 210,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8093",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8093"
+      }
+    },
+    {
+      "code": "e-8091",
+      "topic": {
+        "en": "Environment",
+        "fr": "Environnement"
+      },
+      "keywords": {
+        "en": "McCarthy Woods Nature conservation",
+        "fr": "Boisé McCarthy Conservation de la nature"
+      },
+      "status": {
+        "en": "Open for signature until April 17, 2027, at 10:34 a.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 17 avril 2027 à 10 h 34 (HAE)"
+      },
+      "sponsor": "Bruce Fanjoy",
+      "signatures": 87,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8091",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8091"
       }
     },
     {
@@ -186,7 +270,7 @@
         "fr": "Ouverte pour signature jusqu'au 15 avril 2027 à 10 h 56 (HAE)"
       },
       "sponsor": "Cheryl Gallant",
-      "signatures": 79,
+      "signatures": 81,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7975",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7975"
@@ -207,52 +291,10 @@
         "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 11 h 33 (HAE)"
       },
       "sponsor": "Melissa Lantsman",
-      "signatures": 75,
+      "signatures": 76,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8038",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8038"
-      }
-    },
-    {
-      "code": "e-8091",
-      "topic": {
-        "en": "Environment",
-        "fr": "Environnement"
-      },
-      "keywords": {
-        "en": "McCarthy Woods Nature conservation",
-        "fr": "Boisé McCarthy Conservation de la nature"
-      },
-      "status": {
-        "en": "Open for signature until April 17, 2027, at 10:34 a.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 17 avril 2027 à 10 h 34 (HAE)"
-      },
-      "sponsor": "Bruce Fanjoy",
-      "signatures": 74,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8091",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8091"
-      }
-    },
-    {
-      "code": "e-8092",
-      "topic": {
-        "en": "Parliament and politics",
-        "fr": "Parlement et politique"
-      },
-      "keywords": {
-        "en": "Arbour, Louise Governor General Political behaviour",
-        "fr": "Arbour, Louise Comportement politique Gouverneur général"
-      },
-      "status": {
-        "en": "Open for signature until February 16, 2027, at 10:40 a.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 16 février 2027 à 10 h 40 (HAE)"
-      },
-      "sponsor": "Roman Baber",
-      "signatures": 61,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8092",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8092"
       }
     },
     {
@@ -270,31 +312,10 @@
         "fr": "Ouverte pour signature jusqu'au 7 avril 2027 à 15 h 16 (HAE)"
       },
       "sponsor": "Jean-Yves Duclos",
-      "signatures": 46,
+      "signatures": 49,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7821",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7821"
-      }
-    },
-    {
-      "code": "e-8082",
-      "topic": {
-        "en": "Foreign affairs",
-        "fr": "Affaires étrangères"
-      },
-      "keywords": {
-        "en": "Exports Foreign policy International cooperation Israel",
-        "fr": "Coopération internationale Exportations Israël Politique étrangère"
-      },
-      "status": {
-        "en": "Open for signature until April 17, 2027, at 3:17 p.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 17 avril 2027 à 15 h 17 (HAE)"
-      },
-      "sponsor": "Don Davies",
-      "signatures": 29,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8082",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8082"
       }
     },
     {
@@ -312,7 +333,7 @@
         "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 11 h 39 (HAE)"
       },
       "sponsor": "Lianne Rood",
-      "signatures": 25,
+      "signatures": 28,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8060",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8060"
@@ -333,31 +354,10 @@
         "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 11 h 41 (HAE)"
       },
       "sponsor": "Alex Ruff",
-      "signatures": 18,
+      "signatures": 19,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8078",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8078"
-      }
-    },
-    {
-      "code": "e-8093",
-      "topic": {
-        "en": "Food and drink",
-        "fr": "Aliments et boissons"
-      },
-      "keywords": {
-        "en": "Food labelling Meat packing industry",
-        "fr": "Étiquetage des aliments Industrie du conditionnement des viandes"
-      },
-      "status": {
-        "en": "Open for signature until March 18, 2027, at 12:47 p.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 18 mars 2027 à 12 h 47 (HAE)"
-      },
-      "sponsor": "Burton Bailey",
-      "signatures": 17,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8093",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8093"
       }
     },
     {
@@ -375,7 +375,7 @@
         "fr": "Ouverte pour signature jusqu'au 16 février 2027 à 10 h 31 (HAE)"
       },
       "sponsor": "Leah Gazan",
-      "signatures": 11,
+      "signatures": 16,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8086",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8086"
@@ -396,7 +396,7 @@
         "fr": "Ouverte pour signature jusqu'au 18 mars 2027 à 10 h 05 (HAE)"
       },
       "sponsor": "Jenny Kwan",
-      "signatures": 10,
+      "signatures": 13,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8080",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8080"
