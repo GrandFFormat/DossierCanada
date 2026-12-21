@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-18T17:01:53.674Z",
+ "generatedAt": "2026-12-21T17:01:45.051Z",
  "source": "https://www.ourcommons.ca/Committees/fr/Meetings",
  "modele": "claude-haiku-4-5",
  "dernierPassage": {
   "appels": 5,
-  "entree": 162145,
-  "sortie": 7067,
-  "coutUSD": 0.1975
+  "entree": 184095,
+  "sortie": 6044,
+  "coutUSD": 0.2143
  },
  "joursLus": {
   "2026-11-25": "2026-12-13",
   "2026-11-24": "2026-12-13",
-  "2026-11-23": "2026-12-18",
-  "2026-11-20": "2026-12-18",
+  "2026-11-23": "2026-12-21",
+  "2026-11-20": "2026-12-21",
   "2026-11-19": "2026-12-06",
   "2026-11-18": "2026-12-02",
   "2026-11-17": "2026-12-02",
@@ -37,19 +37,20 @@
   "2026-11-27": "2026-12-13",
   "2026-11-26": "2026-12-15",
   "2026-11-30": "2026-12-18",
-  "2026-12-01": "2026-12-18",
-  "2026-12-04": "2026-12-12",
-  "2026-12-03": "2026-12-18",
-  "2026-12-02": "2026-12-12",
-  "2026-12-07": "2026-12-18",
-  "2026-12-11": "2026-12-12",
-  "2026-12-10": "2026-12-12",
+  "2026-12-01": "2026-12-21",
+  "2026-12-04": "2026-12-21",
+  "2026-12-03": "2026-12-21",
+  "2026-12-02": "2026-12-21",
+  "2026-12-07": "2026-12-21",
+  "2026-12-11": "2026-12-21",
+  "2026-12-10": "2026-12-21",
   "2026-12-09": "2026-12-18",
-  "2026-12-08": "2026-12-18",
+  "2026-12-08": "2026-12-21",
   "2026-12-14": "2026-12-15",
   "2026-12-17": "2026-12-18",
   "2026-12-16": "2026-12-18",
-  "2026-12-15": "2026-12-18"
+  "2026-12-15": "2026-12-18",
+  "2026-12-18": "2026-12-21"
  },
  "seances": [
   {
@@ -229,7 +230,30 @@
    "session": "45-1",
    "reunion": 58,
    "heures": "11 h 42 - 13 h 56 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/CHPC/reunion-58/temoignages",
+   "mots": 16427,
+   "resume": {
+    "puces": [
+     "Jim Killock (Open Rights Group, Royaume-Uni) recommande l'interopérabilité pour donner plus de pouvoir aux utilisateurs plutôt que de concentrer la réglementation sur la suppression de contenu; il cite les fermetures de 70-80 sites communautaires au Royaume-Uni et les défaillances des services de vérification d'âge.",
+     "Carl Burke, père de Harry Burke mort par suicide suite à une sextorsion en ligne, demande la responsabilisation des plateformes; il souligne que les entreprises disposent des outils pour détecter les prédateurs mais privilégient les profits et que les amendes doivent être substantiellement plus élevées.",
+     "Arturo Béjar (ancien employé Meta) affirme que Meta possède la technologie pour détecter les prédateurs et les contenus préjudiciables mais choisit de ne pas agir; il demande des évaluations indépendantes et des indicateurs mesurables plutôt que des listes de contrôle.",
+     "La baronne Beeban Kidron (Royaume-Uni) met en garde contre une approche axée sur l'utilisateur et préconise de redéfinir les résultats pour les enfants; elle souligne que le projet C-34 a une portée plus restreinte que la Online Safety Act britannique et évite certaines erreurs.",
+     "Plusieurs députés (Al Soud, Champoux, Hardy, Clark, Miedema) questionnent les témoins sur les mesures concrètes de sécurité dès la conception, l'efficacité de la commission réglementaire, et l'équilibre entre protection des enfants et liberté d'expression."
+    ],
+    "pucesEn": [
+     "Jim Killock (Open Rights Group, UK) recommends interoperability to empower users rather than concentrating regulation on content removal; he cites closures of 70-80 community sites in the UK and failures of age verification services.",
+     "Carl Burke, father of Harry Burke who died by suicide following online sextortion, demands platform accountability; he emphasizes companies have tools to detect predators but prioritize profits and fines must be substantially higher.",
+     "Arturo Béjar (former Meta employee) states Meta possesses technology to detect predators and harmful content but chooses not to act; he calls for independent assessments and measurable indicators rather than checklists.",
+     "Baroness Beeban Kidron (UK) warns against a user-focused approach and advocates redefining outcomes for children; she notes Bill C-34 has narrower scope than the UK Online Safety Act and avoids certain errors.",
+     "Several MPs (Al Soud, Champoux, Hardy, Clark, Miedema) question witnesses on concrete safety-by-design measures, regulatory commission effectiveness, and balance between child protection and freedom of expression."
+    ],
+    "votes": [],
+    "aSuivre": "La réunion reprendra pour continuer l'étude article par article du projet de loi C-34.",
+    "aSuivreEn": "The meeting will resume to continue the article-by-article study of Bill C-34."
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-21T17:01:31.419Z",
+   "rejets": 0
   },
   {
    "id": "HUMA-45-1-60",
@@ -245,7 +269,9 @@
    "session": "45-1",
    "reunion": 60,
    "heures": "11 h 36 - 13 h 29 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/HUMA/reunion-60/temoignages",
+   "mots": 17022,
+   "rejets": 1
   },
   {
    "id": "INAN-45-1-51",
@@ -303,7 +329,83 @@
    "heures": "8 h 20 - 10 h 30 (HNE)",
    "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/JUST/reunion-50/temoignages",
    "mots": 18544,
-   "rejets": 1
+   "rejets": 0,
+   "resume": {
+    "puces": [
+     "La GRC, représentée par le sous-commissaire Bryan Larkin et le surintendant Mike Saghbini, a soutenu le projet de loi C-29 créant l'Agence contre les crimes financiers, affirmant que cette agence représente un « multiplicateur de force » nécessaire pour combattre la criminalité financière sophistiquée et transnationale. La GRC dispose actuellement de 150 à 200 enquêteurs en crimes financiers et participera à la mise en place de la nouvelle agence.",
+     "Arpan Khanna (Oxford, PCC) a proposé une motion exigeant que le commissaire de la GRC témoigne au moins une heure avant l'étude article par article du projet de loi C-29, invoquant son rôle clé énoncé à l'article 15 et les préoccupations du syndicat sur les effectifs et la structure. La motion a été adoptée par 6 voix contre 5.",
+     "Le Comité a débattu d'une motion de Khanna concernant une étude de cinq réunions sur les invasions de domicile violentes au Canada. L'amendement de Patricia Lattanzio (Saint-Léonard—Saint-Michel, Lib.) supprimant « séparément » et « chacun » a été adopté, puis la motion modifiée a été adoptée par 7 voix contre 4.",
+     "Andrew Lawton (Elgin—St. Thomas—London-Sud, PCC) a présenté une motion exigeant que le Comité reçoive les documents promis par la GRC avant de passer à l'étude article par article du projet de loi C-29. Cette motion a été rejetée par 6 voix contre 5.",
+     "Jim Mann, personne vivant avec la maladie d'Alzheimer depuis 2007, a témoigné que les directives anticipées d'aide médicale à mourir risquent de perpétuer la stigmatisation de la démence et que les perspectives de vie avec la démence sont souvent faussement négatives, tout en respectant le droit de chacun de faire ses propres choix."
+    ],
+    "pucesEn": [
+     "The RCMP, represented by Deputy Commissioner Bryan Larkin and Superintendent Mike Saghbini, supported Bill C-29 creating the Financial Crimes Agency, stating the agency is a necessary \"force multiplier\" to combat sophisticated and transnational financial crime. The RCMP currently has 150 to 200 financial crime investigators and will participate in establishing the new agency.",
+     "Arpan Khanna (Oxford, CPC) proposed a motion requiring the RCMP Commissioner to testify for at least one hour before clause-by-clause study of Bill C-29, citing his key role outlined in section 15 and union concerns about staffing and structure. The motion was adopted 6 to 5.",
+     "The Committee debated Khanna's motion concerning a five-meeting study of violent home invasions in Canada. Patricia Lattanzio's (Saint-Léonard—Saint-Michel, Lib.) amendment removing \"separately\" and \"each\" was adopted, then the modified motion was adopted 7 to 4.",
+     "Andrew Lawton (Elgin—St. Thomas—London-Sud, CPC) presented a motion requiring the Committee to receive documents promised by the RCMP before proceeding to clause-by-clause study of Bill C-29. This motion was defeated 6 to 5.",
+     "Jim Mann, a person living with Alzheimer's disease since 2007, testified that advance directive requests for medical assistance in dying risk perpetuating stigma around dementia and that life perspectives with dementia are often falsely negative, while respecting everyone's right to make their own choices."
+    ],
+    "votes": [
+     {
+      "objet": "Motion de Khanna exigeant le témoignage du commissaire de la GRC pendant au moins une heure avant l'étude article par article du projet de loi C-29",
+      "objetEn": "Khanna motion requiring RCMP Commissioner to testify for at least one hour before clause-by-clause study of Bill C-29",
+      "pour": 0,
+      "contre": 0,
+      "abstentions": 0,
+      "resultat": "adopte",
+      "appelNominal": false
+     },
+     {
+      "objet": "Motion dilatoire de Lattanzio pour ajourner le débat sur la motion de Khanna",
+      "objetEn": "Lattanzio dilatory motion to adjourn debate on Khanna motion",
+      "pour": 6,
+      "contre": 5,
+      "abstentions": 0,
+      "resultat": "adopte",
+      "appelNominal": false
+     },
+     {
+      "objet": "Motion de Lawton exigeant que le Comité reçoive les documents de la GRC avant l'étude article par article du projet de loi C-29",
+      "objetEn": "Lawton motion requiring Committee to receive RCMP documents before clause-by-clause study of Bill C-29",
+      "pour": 0,
+      "contre": 0,
+      "abstentions": 0,
+      "resultat": "rejete",
+      "appelNominal": false
+     },
+     {
+      "objet": "Amendement de Lattanzio à la motion sur les invasions de domicile, supprimant « séparément » et « chacun »",
+      "objetEn": "Lattanzio amendment to home invasion motion, removing \"separately\" and \"each\"",
+      "pour": 0,
+      "contre": 0,
+      "abstentions": 0,
+      "resultat": "adopte",
+      "appelNominal": false
+     },
+     {
+      "objet": "Motion de Khanna modifiée concernant une étude de cinq réunions sur les invasions de domicile violentes au Canada",
+      "objetEn": "Modified Khanna motion concerning five-meeting study of violent home invasions in Canada",
+      "pour": 7,
+      "contre": 4,
+      "abstentions": 0,
+      "resultat": "adopte",
+      "appelNominal": false
+     },
+     {
+      "objet": "Motion de Gladu pour ajourner le débat sur la motion de Khanna concernant les demandes d'information par écrit sur les demandes anticipées d'aide médicale à mourir",
+      "objetEn": "Gladu motion to adjourn debate on Khanna motion concerning written information requests on advance requests for medical assistance in dying",
+      "pour": 6,
+      "contre": 5,
+      "abstentions": 0,
+      "resultat": "adopte",
+      "appelNominal": false
+     }
+    ],
+    "aSuivre": "La deuxième heure a permis l'étude du projet de loi C-41. Le Comité poursuivra son examen du projet de loi C-41 lors de réunions ultérieures et examinera article par article le projet de loi C-29 après avoir reçu le témoignage du commissaire de la GRC.",
+    "aSuivreEn": "The second hour allowed for study of Bill C-41. The Committee will continue its examination of Bill C-41 at subsequent meetings and will examine Bill C-29 clause-by-clause after receiving testimony from the RCMP Commissioner."
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-21T17:00:46.321Z"
   },
   {
    "id": "TRAN-45-1-34",
@@ -319,7 +421,9 @@
    "session": "45-1",
    "reunion": 34,
    "heures": "11 h 32 - 13 h 45 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/TRAN/reunion-34/temoignages",
+   "mots": 17695,
+   "rejets": 1
   },
   {
    "id": "SECU-45-1-60",
@@ -459,7 +563,28 @@
    "heures": "16 h 04 - 19 h 19 (HNE)",
    "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/CHPC/reunion-57/temoignages",
    "mots": 33100,
-   "rejets": 1
+   "rejets": 0,
+   "resume": {
+    "puces": [
+     "L'hon. Marc Miller, ministre de l'Identité et de la Culture canadiennes, a présenté le projet de loi C-34 comme établissant trois obligations fondamentales: protéger les enfants, agir de manière responsable, et rendre inaccessibles les contenus pédopornographiques et les images intimes partagées sans consentement. L'âge minimum de 16 ans est essentiel pour des plateformes sûres dès leur conception.",
+     "L'hon. Gary Anandasangaree, ministre de la Sécurité publique, a souligné que les préjudices en ligne — exploitation sexuelle, radicalisation violente, cyberharcèlement — augmentent rapidement: sextorsion passée de 460 cas en 2020 à 3 000 en 2025; images explicites générées par l'IA augmentées de 570 % entre 2024 et 2025.",
+     "Rachael Thomas (Lethbridge, PCC) et Roman Baber (North York, PCC) ont critiqué l'absence de dispositions explicites sur les mesures de protection adaptées à l'âge dans le texte de loi, arguant que le projet de loi reporte les détails à la Commission sans préciser quels critères s'appliqueront.",
+     "Fares Al Soud (Mississauga-Centre, Lib.) a demandé aux ministres d'expliquer les différences de définition entre la haine du projet de loi C-34 et celle du Code criminel; Miller a répondu que la définition réglementaire vise à réduire l'exposition, non à criminaliser l'expression.",
+     "Andrew Lawton (Elgin—St. Thomas—London-Sud, PCC) a questionnné si l'article 81 permettrait à la Commission d'ordonner le retrait de contenus au-delà des deux catégories désignées; Miller a refusé de répondre par oui ou non, citant la complexité de la question."
+    ],
+    "pucesEn": [
+     "The Hon. Marc Miller, Minister of Canadian Heritage and Identity, presented Bill C-34 as establishing three fundamental obligations: protecting children, acting responsibly, and making child sexual abuse material and intimate images shared without consent inaccessible. A minimum age of 16 is essential for platforms designed with safety in mind.",
+     "The Hon. Gary Anandasangaree, Minister of Public Safety, stressed that online harms—sexual exploitation, violent radicalization, cyberbullying—are rising rapidly: sextortion reports increased from 460 cases in 2020 to 3,000 in 2025; sexually explicit images generated by AI rose 570 % between 2024 and 2025.",
+     "Rachael Thomas (Lethbridge, CPC) and Roman Baber (North York, CPC) criticized the absence of explicit provisions regarding age-appropriate protective measures in the bill's text, arguing that the bill defers details to the Commission without specifying which criteria will apply.",
+     "Fares Al Soud (Mississauga-Centre, Lib.) asked the ministers to explain differences between the definition of hate in Bill C-34 and the Criminal Code; Miller responded that the regulatory definition aims to reduce exposure, not criminalize expression.",
+     "Andrew Lawton (Elgin—St. Thomas—London-South, CPC) questioned whether section 81 would allow the Commission to order removal of content beyond the two designated categories; Miller refused to answer yes or no, citing the complexity of the question."
+    ],
+    "votes": [],
+    "aSuivre": "L'étude article par article du projet de loi C-34 reprendra à la prochaine séance du Comité.",
+    "aSuivreEn": "Article-by-article study of Bill C-34 will resume at the Committee's next meeting."
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-21T17:01:44.049Z"
   },
   {
    "id": "HUMA-45-1-59",
