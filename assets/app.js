@@ -1326,9 +1326,9 @@ const provinceNetwork = [
   { code: 'QC', name: 'DossierQuébec', url: 'https://dossierquebec.ca/', color: '#C9DEF2' },
   { code: 'NB', name: 'DossierNouveauBrunswick', url: 'https://dossiernbrunswick.ca/', color: 'linear-gradient(#D52B1E 0 50%,#FCD116 50% 100%)' },
   { code: 'NS', name: 'DossierNovaScotia', url: 'https://dossiernovascotia.ca/', color: '#1B449C' },
-  { code: 'PE', name: 'DossierPEI',    url: null, color: null },
+  { code: 'PE', name: 'DossierPEI', url: 'https://dossierpei.ca/', color: '#fff' },
   { code: 'NL', name: 'DossierNewfoundland', url: 'https://dossiernewfoundland.ca/', color: '#0E4FC1' },
-  { code: 'YT', name: 'DossierYukon', url: null, color: null },
+  { code: 'YT', name: 'DossierYukon', url: 'https://dossieryukon.ca/', color: '#fff' },
   { code: 'NT', name: 'DossierNWT', url: null, color: null },
   { code: 'NU', name: 'DossierNunavut', url: null, color: null }
 ];
