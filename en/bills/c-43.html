@@ -65,7 +65,7 @@
 try{ var t = JSON.parse(localStorage.getItem('dossiercanada:theme') || localStorage.getItem('dossierquebec:theme') || 'null');
      if(t === 'clair' || t === 'sombre') document.documentElement.setAttribute('data-theme', t); }catch(e){}
 </script>
-<link rel="stylesheet" href="/assets/app.css?v=80a48b1494">
+<link rel="stylesheet" href="/assets/app.css?v=212ffb48d6">
 <!-- Google Analytics (gtag.js) — il DÉPOSE DES COOKIES, donc il ne se charge
      QU'APRÈS un oui explicite (Loi 25). Tant que personne n'a répondu, ou si on
      a refusé, rien n'est chargé et aucun témoin n'est déposé. Le choix est
@@ -260,7 +260,7 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
     <div id="billsList"><!--ssr--><div class="ab-row open" id="abrow-pr-14368367">
     <div class="ab-head" onclick="toggleApercuBill('abrow-pr-14368367')">
       <span class="ab-num">C-43</span>
-      <span class="ab-title ab-enbref"><span class="enbref-tag">In short · </span>This budget bill would implement the November 5, 2026 budget, covering taxes, banks, environment, pensions and new federal agencies.<span class="titre-officiel-court"><b>Official title:</b> An Act to implement certain provisions of the budget tabled in Parliament on November 5, 2026</span></span>
+      <span class="ab-title ab-enbref"><span class="sur-titre-officiel"><b>Bill C-43</b> — An Act to implement certain provisions of the budget tabled in Parliament on November 5, 2026</span><span class="enbref-tag">In short · </span>This budget bill would implement the November 5, 2026 budget, covering taxes, banks, environment, pensions and new federal agencies.</span>
       
       <button type="button" class="ab-omni" onclick="event.stopPropagation(); setBillsOmnibusFilter(true)" title="Omnibus bill — 4 parts, 52 divisions: it changes several different acts. Click to show only omnibus bills">Omnibus · 4 parts</button>
       
@@ -273,7 +273,7 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
       <div class="head">
         <div>
           <div class="num">BILL C-43</div>
-          <h3><span class="enbref-tag">In short · </span>This budget bill would implement the November 5, 2026 budget, covering taxes, banks, environment, pensions and new federal agencies.<span class="titre-officiel-court"><b>Official title:</b> An Act to implement certain provisions of the budget tabled in Parliament on November 5, 2026</span></h3>
+          <h3><span class="sur-titre-officiel"><b>Bill C-43</b> — An Act to implement certain provisions of the budget tabled in Parliament on November 5, 2026</span><span class="enbref-tag">In short · </span>This budget bill would implement the November 5, 2026 budget, covering taxes, banks, environment, pensions and new federal agencies.</h3>
           <div class="last-activity">Last activity : <b>At consideration in committee in the House of Commons</b></div>
           <div class="meta">House Government Bill · Sponsor : Hon. François-Philippe Champagne</div>
         </div>
@@ -616,7 +616,7 @@ renderHeaderDate(/^\/en(\/|$)/.test(location.pathname)?'en':'fr');</script>
 <script defer src="/data/site-data.js"></script>
 <script type="module" src="/assets/debats.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script defer src="/assets/app.js?v=5b6a521f22"></script>
+<script defer src="/assets/app.js?v=a960472a1b"></script>
 <!-- Vercel Web Analytics — sans cookie, sans donnée personnelle (donc pas de
      bannière de consentement requise). Le script est servi automatiquement par
      Vercel quand Web Analytics est activé dans le tableau de bord du projet. -->

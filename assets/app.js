@@ -2869,8 +2869,8 @@ function lobbyingBlock(b, isEn){
 function titreEnBref(b, isEn){
   const L = o => (o && typeof o === 'object') ? (isEn ? (o.en ?? o.fr ?? '') : (o.fr ?? o.en ?? '')) : (o ?? '');
   if(!b.enBref) return L(b.title);
-  return `<span class="enbref-tag">${isEn ? 'In short' : 'En bref'} · </span>${L(b.enBref)}`
-    + `<span class="titre-officiel-court"><b>${isEn ? 'Official title:' : 'Titre officiel :'}</b> ${L(b.title)}</span>`;
+  return `<span class="sur-titre-officiel"><b>${isEn ? 'Bill' : 'Projet de loi'} ${b.num}</b> — ${L(b.title)}</span>`
+    + `<span class="enbref-tag">${isEn ? 'In short' : 'En bref'} · </span>${L(b.enBref)}`;
 }
 function billCard(b, ctx){
   ctx = ctx || 'full';
