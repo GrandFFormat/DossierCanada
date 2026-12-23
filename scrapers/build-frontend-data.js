@@ -371,6 +371,7 @@ function main() {
     num: b.num,
     chamber: b.chamber,
     title: b.title,
+    ...(b.shortTitle ? { shortTitle: b.shortTitle } : {}), // titre abrégé, pour les partages
     ...(enBref[b.id] ? { enBref: { fr: enBref[b.id].fr, en: enBref[b.id].en } } : {}),
     type: b.type,
     sponsor: b.sponsor,

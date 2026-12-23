@@ -1408,7 +1408,8 @@ function shareChallenge(billId, count, platform, evt){
   const isEn = currentLang === 'en';
   const b = bills.find(x => x.id === Number(billId));
   const num = b ? b.num : '';
-  const title = b ? (isEn ? (b.title.en ?? b.title.fr) : (b.title.fr ?? b.title.en)) : '';
+  const t = b ? (b.shortTitle || b.title) : null; // titre abrégé quand il existe
+  const title = t ? (isEn ? (t.en ?? t.fr) : (t.fr ?? t.en)) : '';
   const n = Number(count).toLocaleString(isEn ? 'en-CA' : 'fr-CA');
   const url = SITE_ORIGIN + (currentLang === 'en' ? '/en' : '/');
   const text = isEn
@@ -3612,7 +3613,7 @@ function shareBill(billId, platform, evt){
   const b = bills.find(x => x.id === Number(billId));
   if(!b) return;
   const L = o => (o && typeof o === 'object') ? (isEn ? (o.en ?? o.fr ?? '') : (o.fr ?? o.en ?? '')) : (o ?? '');
-  const title = L(b.title);
+  const title = L(b.shortTitle) || L(b.title); // titre abrégé quand il existe
   const url = `${SITE_ORIGIN}${billPathFor(b.num, currentLang)}`;
   const text = isEn
     ? `Bill ${b.num} — ${title}`
