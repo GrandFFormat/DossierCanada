@@ -21,6 +21,13 @@ const jsonLd = (obj) => JSON.stringify(obj, null, 2).replace(/</g, '\\u003c');
 
 const bills = readBills();
 const billTexts = existsSync('data/bill-texts.json') ? JSON.parse(readFileSync('data/bill-texts.json', 'utf8')) : {};
+// Titres abrégés : absents des données du navigateur, lus dans data/bills.json.
+const SHORT = (() => {
+  try {
+    const d = JSON.parse(readFileSync('data/bills.json', 'utf8'));
+    return new Map((d.bills || d).filter((x) => x.shortTitle).map((x) => [x.num, x.shortTitle]));
+  } catch { return new Map(); }
+})();
 const pick = (o, lang) => (o && typeof o === 'object' ? (lang === 'en' ? o.en || o.fr : o.fr || o.en) : o) || '';
 
 // Description : les premières phrases du résumé en clair, sinon le sommaire
@@ -40,7 +47,9 @@ function description(b, lang) {
 
 function headBlock(b, lang, NL) {
   const en = lang === 'en';
-  const titre = pick(b.title, lang) || b.num;
+  // Le titre abrégé (« Loi sur l'unité de l'économie canadienne ») quand il existe :
+  // c'est lui qu'on voit quand on partage le lien, pas le long titre officiel.
+  const titre = pick(SHORT.get(b.num), lang) || pick(b.title, lang) || b.num;
   const url = abs(billPathFor(b.num, lang));
   const desc = description(b, lang);
   // Un titre de projet peut faire 150 caractères ; Google en garde une soixantaine.
