@@ -34,14 +34,15 @@ const pick = (o, lang) => (o && typeof o === 'object' ? (lang === 'en' ? o.en ||
 // officiel, sinon le titre. ~155 caractères, coupés sur un mot.
 function description(b, lang) {
   const t = billTexts[b.id] || {};
-  const texte = (pick(t.ai, lang) || pick(t.s, lang) || '').replace(/^[-•]\s*/gm, '').replace(/\s+/g, ' ').trim();
+  // Le « En bref » d'abord : c'est la phrase qu'on veut voir sous le lien partagé.
+  const texte = (pick(b.enBref, lang) || pick(t.ai, lang) || pick(t.s, lang) || '').replace(/^[-•]\s*/gm, '').replace(/\s+/g, ' ').trim();
   const base = texte || pick(b.title, lang);
   if (!base) {
     return lang === 'en'
       ? `${b.num}: what this federal bill changes, in plain language — stage, sponsor, votes and declared lobbying.`
       : `${b.num} : ce que ce projet de loi fédéral change, en langage clair — étape, parrain, votes et lobbying déclaré.`;
   }
-  const court = base.length <= 155 ? base : base.slice(0, 152).replace(/\s+\S*$/, '') + '…';
+  const court = base.length <= 180 ? base : base.slice(0, 177).replace(/\s+\S*$/, '') + '…';
   return `${b.num} — ${court}`;
 }
 
