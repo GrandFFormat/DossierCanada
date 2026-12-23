@@ -1582,7 +1582,10 @@ html header.top .cross-border{ opacity:.75; }
 .createur-lien a:hover{text-decoration-thickness:2px;}
 
 /* « En bref » (19 déc. 2026, repris de DossierQuébec) : le titre officiel en petit, puis la phrase claire (23 déc. 2026). */
-.enbref-tag{font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:.04em; background:var(--yellow); color:#131313; padding:1px 6px; margin-right:3px;}
+/* L'étiquette, en bleu, comme sur DossierQuébec (Martin, 23 déc. 2026). */
+.enbref-tag{font-family:'Archivo Black','Archivo',sans-serif; font-size:11.5px; font-weight:400; text-transform:uppercase; letter-spacing:.04em; color:#0E4FC1;}
+:root[data-theme="sombre"] .enbref-tag{color:#7BA9FF;}
+:root[data-theme="sombre"] .ab-head:hover .enbref-tag{color:#0E4FC1;}
 .sur-titre-officiel{display:-webkit-box; -webkit-line-clamp:4; -webkit-box-orient:vertical; overflow:hidden; margin-bottom:4px; font-size:12.5px; font-weight:400; line-height:1.4; color:var(--slate); text-transform:none;}
 .ab-head:hover .sur-titre-officiel{color:inherit;}
 .sur-titre-officiel b{font-weight:800;}
