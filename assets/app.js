@@ -1329,7 +1329,7 @@ const provinceNetwork = [
   { code: 'PE', name: 'DossierPEI', url: 'https://dossierpei.ca/', color: '#fff' },
   { code: 'NL', name: 'DossierNewfoundland', url: 'https://dossiernewfoundland.ca/', color: '#0E4FC1' },
   { code: 'YT', name: 'DossierYukon', url: 'https://dossieryukon.ca/', color: '#fff' },
-  { code: 'NT', name: 'DossierNWT', url: null, color: null },
+  { code: 'NT', name: 'DossierNWT', url: 'https://dossiernwt.ca/', color: '#fff' },
   { code: 'NU', name: 'DossierNunavut', url: null, color: null }
 ];
 function renderTicker(){
