@@ -1,6 +1,6 @@
 {
   "source": "https://www.ourcommons.ca/petitions/",
-  "scrapedAt": "2026-12-23T15:21:34.234Z",
+  "scrapedAt": "2026-12-24T15:14:33.486Z",
   "count": 20,
   "petitions": [
     {
@@ -18,31 +18,10 @@
         "fr": "Ouverte pour signature jusqu'au 18 mars 2027 à 12 h 47 (HAE)"
       },
       "sponsor": "Burton Bailey",
-      "signatures": 2703,
+      "signatures": 2845,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8093",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8093"
-      }
-    },
-    {
-      "code": "e-8061",
-      "topic": {
-        "en": "Animals",
-        "fr": "Animaux"
-      },
-      "keywords": {
-        "en": "Advisory bodies Criminal Code Cruelty to animals Sentencing",
-        "fr": "Code criminel Cruauté envers les animaux Organismes consultatifs Sentences pénales"
-      },
-      "status": {
-        "en": "Open for signature until April 9, 2027, at 1:07 p.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 9 avril 2027 à 13 h 07 (HAE)"
-      },
-      "sponsor": "Chris Bittle",
-      "signatures": 1723,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8061",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8061"
       }
     },
     {
@@ -60,10 +39,31 @@
         "fr": "Ouverte pour signature jusqu'au 17 avril 2027 à 15 h 17 (HAE)"
       },
       "sponsor": "Don Davies",
-      "signatures": 1697,
+      "signatures": 1754,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8082",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8082"
+      }
+    },
+    {
+      "code": "e-8061",
+      "topic": {
+        "en": "Animals",
+        "fr": "Animaux"
+      },
+      "keywords": {
+        "en": "Advisory bodies Criminal Code Cruelty to animals Sentencing",
+        "fr": "Code criminel Cruauté envers les animaux Organismes consultatifs Sentences pénales"
+      },
+      "status": {
+        "en": "Open for signature until April 9, 2027, at 1:07 p.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 9 avril 2027 à 13 h 07 (HAE)"
+      },
+      "sponsor": "Chris Bittle",
+      "signatures": 1740,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8061",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8061"
       }
     },
     {
@@ -81,31 +81,31 @@
         "fr": "Ouverte pour signature jusqu'au 16 février 2027 à 10 h 40 (HAE)"
       },
       "sponsor": "Roman Baber",
-      "signatures": 1392,
+      "signatures": 1492,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8092",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8092"
       }
     },
     {
-      "code": "e-8035",
+      "code": "e-8088",
       "topic": {
-        "en": "Consumer protection",
-        "fr": "Protection des consommateurs"
+        "en": "Foreign affairs",
+        "fr": "Affaires étrangères"
       },
       "keywords": {
-        "en": "Consumer price Consumers and consumer protection Electronic products Retail trade",
-        "fr": "Commerce de détail Consommateurs et protection des consommateurs Prix à la consommation Produits électroniques"
+        "en": "International affairs and defence Ukraine",
+        "fr": "Défense et affaires internationales Ukraine"
       },
       "status": {
-        "en": "Open for signature until April 16, 2027, at 9:30 a.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 9 h 30 (HAE)"
+        "en": "Open for signature until March 22, 2027, at 11:48 a.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 22 mars 2027 à 11 h 48 (HAE)"
       },
-      "sponsor": "John-Paul Danko",
-      "signatures": 899,
+      "sponsor": "Yvan Baker",
+      "signatures": 1047,
       "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8035",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8035"
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8088",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8088"
       }
     },
     {
@@ -123,10 +123,31 @@
         "fr": "Ouverte pour signature jusqu'au 9 janvier 2027 à 13 h 09 (HAE)"
       },
       "sponsor": "Marie-Hélène Gaudreau",
-      "signatures": 834,
+      "signatures": 921,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8015",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8015"
+      }
+    },
+    {
+      "code": "e-8035",
+      "topic": {
+        "en": "Consumer protection",
+        "fr": "Protection des consommateurs"
+      },
+      "keywords": {
+        "en": "Consumer price Consumers and consumer protection Electronic products Retail trade",
+        "fr": "Commerce de détail Consommateurs et protection des consommateurs Prix à la consommation Produits électroniques"
+      },
+      "status": {
+        "en": "Open for signature until April 16, 2027, at 9:30 a.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 9 h 30 (HAE)"
+      },
+      "sponsor": "John-Paul Danko",
+      "signatures": 906,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8035",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8035"
       }
     },
     {
@@ -144,7 +165,7 @@
         "fr": "Ouverte pour signature jusqu'au 9 avril 2027 à 13 h 12 (HAE)"
       },
       "sponsor": "Elizabeth May",
-      "signatures": 799,
+      "signatures": 849,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8067",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8067"
@@ -165,7 +186,7 @@
         "fr": "Ouverte pour signature jusqu'au 7 avril 2027 à 15 h 03 (HAE)"
       },
       "sponsor": "Dean Allison",
-      "signatures": 441,
+      "signatures": 447,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8053",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8053"
@@ -186,31 +207,10 @@
         "fr": "Ouverte pour signature jusqu'au 16 mars 2027 à 16 h 28 (HAE)"
       },
       "sponsor": "Melissa Lantsman",
-      "signatures": 400,
+      "signatures": 408,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8034",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8034"
-      }
-    },
-    {
-      "code": "e-8088",
-      "topic": {
-        "en": "Foreign affairs",
-        "fr": "Affaires étrangères"
-      },
-      "keywords": {
-        "en": "International affairs and defence Ukraine",
-        "fr": "Défense et affaires internationales Ukraine"
-      },
-      "status": {
-        "en": "Open for signature until March 22, 2027, at 11:48 a.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 22 mars 2027 à 11 h 48 (HAE)"
-      },
-      "sponsor": "Yvan Baker",
-      "signatures": 260,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8088",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8088"
       }
     },
     {
@@ -228,10 +228,31 @@
         "fr": "Ouverte pour signature jusqu'au 17 avril 2027 à 10 h 34 (HAE)"
       },
       "sponsor": "Bruce Fanjoy",
-      "signatures": 159,
+      "signatures": 181,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8091",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8091"
+      }
+    },
+    {
+      "code": "e-8038",
+      "topic": {
+        "en": "Public safety",
+        "fr": "Sécurité publique"
+      },
+      "keywords": {
+        "en": "Firearms permits Security guards",
+        "fr": "Agents de sécurité Permis d'armes à feu"
+      },
+      "status": {
+        "en": "Open for signature until April 16, 2027, at 11:33 a.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 11 h 33 (HAE)"
+      },
+      "sponsor": "Melissa Lantsman",
+      "signatures": 89,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8038",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8038"
       }
     },
     {
@@ -256,27 +277,6 @@
       }
     },
     {
-      "code": "e-8038",
-      "topic": {
-        "en": "Public safety",
-        "fr": "Sécurité publique"
-      },
-      "keywords": {
-        "en": "Firearms permits Security guards",
-        "fr": "Agents de sécurité Permis d'armes à feu"
-      },
-      "status": {
-        "en": "Open for signature until April 16, 2027, at 11:33 a.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 11 h 33 (HAE)"
-      },
-      "sponsor": "Melissa Lantsman",
-      "signatures": 82,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8038",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8038"
-      }
-    },
-    {
       "code": "e-8080",
       "topic": {
         "en": "Citizenship and immigration",
@@ -291,7 +291,7 @@
         "fr": "Ouverte pour signature jusqu'au 18 mars 2027 à 10 h 05 (HAE)"
       },
       "sponsor": "Jenny Kwan",
-      "signatures": 64,
+      "signatures": 68,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8080",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8080"
@@ -312,7 +312,7 @@
         "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 11 h 39 (HAE)"
       },
       "sponsor": "Lianne Rood",
-      "signatures": 60,
+      "signatures": 67,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8060",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8060"
@@ -333,7 +333,7 @@
         "fr": "Ouverte pour signature jusqu'au 7 avril 2027 à 15 h 16 (HAE)"
       },
       "sponsor": "Jean-Yves Duclos",
-      "signatures": 53,
+      "signatures": 54,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7821",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7821"
@@ -354,7 +354,7 @@
         "fr": "Ouverte pour signature jusqu'au 16 février 2027 à 10 h 31 (HAE)"
       },
       "sponsor": "Leah Gazan",
-      "signatures": 28,
+      "signatures": 30,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8086",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8086"
@@ -375,7 +375,7 @@
         "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 11 h 41 (HAE)"
       },
       "sponsor": "Alex Ruff",
-      "signatures": 24,
+      "signatures": 26,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8078",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8078"
@@ -396,7 +396,7 @@
         "fr": "Ouverte pour signature jusqu'au 21 avril 2027 à 13 h 43 (HAE)"
       },
       "sponsor": "Gord Johns",
-      "signatures": 17,
+      "signatures": 20,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7963",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7963"
@@ -417,7 +417,7 @@
         "fr": "Ouverte pour signature jusqu'au 18 mars 2027 à 12 h 54 (HAE)"
       },
       "sponsor": "Amarjeet Gill",
-      "signatures": 16,
+      "signatures": 17,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7962",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7962"
