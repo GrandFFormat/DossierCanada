@@ -1330,7 +1330,7 @@ const provinceNetwork = [
   { code: 'NL', name: 'DossierNewfoundland', url: 'https://dossiernewfoundland.ca/', color: '#0E4FC1' },
   { code: 'YT', name: 'DossierYukon', url: 'https://dossieryukon.ca/', color: '#fff' },
   { code: 'NWT', name: 'DossierNWT', url: 'https://dossiernwt.ca/', color: '#fff' },
-  { code: 'NU', name: 'DossierNunavut', url: null, color: null }
+  { code: 'NU', name: 'DossierNunavut', url: 'https://dossiernunavut.ca/', color: '#fff' }
 ];
 function renderTicker(){
   const el = document.getElementById('tickerTrack');
