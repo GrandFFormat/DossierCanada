@@ -1,6 +1,6 @@
 {
   "source": "https://www.ourcommons.ca/petitions/",
-  "scrapedAt": "2026-12-24T15:14:33.486Z",
+  "scrapedAt": "2026-12-25T15:21:32.374Z",
   "count": 20,
   "petitions": [
     {
@@ -18,7 +18,7 @@
         "fr": "Ouverte pour signature jusqu'au 18 mars 2027 à 12 h 47 (HAE)"
       },
       "sponsor": "Burton Bailey",
-      "signatures": 2845,
+      "signatures": 2942,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8093",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8093"
@@ -39,7 +39,7 @@
         "fr": "Ouverte pour signature jusqu'au 17 avril 2027 à 15 h 17 (HAE)"
       },
       "sponsor": "Don Davies",
-      "signatures": 1754,
+      "signatures": 1781,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8082",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8082"
@@ -60,31 +60,10 @@
         "fr": "Ouverte pour signature jusqu'au 9 avril 2027 à 13 h 07 (HAE)"
       },
       "sponsor": "Chris Bittle",
-      "signatures": 1740,
+      "signatures": 1768,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8061",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8061"
-      }
-    },
-    {
-      "code": "e-8092",
-      "topic": {
-        "en": "Parliament and politics",
-        "fr": "Parlement et politique"
-      },
-      "keywords": {
-        "en": "Arbour, Louise Governor General Political behaviour",
-        "fr": "Arbour, Louise Comportement politique Gouverneur général"
-      },
-      "status": {
-        "en": "Open for signature until February 16, 2027, at 10:40 a.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 16 février 2027 à 10 h 40 (HAE)"
-      },
-      "sponsor": "Roman Baber",
-      "signatures": 1492,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8092",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8092"
       }
     },
     {
@@ -102,10 +81,31 @@
         "fr": "Ouverte pour signature jusqu'au 22 mars 2027 à 11 h 48 (HAE)"
       },
       "sponsor": "Yvan Baker",
-      "signatures": 1047,
+      "signatures": 1659,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8088",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8088"
+      }
+    },
+    {
+      "code": "e-8092",
+      "topic": {
+        "en": "Parliament and politics",
+        "fr": "Parlement et politique"
+      },
+      "keywords": {
+        "en": "Arbour, Louise Governor General Political behaviour",
+        "fr": "Arbour, Louise Comportement politique Gouverneur général"
+      },
+      "status": {
+        "en": "Open for signature until February 16, 2027, at 10:40 a.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 16 février 2027 à 10 h 40 (HAE)"
+      },
+      "sponsor": "Roman Baber",
+      "signatures": 1534,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8092",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8092"
       }
     },
     {
@@ -123,7 +123,7 @@
         "fr": "Ouverte pour signature jusqu'au 9 janvier 2027 à 13 h 09 (HAE)"
       },
       "sponsor": "Marie-Hélène Gaudreau",
-      "signatures": 921,
+      "signatures": 947,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8015",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8015"
@@ -144,7 +144,7 @@
         "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 9 h 30 (HAE)"
       },
       "sponsor": "John-Paul Danko",
-      "signatures": 906,
+      "signatures": 908,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8035",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8035"
@@ -165,7 +165,7 @@
         "fr": "Ouverte pour signature jusqu'au 9 avril 2027 à 13 h 12 (HAE)"
       },
       "sponsor": "Elizabeth May",
-      "signatures": 849,
+      "signatures": 881,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8067",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8067"
@@ -186,7 +186,7 @@
         "fr": "Ouverte pour signature jusqu'au 7 avril 2027 à 15 h 03 (HAE)"
       },
       "sponsor": "Dean Allison",
-      "signatures": 447,
+      "signatures": 453,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8053",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8053"
@@ -207,7 +207,7 @@
         "fr": "Ouverte pour signature jusqu'au 16 mars 2027 à 16 h 28 (HAE)"
       },
       "sponsor": "Melissa Lantsman",
-      "signatures": 408,
+      "signatures": 412,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8034",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8034"
@@ -228,7 +228,7 @@
         "fr": "Ouverte pour signature jusqu'au 17 avril 2027 à 10 h 34 (HAE)"
       },
       "sponsor": "Bruce Fanjoy",
-      "signatures": 181,
+      "signatures": 186,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8091",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8091"
@@ -249,7 +249,7 @@
         "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 11 h 33 (HAE)"
       },
       "sponsor": "Melissa Lantsman",
-      "signatures": 89,
+      "signatures": 90,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8038",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8038"
@@ -270,7 +270,7 @@
         "fr": "Ouverte pour signature jusqu'au 15 avril 2027 à 10 h 56 (HAE)"
       },
       "sponsor": "Cheryl Gallant",
-      "signatures": 88,
+      "signatures": 89,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7975",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7975"
@@ -291,7 +291,7 @@
         "fr": "Ouverte pour signature jusqu'au 18 mars 2027 à 10 h 05 (HAE)"
       },
       "sponsor": "Jenny Kwan",
-      "signatures": 68,
+      "signatures": 71,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8080",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8080"
@@ -312,7 +312,7 @@
         "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 11 h 39 (HAE)"
       },
       "sponsor": "Lianne Rood",
-      "signatures": 67,
+      "signatures": 68,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8060",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8060"
@@ -333,7 +333,7 @@
         "fr": "Ouverte pour signature jusqu'au 7 avril 2027 à 15 h 16 (HAE)"
       },
       "sponsor": "Jean-Yves Duclos",
-      "signatures": 54,
+      "signatures": 55,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7821",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7821"
@@ -354,7 +354,7 @@
         "fr": "Ouverte pour signature jusqu'au 16 février 2027 à 10 h 31 (HAE)"
       },
       "sponsor": "Leah Gazan",
-      "signatures": 30,
+      "signatures": 31,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8086",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8086"
@@ -375,7 +375,7 @@
         "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 11 h 41 (HAE)"
       },
       "sponsor": "Alex Ruff",
-      "signatures": 26,
+      "signatures": 27,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8078",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8078"
@@ -396,7 +396,7 @@
         "fr": "Ouverte pour signature jusqu'au 21 avril 2027 à 13 h 43 (HAE)"
       },
       "sponsor": "Gord Johns",
-      "signatures": 20,
+      "signatures": 24,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7963",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7963"
