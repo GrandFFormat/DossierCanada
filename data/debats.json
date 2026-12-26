@@ -1,17 +1,17 @@
 {
- "generatedAt": "2026-12-22T17:00:52.890Z",
+ "generatedAt": "2026-12-26T17:01:25.261Z",
  "source": "https://www.ourcommons.ca/Committees/fr/Meetings",
  "modele": "claude-haiku-4-5",
  "dernierPassage": {
-  "appels": 2,
-  "entree": 67336,
-  "sortie": 2247,
-  "coutUSD": 0.0786
+  "appels": 5,
+  "entree": 182111,
+  "sortie": 4918,
+  "coutUSD": 0.2067
  },
  "joursLus": {
   "2026-11-25": "2026-12-13",
   "2026-11-24": "2026-12-13",
-  "2026-11-23": "2026-12-22",
+  "2026-11-23": "2026-12-26",
   "2026-11-20": "2026-12-22",
   "2026-11-19": "2026-12-06",
   "2026-11-18": "2026-12-02",
@@ -41,17 +41,21 @@
   "2026-12-04": "2026-12-21",
   "2026-12-03": "2026-12-22",
   "2026-12-02": "2026-12-21",
-  "2026-12-07": "2026-12-22",
+  "2026-12-07": "2026-12-26",
   "2026-12-11": "2026-12-21",
   "2026-12-10": "2026-12-21",
-  "2026-12-09": "2026-12-18",
-  "2026-12-08": "2026-12-22",
+  "2026-12-09": "2026-12-26",
+  "2026-12-08": "2026-12-26",
   "2026-12-14": "2026-12-22",
-  "2026-12-17": "2026-12-18",
-  "2026-12-16": "2026-12-18",
-  "2026-12-15": "2026-12-18",
+  "2026-12-17": "2026-12-26",
+  "2026-12-16": "2026-12-26",
+  "2026-12-15": "2026-12-26",
   "2026-12-18": "2026-12-21",
-  "2026-12-21": "2026-12-22"
+  "2026-12-21": "2026-12-22",
+  "2026-12-25": "2026-12-26",
+  "2026-12-24": "2026-12-26",
+  "2026-12-23": "2026-12-26",
+  "2026-12-22": "2026-12-26"
  },
  "seances": [
   {
@@ -107,7 +111,30 @@
    "session": "45-1",
    "reunion": 59,
    "heures": "15 h 40 - 19 h 36 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/CHPC/reunion-59/temoignages",
+   "mots": 33505,
+   "resume": {
+    "puces": [
+     "Philippe Dufresne (commissaire à la protection de la vie privée) a recommandé quatre changements au projet de loi C-34 : intégrer des mesures du projet de loi S-209 sur le contrôle d'âge, modifier la définition du contenu intime non consensuel, exiger des plans de sécurité pour le contenu intime, et évaluer les risques du contenu synthétique.",
+     "Darren Laur (enquêteur en ligne, The White Hatter) s'oppose à la limite d'âge de 16 ans, affirmant que les jeunes migrent vers d'autres plateformes. Il recommande plutôt de renforcer les protections de conception et de permettre une exception parentale.",
+     "Cécile Rousseau (pédopsychiatre, université) a rapporté que 25 % des jeunes glorifient la violence et 20 % embrassent le masculinisme, mais que ces attitudes évoluent. Elle a noté que 80 % des consultations en santé mentale chez les jeunes incluent la cyberdépendance.",
+     "John Pane (Electronic Frontiers Australia) s'oppose à la limite d'âge australienne, l'appelant inefficace et préjudiciable aux groupes vulnérables. Il recommande plutôt une obligation rigoureuse de diligence numérique et la protection de la vie privée par défaut.",
+     "Julie Inman Grant (commissaire à la sécurité en ligne, Australie) a témoigné que l'Australie en est à sa quatrième vague de réforme, intégrant la sécurité dès la conception et reconnaissant que retarder l'accès des enfants offre du répit pendant leur développement."
+    ],
+    "pucesEn": [
+     "Philippe Dufresne (Privacy Commissioner) recommended four changes to Bill C-34: incorporate Bill S-209 age verification measures, modify the nonconsensual intimate content definition, require digital safety plans for intimate content, and assess risks from synthetic content.",
+     "Darren Laur (online investigator, The White Hatter) opposes the 16-year-old age limit, arguing youth migrate to other platforms. He recommends strengthening design protections and allowing parental override instead.",
+     "Cécile Rousseau (child psychiatrist, university) reported 25% of youth glorify violence and 20% embrace masculinism, but these attitudes shift over time. She noted 80% of youth mental health consultations involve internet dependency.",
+     "John Pane (Electronic Frontiers Australia) opposes the Australian age limit, calling it ineffective and harmful to vulnerable groups. He recommends robust digital duty of care and privacy by design instead.",
+     "Julie Inman Grant (eSafety Commissioner, Australia) testified Australia is in its fourth wave of reform, embedding safety by design and recognizing that delaying child access provides reprieve during development."
+    ],
+    "votes": [],
+    "aSuivre": "La prochaine réunion aura lieu en janvier 2027, probablement le 25 janvier, avec d'autres témoins. L'étude article par article commencera à la prochaine séance. La date limite pour recevoir les mémoires est fixée au 11 janvier 2027.",
+    "aSuivreEn": "The next meeting will be held in January 2027, likely on January 25, with additional witnesses. Article-by-article study will begin at the next session. The deadline for submitting briefs is set for January 11, 2027."
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-26T17:00:58.335Z",
+   "rejets": 0
   },
   {
    "id": "FINA-45-1-65",
@@ -127,7 +154,30 @@
    "session": "45-1",
    "reunion": 65,
    "heures": "11 h 04 - 13 h 03 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/FINA/reunion-65/temoignages",
+   "mots": 13278,
+   "resume": {
+    "puces": [
+     "Le ministre des Finances François-Philippe Champagne a présenté le projet de loi C-42 visant à soutenir l'abordabilité du logement et des besoins essentiels. L'allocation pour l'épicerie et les besoins essentiels offre une augmentation ponctuelle de 50 % versée trimestriellement en 2026-2027, bénéficiant à 12 millions de Canadiens et sortant 120 000 personnes de la pauvreté.",
+     "Le gouvernement prolonge de deux ans l'interdiction d'achat de propriétés résidentielles existantes par des étrangers jusqu'au 1er janvier 2029, tout en exemptant les nouveaux logements pour encourager les investissements directs étrangers dans la construction, selon le modèle australien.",
+     "Jasraj Hallan (Calgary-Est, PCC) a critiqué l'absence d'objectif chiffré de nouveaux logements et soulevé que le gouvernement n'a pas tenu sa promesse de 500 000 logements annuels, ni réduit les prix à l'épicerie malgré les rencontres avec les PDG.",
+     "Danielle Martin (University—Rosedale, Lib.) a demandé pourquoi le supplément est ponctuel plutôt que permanent et trimestriel plutôt que mensuel. Champagne a expliqué que le supplément était nécessaire avant les Fêtes et que l'augmentation de 25 % sur cinq ans offrait une certitude à long terme.",
+     "Jean-Denis Garon (Mirabel, BQ) a demandé des études sur l'impact de la mesure sur les prix et soulevé des préoccupations quant aux risques que les investisseurs étrangers cachent du capital provenant de certains pays pour acheter des terrains de développement."
+    ],
+    "pucesEn": [
+     "Finance Minister François-Philippe Champagne presented Bill C-42 aimed at supporting housing and essential needs affordability. The grocery and essential needs allocation provides a one-time 50% increase paid quarterly in 2026-2027, benefiting 12 million Canadians and lifting 120,000 people out of poverty.",
+     "The government extends by two years the ban on purchase of existing residential properties by foreigners until January 1, 2029, while exempting new homes to encourage direct foreign investment in construction, following the Australian model.",
+     "Jasraj Hallan (Calgary East, CPC) criticized the lack of numerical target for new homes and noted the government did not meet its promise of 500,000 homes annually, nor reduced grocery prices despite meetings with grocery CEOs.",
+     "Danielle Martin (University—Rosedale, Lib.) asked why the supplement is one-time rather than permanent and quarterly rather than monthly. Champagne explained the supplement was needed before holidays and that the 25% increase over five years provided long-term certainty.",
+     "Jean-Denis Garon (Mirabel, BQ) requested studies on the measure's impact on prices and raised concerns about risks of foreign investors hiding capital from certain countries to purchase development land."
+    ],
+    "votes": [],
+    "aSuivre": "L'examen du projet de loi C-42 article par article reprendra à la prochaine réunion du Comité.",
+    "aSuivreEn": "Article-by-article examination of Bill C-42 will resume at the next meeting of the Committee."
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-26T17:00:46.245Z",
+   "rejets": 0
   },
   {
    "id": "HUMA-45-1-61",
@@ -144,7 +194,40 @@
    "session": "45-1",
    "reunion": 61,
    "heures": "11 h 01 - 13 h 43 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/HUMA/reunion-61/temoignages",
+   "mots": 20479,
+   "resume": {
+    "puces": [
+     "Adrienne Montani (First Call Child and Youth Advocacy Society) demande l'adoption rapide du projet de loi S-209 pour interdire l'accès des enfants à la pornographie commerciale en ligne, arguant que les preuves des torts sont abondantes et que d'autres pays ont agi.",
+     "Kathryn Ann Hill et Matthew Johnson (HabiloMédias) témoignent que bien que l'éducation soit essentielle, l'accès à la pornographie en ligne débute jeune et souvent accidentellement; ils demandent une exemption pour le contenu éducatif de qualité en santé sexuelle et l'ajout de ressources d'éducation aux médias.",
+     "Montani affirme que la vérification de l'âge fonctionne ailleurs (25 États américains, Australie, Angleterre); elle demande un renforcement de S-209 en resserrant la disposition sur l'exemption pour les organisations sans vocation commerciale.",
+     "Hill et Johnson soulignent que les jeunes souhaitent une éducation sexuelle complète avant d'être exposés à la pornographie et que la responsabilité incombe à tous : gouvernement, plateformes, parents et éducateurs.",
+     "Plusieurs députés (Kramp-Neuman, Villeneuve, Larouche, Genuis) posent des questions sur les effets de la pornographie sur le développement des enfants, l'efficacité des mesures techniques et le rôle complémentaire de l'éducation aux médias."
+    ],
+    "pucesEn": [
+     "Adrienne Montani (First Call Child and Youth Advocacy Society) calls for rapid passage of Bill S-209 to ban children's access to commercial online pornography, arguing that evidence of harms is abundant and other countries have acted.",
+     "Kathryn Ann Hill and Matthew Johnson (MediaSmarts) testify that while education is essential, online pornography exposure starts young and is often accidental; they request an exemption for quality sexual health educational content and addition of digital literacy education resources.",
+     "Montani states age verification works elsewhere (25 US states, Australia, England); she asks for S-209 strengthening by tightening the non-commercial organization exemption provision.",
+     "Hill and Johnson emphasize young people want comprehensive sex education before pornography exposure and responsibility belongs to all: government, platforms, parents and educators.",
+     "Multiple MPs (Kramp-Neuman, Villeneuve, Larouche, Genuis) ask questions about pornography effects on child development, technical measure effectiveness and complementary role of media literacy education."
+    ],
+    "votes": [
+     {
+      "objet": "Motion de Mme Falk pour reprendre le débat sur la question de privilège concernant les déclarations d'Aylo au Comité",
+      "objetEn": "Ms. Falk's motion to resume debate on the question of privilege regarding Aylo's statements to the Committee",
+      "pour": 5,
+      "contre": 6,
+      "abstentions": 0,
+      "resultat": "rejete",
+      "appelNominal": false
+     }
+    ],
+    "aSuivre": "L'étude du projet de loi S-209, article par article, reprend à la prochaine réunion du Comité.",
+    "aSuivreEn": "The article-by-article study of Bill S-209 resumes at the Committee's next meeting."
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-26T17:00:35.486Z",
+   "rejets": 0
   },
   {
    "id": "INAN-45-1-52",
@@ -199,7 +282,30 @@
    "session": "45-1",
    "reunion": 35,
    "heures": "15 h 59 - 17 h 44 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/TRAN/reunion-35/temoignages",
+   "mots": 15573,
+   "resume": {
+    "puces": [
+     "L'honorable Steven MacKinnon, ministre des Transports, a présenté le projet de loi C-28 sur les lancements spatiaux canadiens, soulignant que le Canada est le seul pays du G7 sans capacités souveraines de lancement. Le ministre a demandé l'adoption rapide du projet de loi pour créer des emplois et renforcer la souveraineté, citant l'exemple du Royaume-Uni où l'industrie spatiale vaut 35 milliards de dollars.",
+     "Les députés conservateurs Dan Albas et Kurt Holman ont soulevé des préoccupations quant aux lacunes du projet de loi, notamment l'absence de pouvoirs explicites du Bureau de la sécurité des transports pour enquêter sur les lancements et l'insuffisance des dispositions sur la sécurité nationale. Albas a demandé des amendements plutôt que de s'en remettre au processus réglementaire.",
+     "Les députés libéraux Stéphane Lauzon et Angelo Iacono ont questionné les débouchés économiques pour les entreprises québécoises et comment le cadre réglementaire permettrait au Canada de passer du développement à la fabrication et aux lancements commerciaux depuis le sol canadien.",
+     "Sébastien Lemire du Bloc québécois a interrogé le ministre sur la consultation des experts, la coordination entre ministères, et pourquoi on privilégie un cadre réglementaire plutôt qu'une loi-cadre complète, citant les traités internationaux non mentionnés dans le projet de loi.",
+     "Une motion a été adoptée à l'unanimité établissant le calendrier d'étude article par article du projet de loi C-28, avec date limite d'amendements le 15 janvier 2027 à 17 heures et étude prévue après la reprise en janvier. Une deuxième motion a aussi été adoptée pour une étude sur le train à grande vitesse Alto et les administrations aéroportuaires."
+    ],
+    "pucesEn": [
+     "The Honourable Steven MacKinnon, Minister of Transport, presented Bill C-28 on Canadian Space Launch Activities, emphasizing that Canada is the only G7 country without sovereign launch capabilities. The Minister requested rapid adoption of the bill to create jobs and strengthen sovereignty, citing the United Kingdom example where the space industry is worth $35 billion.",
+     "Conservative MPs Dan Albas and Kurt Holman raised concerns about bill gaps, particularly the absence of explicit powers for the Transportation Safety Board to investigate launches and insufficient national security provisions. Albas requested amendments rather than relying on the regulatory process.",
+     "Liberal MPs Stéphane Lauzon and Angelo Iacono questioned economic opportunities for Quebec businesses and how the regulatory framework would allow Canada to transition from development to manufacturing and commercial launches from Canadian soil.",
+     "Sébastien Lemire of the Bloc Québécois questioned the Minister on expert consultation, coordination between ministries, and why a regulatory framework was chosen over a comprehensive legislative framework, citing international treaties not mentioned in the bill.",
+     "A motion was unanimously adopted establishing the article-by-article study schedule for Bill C-28, with amendments deadline of January 15, 2027 at 5 p.m. and study planned after House resumption in January. A second motion was also adopted for a study on the Alto high-speed rail project and airport authorities."
+    ],
+    "votes": [],
+    "aSuivre": "L'étude article par article du projet de loi C-28 reprendra à la première réunion suivant la reprise des travaux de la Chambre en janvier 2027; les amendements doivent être soumis au plus tard le 15 janvier 2027 à 17 heures.\",\"Article-by-article study of Bill C-28 will resume at the first meeting following House resumption in January 2027; amendments must be submitted by January 15, 2027 at 5 p.m.\"",
+    "aSuivreEn": "Article-by-article study of Bill C-28 will resume at the first meeting following House resumption in January 2027; amendments must be submitted by January 15, 2027 at 5 p.m."
+   },
+   "modele": "claude-haiku-4-5",
+   "genereLe": "2026-12-26T17:01:10.611Z",
+   "rejets": 0
   },
   {
    "id": "SECU-45-1-61",
@@ -215,7 +321,9 @@
    "session": "45-1",
    "reunion": 61,
    "heures": "11 h 03 - 12 h 48 (HNE)",
-   "url": null
+   "url": "https://www.ourcommons.ca/DocumentViewer/fr/45-1/SECU/reunion-61/temoignages",
+   "mots": 17858,
+   "rejets": 1
   },
   {
    "id": "CHPC-45-1-58",
