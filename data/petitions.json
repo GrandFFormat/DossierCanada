@@ -1,6 +1,6 @@
 {
   "source": "https://www.ourcommons.ca/petitions/",
-  "scrapedAt": "2026-12-25T15:21:32.374Z",
+  "scrapedAt": "2026-12-26T14:36:52.465Z",
   "count": 20,
   "petitions": [
     {
@@ -18,10 +18,31 @@
         "fr": "Ouverte pour signature jusqu'au 18 mars 2027 à 12 h 47 (HAE)"
       },
       "sponsor": "Burton Bailey",
-      "signatures": 2942,
+      "signatures": 2990,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8093",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8093"
+      }
+    },
+    {
+      "code": "e-8088",
+      "topic": {
+        "en": "Foreign affairs",
+        "fr": "Affaires étrangères"
+      },
+      "keywords": {
+        "en": "International affairs and defence Ukraine",
+        "fr": "Défense et affaires internationales Ukraine"
+      },
+      "status": {
+        "en": "Open for signature until March 22, 2027, at 11:48 a.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 22 mars 2027 à 11 h 48 (HAE)"
+      },
+      "sponsor": "Yvan Baker",
+      "signatures": 2078,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8088",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8088"
       }
     },
     {
@@ -39,7 +60,7 @@
         "fr": "Ouverte pour signature jusqu'au 17 avril 2027 à 15 h 17 (HAE)"
       },
       "sponsor": "Don Davies",
-      "signatures": 1781,
+      "signatures": 1792,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8082",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8082"
@@ -60,31 +81,10 @@
         "fr": "Ouverte pour signature jusqu'au 9 avril 2027 à 13 h 07 (HAE)"
       },
       "sponsor": "Chris Bittle",
-      "signatures": 1768,
+      "signatures": 1785,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8061",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8061"
-      }
-    },
-    {
-      "code": "e-8088",
-      "topic": {
-        "en": "Foreign affairs",
-        "fr": "Affaires étrangères"
-      },
-      "keywords": {
-        "en": "International affairs and defence Ukraine",
-        "fr": "Défense et affaires internationales Ukraine"
-      },
-      "status": {
-        "en": "Open for signature until March 22, 2027, at 11:48 a.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 22 mars 2027 à 11 h 48 (HAE)"
-      },
-      "sponsor": "Yvan Baker",
-      "signatures": 1659,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8088",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8088"
       }
     },
     {
@@ -102,7 +102,7 @@
         "fr": "Ouverte pour signature jusqu'au 16 février 2027 à 10 h 40 (HAE)"
       },
       "sponsor": "Roman Baber",
-      "signatures": 1534,
+      "signatures": 1611,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8092",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8092"
@@ -123,7 +123,7 @@
         "fr": "Ouverte pour signature jusqu'au 9 janvier 2027 à 13 h 09 (HAE)"
       },
       "sponsor": "Marie-Hélène Gaudreau",
-      "signatures": 947,
+      "signatures": 958,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8015",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8015"
@@ -144,7 +144,7 @@
         "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 9 h 30 (HAE)"
       },
       "sponsor": "John-Paul Danko",
-      "signatures": 908,
+      "signatures": 916,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8035",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8035"
@@ -165,7 +165,7 @@
         "fr": "Ouverte pour signature jusqu'au 9 avril 2027 à 13 h 12 (HAE)"
       },
       "sponsor": "Elizabeth May",
-      "signatures": 881,
+      "signatures": 903,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8067",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8067"
@@ -186,7 +186,7 @@
         "fr": "Ouverte pour signature jusqu'au 7 avril 2027 à 15 h 03 (HAE)"
       },
       "sponsor": "Dean Allison",
-      "signatures": 453,
+      "signatures": 460,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8053",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8053"
@@ -207,7 +207,7 @@
         "fr": "Ouverte pour signature jusqu'au 16 mars 2027 à 16 h 28 (HAE)"
       },
       "sponsor": "Melissa Lantsman",
-      "signatures": 412,
+      "signatures": 414,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8034",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8034"
@@ -228,7 +228,7 @@
         "fr": "Ouverte pour signature jusqu'au 17 avril 2027 à 10 h 34 (HAE)"
       },
       "sponsor": "Bruce Fanjoy",
-      "signatures": 186,
+      "signatures": 192,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8091",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8091"
@@ -291,7 +291,7 @@
         "fr": "Ouverte pour signature jusqu'au 18 mars 2027 à 10 h 05 (HAE)"
       },
       "sponsor": "Jenny Kwan",
-      "signatures": 71,
+      "signatures": 73,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8080",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8080"
@@ -312,7 +312,7 @@
         "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 11 h 39 (HAE)"
       },
       "sponsor": "Lianne Rood",
-      "signatures": 68,
+      "signatures": 71,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8060",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8060"
@@ -354,31 +354,10 @@
         "fr": "Ouverte pour signature jusqu'au 16 février 2027 à 10 h 31 (HAE)"
       },
       "sponsor": "Leah Gazan",
-      "signatures": 31,
+      "signatures": 32,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8086",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8086"
-      }
-    },
-    {
-      "code": "e-8078",
-      "topic": {
-        "en": "Employment and labour",
-        "fr": "Travail et emploi"
-      },
-      "keywords": {
-        "en": "Canada Summer Jobs Government programs Student summer employment",
-        "fr": "Emploi d'été des étudiants Emplois d'été Canada Programmes gouvernementaux"
-      },
-      "status": {
-        "en": "Open for signature until April 16, 2027, at 11:41 a.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 11 h 41 (HAE)"
-      },
-      "sponsor": "Alex Ruff",
-      "signatures": 27,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8078",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8078"
       }
     },
     {
@@ -396,10 +375,31 @@
         "fr": "Ouverte pour signature jusqu'au 21 avril 2027 à 13 h 43 (HAE)"
       },
       "sponsor": "Gord Johns",
-      "signatures": 24,
+      "signatures": 30,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7963",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7963"
+      }
+    },
+    {
+      "code": "e-8078",
+      "topic": {
+        "en": "Employment and labour",
+        "fr": "Travail et emploi"
+      },
+      "keywords": {
+        "en": "Canada Summer Jobs Government programs Student summer employment",
+        "fr": "Emploi d'été des étudiants Emplois d'été Canada Programmes gouvernementaux"
+      },
+      "status": {
+        "en": "Open for signature until April 16, 2027, at 11:41 a.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 11 h 41 (HAE)"
+      },
+      "sponsor": "Alex Ruff",
+      "signatures": 28,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8078",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8078"
       }
     },
     {
@@ -417,7 +417,7 @@
         "fr": "Ouverte pour signature jusqu'au 18 mars 2027 à 12 h 54 (HAE)"
       },
       "sponsor": "Amarjeet Gill",
-      "signatures": 17,
+      "signatures": 19,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7962",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7962"
