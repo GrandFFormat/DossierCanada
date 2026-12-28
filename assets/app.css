@@ -1649,3 +1649,7 @@ html header.top .cross-border{ opacity:.75; }
 .challenge-band .cb-sub a{color:inherit; font-weight:700; text-decoration:underline; text-underline-offset:2px;}
 .challenge-band .cb-sub a.cb-fb{display:inline-flex; vertical-align:-4px; text-decoration:none;}
 .challenge-band .cb-sub a.cb-fb:hover{transform:scale(1.15);}
+/* Bouton café dans la colonne étroite de l'accueil : la bulle passe sous le texte au lieu de le cacher. */
+.apercu-2col #apercuBills .bill-cafe-btn{flex-wrap:wrap; padding:12px;}
+.apercu-2col #apercuBills .bill-cafe-btn .txt{flex:1 1 0; min-width:0;}
+.apercu-2col #apercuBills .bill-cafe-btn .bulle{margin:0 auto;}
