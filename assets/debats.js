@@ -46,12 +46,10 @@ function accordeon(boite) {
   if (!boite) return;
   const cartes = [...boite.querySelectorAll(':scope > details.db-carte')];
   const accueil = !!boite.closest('.a3-comites');
-  // Sur l'accueil, la première s'ouvre en bas une fois app.js chargé (a3Deplacer).
-  const ouvrir = () => { if (cartes[0]) cartes[0].open = true; };
-  if (!accueil || window.a3Deplacer) ouvrir(); else window.addEventListener('load', ouvrir, { once: true });
+  // Sur l'accueil (28 déc. 2026), tout reste fermé au départ et s'ouvre SUR PLACE, dans la colonne.
+  if (!accueil && cartes[0]) cartes[0].open = true;
   for (const d of cartes) d.addEventListener('toggle', () => {
     if (d.open) for (const x of cartes) if (x !== d) x.open = false;
-    if (accueil && window.a3Deplacer) window.a3Deplacer(d, d.open);
   });
 }
 

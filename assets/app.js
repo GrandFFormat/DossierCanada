@@ -1512,9 +1512,10 @@ async function renderChallenged(){
   if(titleEl) titleEl.textContent = isEn ? 'Challenged bills' : 'Projets challengés';
   const cbCta = document.getElementById('cbCtaLabel');
   if(cbCta) cbCta.textContent = isEn ? 'Challenge a bill' : 'Challenger un projet';
-  if(subEl) subEl.textContent = isEn
-    ? 'Requested by citizens — more requests = more plain-language explanations'
-    : "Demandé par les citoyen·ne·s — plus de demandes = plus d'explications en clair";
+  // Texte fixe, écrit ici (aucune donnée d'utilisateur) : innerHTML pour le lien Facebook.
+  if(subEl) subEl.innerHTML = isEn
+    ? "Federally, any Canadian citizen or resident can sign an e-petition. So anyone in Canada can challenge a federal bill here. At 5,000 challenges, we gather on <a href=\"https://www.facebook.com/dossierocanada\" target=\"_blank\" rel=\"noopener\" class=\"cb-fb\" aria-label=\"Facebook\" title=\"Facebook\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\"><path fill=\"#1877F2\" d=\"M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v2.9h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z\"/><path fill=\"#fff\" d=\"M16.7 15.5l.5-3.5h-3.4V9.7c0-1 .5-1.9 2-1.9h1.500V4.900s-1.400-.2-2.700-.2c-2.700 0-4.500 1.700-4.500 4.700V12h-3v3.500h3v8.400a12 12 0 0 0 3.800 0v-8.400z\"/></svg></a> to discuss the bill and ask questions. Only an MP can open and present a petition in the House, and they are completely free to do so or not. We hope one takes it up."
+    : "Au fédéral, toute personne citoyenne ou résidente du Canada peut signer une pétition en ligne. N'importe qui au pays peut donc challenger un projet de loi fédéral ici. À 5 000 challenges, on se regroupe sur <a href=\"https://www.facebook.com/dossierocanada\" target=\"_blank\" rel=\"noopener\" class=\"cb-fb\" aria-label=\"Facebook\" title=\"Facebook\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\"><path fill=\"#1877F2\" d=\"M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v2.9h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z\"/><path fill=\"#fff\" d=\"M16.7 15.5l.5-3.5h-3.4V9.7c0-1 .5-1.9 2-1.9h1.500V4.900s-1.400-.2-2.700-.2c-2.700 0-4.500 1.700-4.500 4.700V12h-3v3.500h3v8.400a12 12 0 0 0 3.800 0v-8.400z\"/></svg></a> pour en discuter et poser nos questions. Seul·e un·e député·e peut ouvrir et présenter une pétition à la Chambre, et il ou elle reste entièrement libre de le faire ou non. On espère qu'un·e député·e s'en saisisse.";
 
   if(challengedCache === null){
     try{
@@ -3529,20 +3530,10 @@ function apercuBillRow(b, ctx){
 /* ACCUEIL (14 nov. 2026, Martin) : projets et comités côte à côte, fermés ; ce qu'on ouvre (un
    projet ou une réunion) descend dans #a3Ouvert, sur toute la largeur, et remonte à sa place en se
    refermant. Un seul à la fois : ouvrir l'un referme celui qui y était. */
+/* 28 déc. 2026 (Martin) : on n'envoie plus rien en bas sur toute la largeur. Le projet ou la
+   réunion s'ouvre sur place, dans sa colonne, avec une hauteur limitée (voir app.css). */
 function a3Deplacer(el, ouvert){
-  const zone = document.getElementById('a3Ouvert');
-  if(!zone || !el) return;
-  if(ouvert){
-    if(el.parentElement === zone) return;
-    const deja = zone.firstElementChild;
-    if(deja){ if(deja.tagName === 'DETAILS') deja.open = false; else { deja.classList.remove('open'); a3Deplacer(deja, false); } }
-    document.querySelectorAll('.a3-comites details.db-carte[open]').forEach(d => { if(d !== el) d.open = false; });
-    const marque = document.createComment('a3');
-    el.before(marque); el._a3 = marque;
-    zone.appendChild(el);
-  } else if(el._a3){
-    el._a3.replaceWith(el); el._a3 = null;
-  }
+  if(el && el._a3){ el._a3.replaceWith(el); el._a3 = null; }
 }
 window.a3Deplacer = a3Deplacer;
 function toggleApercuBill(rowId){
@@ -3602,7 +3593,7 @@ function toggleApercuBill(rowId){
 function renderApercuBills(){
   const el = document.getElementById('apercuBills');
   if(!el) return;
-  el.innerHTML = bills.slice(0,8).map(b => apercuBillRow(b, 'ap')).join('');
+  el.innerHTML = bills.slice(0,5).map(b => apercuBillRow(b, 'ap')).join('');
 }
 
 // Partage d'un projet de loi. Message neutre + lien profond /projets-de-loi?pl=NUM
