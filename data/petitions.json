@@ -1,6 +1,6 @@
 {
   "source": "https://www.ourcommons.ca/petitions/",
-  "scrapedAt": "2026-12-28T18:20:46.702Z",
+  "scrapedAt": "2026-12-29T16:06:16.437Z",
   "count": 20,
   "petitions": [
     {
@@ -18,7 +18,7 @@
         "fr": "Ouverte pour signature jusqu'au 18 mars 2027 à 12 h 47 (HAE)"
       },
       "sponsor": "Burton Bailey",
-      "signatures": 3159,
+      "signatures": 3204,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8093",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8093"
@@ -39,7 +39,7 @@
         "fr": "Ouverte pour signature jusqu'au 22 mars 2027 à 11 h 48 (HAE)"
       },
       "sponsor": "Yvan Baker",
-      "signatures": 2716,
+      "signatures": 2892,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8088",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8088"
@@ -60,7 +60,7 @@
         "fr": "Ouverte pour signature jusqu'au 17 avril 2027 à 15 h 17 (HAE)"
       },
       "sponsor": "Don Davies",
-      "signatures": 1807,
+      "signatures": 1812,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8082",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8082"
@@ -81,7 +81,7 @@
         "fr": "Ouverte pour signature jusqu'au 9 avril 2027 à 13 h 07 (HAE)"
       },
       "sponsor": "Chris Bittle",
-      "signatures": 1804,
+      "signatures": 1810,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8061",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8061"
@@ -102,31 +102,10 @@
         "fr": "Ouverte pour signature jusqu'au 16 février 2027 à 10 h 40 (HAE)"
       },
       "sponsor": "Roman Baber",
-      "signatures": 1670,
+      "signatures": 1675,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8092",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8092"
-      }
-    },
-    {
-      "code": "e-8067",
-      "topic": {
-        "en": "Environment",
-        "fr": "Environnement"
-      },
-      "keywords": {
-        "en": "Climate change and global warming Information dissemination Risk management",
-        "fr": "Changements climatiques et réchauffement ... Diffusion de l'information Gestion des risques"
-      },
-      "status": {
-        "en": "Open for signature until April 9, 2027, at 1:12 p.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 9 avril 2027 à 13 h 12 (HAE)"
-      },
-      "sponsor": "Elizabeth May",
-      "signatures": 981,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8067",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8067"
       }
     },
     {
@@ -144,10 +123,31 @@
         "fr": "Ouverte pour signature jusqu'au 9 janvier 2027 à 13 h 09 (HAE)"
       },
       "sponsor": "Marie-Hélène Gaudreau",
-      "signatures": 979,
+      "signatures": 997,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8015",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8015"
+      }
+    },
+    {
+      "code": "e-8067",
+      "topic": {
+        "en": "Environment",
+        "fr": "Environnement"
+      },
+      "keywords": {
+        "en": "Climate change and global warming Information dissemination Risk management",
+        "fr": "Changements climatiques et réchauffement ... Diffusion de l'information Gestion des risques"
+      },
+      "status": {
+        "en": "Open for signature until April 9, 2027, at 1:12 p.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 9 avril 2027 à 13 h 12 (HAE)"
+      },
+      "sponsor": "Elizabeth May",
+      "signatures": 991,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8067",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8067"
       }
     },
     {
@@ -165,7 +165,7 @@
         "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 9 h 30 (HAE)"
       },
       "sponsor": "John-Paul Danko",
-      "signatures": 965,
+      "signatures": 987,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8035",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8035"
@@ -186,7 +186,7 @@
         "fr": "Ouverte pour signature jusqu'au 7 avril 2027 à 15 h 03 (HAE)"
       },
       "sponsor": "Dean Allison",
-      "signatures": 464,
+      "signatures": 468,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8053",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8053"
@@ -214,6 +214,27 @@
       }
     },
     {
+      "code": "e-8060",
+      "topic": {
+        "en": "Parliament and politics",
+        "fr": "Parlement et politique"
+      },
+      "keywords": {
+        "en": "Confidence in government Parliamentary democracy",
+        "fr": "Confiance dans le gouvernement Démocratie parlementaire"
+      },
+      "status": {
+        "en": "Open for signature until April 16, 2027, at 11:39 a.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 11 h 39 (HAE)"
+      },
+      "sponsor": "Lianne Rood",
+      "signatures": 406,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8060",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8060"
+      }
+    },
+    {
       "code": "e-8091",
       "topic": {
         "en": "Environment",
@@ -228,7 +249,7 @@
         "fr": "Ouverte pour signature jusqu'au 17 avril 2027 à 10 h 34 (HAE)"
       },
       "sponsor": "Bruce Fanjoy",
-      "signatures": 199,
+      "signatures": 202,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8091",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8091"
@@ -249,7 +270,7 @@
         "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 11 h 33 (HAE)"
       },
       "sponsor": "Melissa Lantsman",
-      "signatures": 90,
+      "signatures": 91,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8038",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8038"
@@ -291,31 +312,10 @@
         "fr": "Ouverte pour signature jusqu'au 18 mars 2027 à 10 h 05 (HAE)"
       },
       "sponsor": "Jenny Kwan",
-      "signatures": 75,
+      "signatures": 76,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8080",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8080"
-      }
-    },
-    {
-      "code": "e-8060",
-      "topic": {
-        "en": "Parliament and politics",
-        "fr": "Parlement et politique"
-      },
-      "keywords": {
-        "en": "Confidence in government Parliamentary democracy",
-        "fr": "Confiance dans le gouvernement Démocratie parlementaire"
-      },
-      "status": {
-        "en": "Open for signature until April 16, 2027, at 11:39 a.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 11 h 39 (HAE)"
-      },
-      "sponsor": "Lianne Rood",
-      "signatures": 72,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8060",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8060"
       }
     },
     {
@@ -333,7 +333,7 @@
         "fr": "Ouverte pour signature jusqu'au 7 avril 2027 à 15 h 16 (HAE)"
       },
       "sponsor": "Jean-Yves Duclos",
-      "signatures": 55,
+      "signatures": 57,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7821",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7821"
@@ -354,7 +354,7 @@
         "fr": "Ouverte pour signature jusqu'au 21 avril 2027 à 13 h 43 (HAE)"
       },
       "sponsor": "Gord Johns",
-      "signatures": 38,
+      "signatures": 43,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7963",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7963"
@@ -375,7 +375,7 @@
         "fr": "Ouverte pour signature jusqu'au 16 février 2027 à 10 h 31 (HAE)"
       },
       "sponsor": "Leah Gazan",
-      "signatures": 37,
+      "signatures": 38,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8086",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8086"
