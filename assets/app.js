@@ -2878,7 +2878,7 @@ function titreEnBref(b, isEn){
   return `<span class="sur-titre-officiel"><b>${isEn ? 'Bill' : 'Projet de loi'} ${b.num}</b> — ${L(b.title)}</span>`
     + `<span class="enbref-tag">${isEn ? 'In short' : 'En bref'} · </span>${L(b.enBref)}`;
 }
-function billCard(b, ctx){
+function billCard(b, ctx, partie){
   ctx = ctx || 'full';
   const isEn = currentLang === 'en';
   // Sélecteur bilingue tolérant : accepte un objet {en,fr} ou une chaîne simple.
@@ -2951,7 +2951,7 @@ function billCard(b, ctx){
     const style = date
       ? 'background:var(--green-soft); color:var(--on-candy);'
       : 'background:var(--paper-2); color:var(--slate); opacity:.7;';
-    return `<span style="display:inline-flex; gap:5px; align-items:baseline; font-family:'IBM Plex Mono',monospace; font-size:10.5px; padding:2px 7px; border-radius:2px; ${style}">${s.label}${date?`<b>${date}</b>`:''}</span>`;
+    return `<span style="display:inline-flex; gap:5px; align-items:baseline; font-family:'IBM Plex Mono',monospace; font-size:10.5px; padding:2px 7px; border-radius:2px; ${style}">${s.label}${date?`<b class="bill-stage-date">${date}</b>`:''}</span>`;
   }).join('');
 
   // NOTE : un bloc « votes sur ce projet » (Communes et Sénat, avec le détail
@@ -2974,6 +2974,11 @@ function billCard(b, ctx){
     sponsorChip = `<span class="depute-party" style="background:${spColor}; color:${textOn(spColor)}" title="${spTip.replace(/"/g, '&quot;')}">${spAbbr}</span>`;
   }
 
+  // Parrain et étapes. Sur la page Projets de loi, la rangée fermée les montre (partie « tete »,
+  // comme sur DossierNBrunswick ; Martin, 29 déc. 2026) : la fiche ouverte ne les répète pas.
+  const tete = `<div class="bill-meta-top">${sponsor ? `${sponsorLabel} : ${sponsor} · ` : ''}${chamberLabel} · ${typeTxt}${reinstatedNote}</div><div class="bill-stages">${timeline}</div>`;
+  if(partie === 'tete') return tete;
+
   return `
     <div class="bill" onclick="toggleBillSummary('${domId}', event)">
       <div class="head">
@@ -2991,8 +2996,7 @@ function billCard(b, ctx){
       ${b.omnibus ? `<div class="bill-omni-note">${isEn
         ? `<b>Omnibus bill.</b> It changes several different acts, one per part (${b.omnibus.parts} parts${b.omnibus.divisions ? `, ${b.omnibus.divisions} divisions` : ''}). The title names only some of them, so the summary below goes part by part.`
         : `<b>Projet omnibus.</b> Il modifie plusieurs lois différentes, une par partie (${b.omnibus.parts} parties${b.omnibus.divisions ? `, ${b.omnibus.divisions} sections` : ''}). Le titre n'en nomme qu'une partie : le résumé ci-dessous va donc partie par partie.`}</div>` : ''}
-      <div class="bill-meta-top">${sponsor ? `${sponsorLabel} : ${sponsor} · ` : ''}${chamberLabel} · ${typeTxt}${reinstatedNote}</div>
-      <div class="bill-stages">${timeline}</div>
+      ${String(ctx).startsWith('pr') ? '' : tete}
       ${followRow}
       <div class="expand-hint" id="hint-${domId}">${isEn ? 'View summary & details' : 'Voir le sommaire et les détails'}</div>
       <div class="bill-summary" id="${domId}">
@@ -3611,7 +3615,7 @@ function apercuBillRow(b, ctx){
       ${partyBadge}
       ${statusP}
       <span class="ab-caret">▾</span>
-      ${ctx === 'pr' ? `<button type="button" class="ab-voir"><span class="ab-voir-plus">${t('btn.viewSummary')}</span><span class="ab-voir-moins">${t('btn.hideSummary')}</span></button>` : ''}
+      ${ctx === 'pr' ? `<div class="ab-etapes">${billCard(b, 'pr' + b.id, 'tete')}</div><button type="button" class="ab-voir"><span class="ab-voir-plus">${t('btn.viewSummary')}</span><span class="ab-voir-moins">${t('btn.hideSummary')}</span></button>` : ''}
     </div>
     <div class="ab-detail">${full}</div>
   </div>`;
