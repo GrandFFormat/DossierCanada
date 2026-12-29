@@ -1657,6 +1657,12 @@ html header.top .cross-border{ opacity:.75; }
 /* Page Projets de loi (Martin, 29 déc. 2026) : « + Voir le résumé » en bas à gauche de chaque
    rangée, « − Masquer le résumé » quand elle est ouverte, comme sur les sites provinciaux. */
 #billsList .ab-head{flex-wrap:wrap; row-gap:7px;}
+/* « En bref » plus gros et en gras (Martin, 29 déc. 2026). Le site ne charge Archivo qu'en 400 et 500 :
+   le vrai gras a son propre nom pour ne pas changer les autres textes du site. */
+@font-face{font-family:'Archivo Gras'; font-weight:700; font-display:swap; src:url(https://fonts.gstatic.com/s/archivo/v25/k3k6o8UDI-1M0wlSV9XAw6lQkqWY8Q82sJaRE-NWIDdgffTT0zRZ9xdp.woff2) format('woff2');}
+#billsList .ab-title.ab-enbref{font-family:'Archivo Gras','Archivo',system-ui,sans-serif; font-size:19px; font-weight:700; line-height:1.35;}
+#billsList .ab-title .sur-titre-officiel{font-family:'Archivo',system-ui,sans-serif;}
+@media (max-width:640px){ #billsList .ab-title.ab-enbref{font-size:18px;} }
 #billsList .ab-etapes{order:8; flex:1 1 100%; min-width:0; margin-top:3px;}
 #billsList .ab-etapes .bill-meta-top{margin:0 0 7px; font-size:11px;}
 #billsList .ab-etapes .bill-stages{margin:0;}
