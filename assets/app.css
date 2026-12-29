@@ -1653,3 +1653,12 @@ html header.top .cross-border{ opacity:.75; }
 .apercu-2col #apercuBills .bill-cafe-btn{flex-wrap:wrap; padding:12px;}
 .apercu-2col #apercuBills .bill-cafe-btn .txt{flex:1 1 0; min-width:0;}
 .apercu-2col #apercuBills .bill-cafe-btn .bulle{margin:0 auto;}
+
+/* Page Projets de loi (Martin, 29 déc. 2026) : « + Voir le résumé » en bas à gauche de chaque
+   rangée, « − Masquer le résumé » quand elle est ouverte, comme sur les sites provinciaux. */
+#billsList .ab-head{flex-wrap:wrap; row-gap:7px;}
+#billsList .ab-voir{order:9; flex:1 1 100%; text-align:left; border:0; background:none; padding:0; cursor:pointer; font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:.03em; text-transform:uppercase; color:var(--gold);}
+#billsList .ab-head:hover .ab-voir{color:inherit;}
+#billsList .ab-voir-moins, #billsList .ab-row.open .ab-voir-plus{display:none;}
+#billsList .ab-row.open .ab-voir-moins{display:inline;}
+#billsList .ab-detail .expand-hint{display:none;}

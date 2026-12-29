@@ -3611,6 +3611,7 @@ function apercuBillRow(b, ctx){
       ${partyBadge}
       ${statusP}
       <span class="ab-caret">▾</span>
+      ${ctx === 'pr' ? `<button type="button" class="ab-voir"><span class="ab-voir-plus">${t('btn.viewSummary')}</span><span class="ab-voir-moins">${t('btn.hideSummary')}</span></button>` : ''}
     </div>
     <div class="ab-detail">${full}</div>
   </div>`;
