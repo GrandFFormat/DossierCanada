@@ -1661,7 +1661,9 @@ html header.top .cross-border{ opacity:.75; }
    le vrai gras a son propre nom pour ne pas changer les autres textes du site. */
 @font-face{font-family:'Archivo Gras'; font-weight:700; font-display:swap; src:url(https://fonts.gstatic.com/s/archivo/v25/k3k6o8UDI-1M0wlSV9XAw6lQkqWY8Q82sJaRE-NWIDdgffTT0zRZ9xdp.woff2) format('woff2');}
 #billsList .ab-title.ab-enbref{font-family:'Archivo Gras','Archivo',system-ui,sans-serif; font-size:19px; font-weight:700; line-height:1.35;}
-#billsList .ab-title .sur-titre-officiel{font-family:'Archivo',system-ui,sans-serif;}
+#billsList .ab-title .sur-titre-officiel, #apercuBills .ab-title .sur-titre-officiel{font-family:'Archivo',system-ui,sans-serif;}
+/* Même chose sur l'Aperçu, un cran plus petit : la colonne y est deux fois plus étroite. */
+.apercu-2col #apercuBills .ab-title.ab-enbref{font-family:'Archivo Gras','Archivo',system-ui,sans-serif; font-size:18px; font-weight:700; line-height:1.35;}
 @media (max-width:640px){ #billsList .ab-title.ab-enbref{font-size:18px;} }
 #billsList .ab-etapes{order:8; flex:1 1 100%; min-width:0; margin-top:3px;}
 #billsList .ab-etapes .bill-meta-top{margin:0 0 7px; font-size:11px;}
