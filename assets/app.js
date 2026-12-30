@@ -3332,6 +3332,40 @@ document.addEventListener('DOMContentLoaded', () => {
   };
   remplir();
 });
+// Le premier projet de la liste arrive ouvert (Martin, 30 déc. 2026), sans défilement ; l'accordéon
+// de toggleApercuBill le referme quand on en ouvre un autre. Son résumé est déjà dans la page
+// pré-rendue : on le reprend au lieu de télécharger bill-texts.json (400 ko) à chaque visite.
+// Mis de côté au tout premier rendu : une passe à vide, avant l'arrivée des données, efface la liste.
+let resumesDeLaPage = null;
+function garderResumesDeLaPage(el){
+  if(resumesDeLaPage) return;
+  resumesDeLaPage = { langue: /^\/en(\/|$)/.test(location.pathname) ? 'en' : 'fr' };
+  el.querySelectorAll('.bill-sum-slot:not([data-pending])').forEach(x => { resumesDeLaPage[x.dataset.bill] = x.innerHTML; });
+}
+function ouvrirPremierProjet(el){
+  // Pas pendant le pré-rendu (scripts/prerender-pages.js), ni quand la page des projets est cachée.
+  if(location.hostname === 'prerender.local' || viewFromPath() !== 'projets') return;
+  if(el.querySelector('.ab-row.open')) return;
+  const r = el.querySelector('.ab-row');
+  if(!r) return;
+  r.classList.add('open');
+  r.dataset.office = '1';
+  const sum = r.querySelector('.bill-summary');
+  if(sum) sum.classList.add('open');
+  const hint = r.querySelector('.expand-hint');
+  if(hint) hint.textContent = t('btn.hideSummary');
+  const slot = r.querySelector('.bill-sum-slot[data-pending]');
+  const resume = slot && resumesDeLaPage.langue === currentLang && resumesDeLaPage[slot.dataset.bill];
+  if(resume){ slot.innerHTML = resume; slot.removeAttribute('data-pending'); }
+  if(r.querySelector('.bill-sum-slot[data-pending]')){ ensureBillTexts().then(fillPendingSummaries); return; }
+  // « Qui a voté » n'est pas dans la page pré-rendue : on va le chercher quand on descend jusqu'à lui.
+  const votes = r.querySelector('.bill-vote-slot[data-pending]');
+  if(votes) new IntersectionObserver((vus, obs) => {
+    if(!vus.some(v => v.isIntersecting)) return;
+    obs.disconnect();
+    ensureBillTexts().then(fillPendingSummaries);
+  }, { rootMargin: '200px' }).observe(votes);
+}
 function renderBills(keyword){
   _rangCafe = 0;   // les libellés du bouton café repartent du premier (boutonCafe)
   keyword = keyword !== undefined ? keyword : (document.getElementById('searchBills')?.value || '');
@@ -3394,7 +3428,9 @@ function renderBills(keyword){
   // sinon un re-render asynchrone (événement d'auth INITIAL_SESSION, changement
   // de langue…) referme la carte que l'utilisateur — ou un lien profond ?pl= —
   // venait d'ouvrir.
-  const openIds = new Set([...el.querySelectorAll('.ab-row.open')].map(r => r.id));
+  // Le projet ouvert d'office (data-office) n'en fait pas partie : ouvrirPremierProjet s'en charge,
+  // sans faire défiler la page.
+  const openIds = new Set([...el.querySelectorAll('.ab-row.open:not([data-office])')].map(r => r.id));
   const isEn = currentLang === 'en';
   const shown = list.slice(0, billsShown);
   let more = '';
@@ -3421,6 +3457,7 @@ function renderBills(keyword){
     return;
   }
   el.dataset.nb = String(list.length ? shown.length : 0);
+  garderResumesDeLaPage(el);
   el.innerHTML = list.length ? shown.map(b=>apercuBillRow(b,'pr')).join('') + more : vide;
   surlignerResultats(el, kw, shown);
   openIds.forEach(id => { const r = document.getElementById(id); if(r && !r.classList.contains('open')) toggleApercuBill(id); });
@@ -3430,6 +3467,7 @@ function renderBills(keyword){
     const cible = document.getElementById(ficheVisee);
     if(cible){ if(!cible.classList.contains('open')) toggleApercuBill(ficheVisee); montrerFiche(cible, true); }
   }
+  if(list.length) ouvrirPremierProjet(el);
   document.getElementById('statProjets').textContent = bills.length;
 }
 
@@ -3633,6 +3671,7 @@ function toggleApercuBill(rowId){
   const r = document.getElementById(rowId);
   if(!r) return;
   const opened = r.classList.toggle('open');
+  delete r.dataset.office;   // la personne a choisi : ce n'est plus l'ouverture d'office
   if(r.closest('#apercuBills') || r._a3) a3Deplacer(r, opened);
   // À l'ouverture on déplie aussi le résumé : sinon la description restait
   // cachée derrière un second clic, ce qui n'était pas devinable.
