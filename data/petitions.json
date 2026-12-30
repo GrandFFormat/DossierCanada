@@ -1,6 +1,6 @@
 {
   "source": "https://www.ourcommons.ca/petitions/",
-  "scrapedAt": "2026-12-29T16:06:16.437Z",
+  "scrapedAt": "2026-12-30T15:41:55.483Z",
   "count": 20,
   "petitions": [
     {
@@ -18,7 +18,7 @@
         "fr": "Ouverte pour signature jusqu'au 18 mars 2027 à 12 h 47 (HAE)"
       },
       "sponsor": "Burton Bailey",
-      "signatures": 3204,
+      "signatures": 3325,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8093",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8093"
@@ -39,7 +39,7 @@
         "fr": "Ouverte pour signature jusqu'au 22 mars 2027 à 11 h 48 (HAE)"
       },
       "sponsor": "Yvan Baker",
-      "signatures": 2892,
+      "signatures": 3256,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8088",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8088"
@@ -60,7 +60,7 @@
         "fr": "Ouverte pour signature jusqu'au 17 avril 2027 à 15 h 17 (HAE)"
       },
       "sponsor": "Don Davies",
-      "signatures": 1812,
+      "signatures": 1819,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8082",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8082"
@@ -81,7 +81,7 @@
         "fr": "Ouverte pour signature jusqu'au 9 avril 2027 à 13 h 07 (HAE)"
       },
       "sponsor": "Chris Bittle",
-      "signatures": 1810,
+      "signatures": 1813,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8061",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8061"
@@ -102,7 +102,7 @@
         "fr": "Ouverte pour signature jusqu'au 16 février 2027 à 10 h 40 (HAE)"
       },
       "sponsor": "Roman Baber",
-      "signatures": 1675,
+      "signatures": 1684,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8092",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8092"
@@ -123,7 +123,7 @@
         "fr": "Ouverte pour signature jusqu'au 9 janvier 2027 à 13 h 09 (HAE)"
       },
       "sponsor": "Marie-Hélène Gaudreau",
-      "signatures": 997,
+      "signatures": 1067,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8015",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8015"
@@ -144,7 +144,7 @@
         "fr": "Ouverte pour signature jusqu'au 9 avril 2027 à 13 h 12 (HAE)"
       },
       "sponsor": "Elizabeth May",
-      "signatures": 991,
+      "signatures": 1002,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8067",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8067"
@@ -165,52 +165,10 @@
         "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 9 h 30 (HAE)"
       },
       "sponsor": "John-Paul Danko",
-      "signatures": 987,
+      "signatures": 998,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8035",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8035"
-      }
-    },
-    {
-      "code": "e-8053",
-      "topic": {
-        "en": "Culture and heritage",
-        "fr": "Culture et patrimoine"
-      },
-      "keywords": {
-        "en": "Flags Government policy",
-        "fr": "Drapeaux Politique gouvernementale"
-      },
-      "status": {
-        "en": "Open for signature until April 7, 2027, at 3:03 p.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 7 avril 2027 à 15 h 03 (HAE)"
-      },
-      "sponsor": "Dean Allison",
-      "signatures": 468,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8053",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8053"
-      }
-    },
-    {
-      "code": "e-8034",
-      "topic": {
-        "en": "Health",
-        "fr": "Santé"
-      },
-      "keywords": {
-        "en": "Communicable diseases Government policy Medical research Young people",
-        "fr": "Jeunes gens Maladies transmissibles Politique gouvernementale Recherche médicale"
-      },
-      "status": {
-        "en": "Open for signature until March 16, 2027, at 4:28 p.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 16 mars 2027 à 16 h 28 (HAE)"
-      },
-      "sponsor": "Melissa Lantsman",
-      "signatures": 424,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8034",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8034"
       }
     },
     {
@@ -228,10 +186,31 @@
         "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 11 h 39 (HAE)"
       },
       "sponsor": "Lianne Rood",
-      "signatures": 406,
+      "signatures": 763,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8060",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8060"
+      }
+    },
+    {
+      "code": "e-8034",
+      "topic": {
+        "en": "Health",
+        "fr": "Santé"
+      },
+      "keywords": {
+        "en": "Communicable diseases Government policy Medical research Young people",
+        "fr": "Jeunes gens Maladies transmissibles Politique gouvernementale Recherche médicale"
+      },
+      "status": {
+        "en": "Open for signature until March 16, 2027, at 4:28 p.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 16 mars 2027 à 16 h 28 (HAE)"
+      },
+      "sponsor": "Melissa Lantsman",
+      "signatures": 426,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8034",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8034"
       }
     },
     {
@@ -249,7 +228,7 @@
         "fr": "Ouverte pour signature jusqu'au 17 avril 2027 à 10 h 34 (HAE)"
       },
       "sponsor": "Bruce Fanjoy",
-      "signatures": 202,
+      "signatures": 203,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8091",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8091"
@@ -270,7 +249,7 @@
         "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 11 h 33 (HAE)"
       },
       "sponsor": "Melissa Lantsman",
-      "signatures": 91,
+      "signatures": 93,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8038",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8038"
@@ -291,7 +270,7 @@
         "fr": "Ouverte pour signature jusqu'au 15 avril 2027 à 10 h 56 (HAE)"
       },
       "sponsor": "Cheryl Gallant",
-      "signatures": 89,
+      "signatures": 93,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7975",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7975"
@@ -312,31 +291,10 @@
         "fr": "Ouverte pour signature jusqu'au 18 mars 2027 à 10 h 05 (HAE)"
       },
       "sponsor": "Jenny Kwan",
-      "signatures": 76,
+      "signatures": 77,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8080",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8080"
-      }
-    },
-    {
-      "code": "e-7821",
-      "topic": {
-        "en": "Official languages",
-        "fr": "Langues officielles"
-      },
-      "keywords": {
-        "en": "Language training Official languages policy Youth employment",
-        "fr": "Emploi des jeunes Formation linguistique Politique des langues officielles"
-      },
-      "status": {
-        "en": "Open for signature until April 7, 2027, at 3:16 p.m. (EDT)",
-        "fr": "Ouverte pour signature jusqu'au 7 avril 2027 à 15 h 16 (HAE)"
-      },
-      "sponsor": "Jean-Yves Duclos",
-      "signatures": 57,
-      "url": {
-        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7821",
-        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7821"
       }
     },
     {
@@ -354,7 +312,7 @@
         "fr": "Ouverte pour signature jusqu'au 21 avril 2027 à 13 h 43 (HAE)"
       },
       "sponsor": "Gord Johns",
-      "signatures": 43,
+      "signatures": 47,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7963",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7963"
@@ -375,7 +333,7 @@
         "fr": "Ouverte pour signature jusqu'au 16 février 2027 à 10 h 31 (HAE)"
       },
       "sponsor": "Leah Gazan",
-      "signatures": 38,
+      "signatures": 41,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8086",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8086"
@@ -396,7 +354,7 @@
         "fr": "Ouverte pour signature jusqu'au 16 avril 2027 à 11 h 41 (HAE)"
       },
       "sponsor": "Alex Ruff",
-      "signatures": 29,
+      "signatures": 31,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8078",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8078"
@@ -417,10 +375,52 @@
         "fr": "Ouverte pour signature jusqu'au 18 mars 2027 à 12 h 54 (HAE)"
       },
       "sponsor": "Amarjeet Gill",
-      "signatures": 20,
+      "signatures": 24,
       "url": {
         "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7962",
         "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7962"
+      }
+    },
+    {
+      "code": "e-8111",
+      "topic": {
+        "en": "Citizenship and immigration",
+        "fr": "Citoyenneté et immigration"
+      },
+      "keywords": {
+        "en": "Foreign students Palestine Study permit",
+        "fr": "Étudiants étrangers Palestine Permis d'études"
+      },
+      "status": {
+        "en": "Open for signature until February 28, 2027, at 9:23 a.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 28 février 2027 à 9 h 23 (HAE)"
+      },
+      "sponsor": "Salma Zahid",
+      "signatures": 9,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8111",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-8111"
+      }
+    },
+    {
+      "code": "e-7933",
+      "topic": {
+        "en": "Justice",
+        "fr": "Justice"
+      },
+      "keywords": {
+        "en": "Impaired driving Sentencing Vehicular homicide",
+        "fr": "Conduite avec facultés affaiblies Homicide commis au volant d'un véhicule Sentences pénales"
+      },
+      "status": {
+        "en": "Open for signature until April 29, 2027, at 9:18 a.m. (EDT)",
+        "fr": "Ouverte pour signature jusqu'au 29 avril 2027 à 9 h 18 (HAE)"
+      },
+      "sponsor": "Salma Zahid",
+      "signatures": 4,
+      "url": {
+        "en": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7933",
+        "fr": "https://www.ourcommons.ca/petitions/fr/Petition/Details?Petition=e-7933"
       }
     }
   ]
