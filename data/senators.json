@@ -3,7 +3,7 @@
     "en": "https://sencanada.ca/umbraco/surface/SenatorsAjax/GetSenators?displayFor=senatorslist&culture=en-CA",
     "fr": "https://sencanada.ca/umbraco/surface/SenatorsAjax/GetSenators?displayFor=senatorslist&culture=fr-CA"
   },
-  "scrapedAt": "2026-12-30T15:41:56.525Z",
+  "scrapedAt": "2026-12-31T15:53:58.683Z",
   "count": 92,
   "senators": [
     {
@@ -923,11 +923,11 @@
       "name": "Margo Greenwood",
       "postNominal": null,
       "group": {
-        "code": "ISG",
-        "en": "ISG",
-        "fr": "GSI",
-        "enName": "Independent Senators Group",
-        "frName": "Groupe des sénateurs indépendants"
+        "code": "Senate Centrist Coalition",
+        "en": "Senate Centrist Coalition",
+        "fr": "Coalition centriste du Sénat",
+        "enName": null,
+        "frName": null
       },
       "province": {
         "code": "BC",
